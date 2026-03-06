@@ -1,0 +1,548 @@
+/* === Reset & Base === */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+  min-height: 100vh;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* === Layout === */
+#app {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 16px;
+  min-height: 100vh;
+}
+
+/* === Views === */
+.view {
+  display: none;
+}
+
+.view.active {
+  display: block;
+}
+
+/* === Card === */
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+.centered-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+}
+
+/* === Typography === */
+.app-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a5276;
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.app-subtitle {
+  font-size: 14px;
+  color: #7f8c8d;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.loading-text {
+  font-size: 16px;
+  color: #7f8c8d;
+}
+
+.question-text {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* === Buttons === */
+.btn {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  min-height: 48px;
+  transition: background-color 0.2s ease, transform 0.1s ease, opacity 0.2s ease;
+  text-align: center;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-primary {
+  background: #1a5276;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: #154360;
+}
+
+.btn-secondary {
+  background: #eaf2f8;
+  color: #1a5276;
+  border: 2px solid #1a5276;
+}
+
+.btn-secondary:hover {
+  background: #d4e6f1;
+}
+
+.btn-success {
+  background: #27ae60;
+  color: #ffffff;
+}
+
+.btn-success:hover {
+  background: #219a52;
+}
+
+.btn-warning {
+  background: #f39c12;
+  color: #ffffff;
+}
+
+.btn-warning:hover {
+  background: #d68910;
+}
+
+.btn-danger {
+  background: #e74c3c;
+  color: #ffffff;
+}
+
+.btn-danger:hover {
+  background: #c0392b;
+}
+
+.btn-back {
+  width: auto;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  background: transparent;
+  color: #1a5276;
+  min-height: 40px;
+}
+
+.btn-back:hover {
+  background: #eaf2f8;
+}
+
+.btn-large {
+  padding: 18px;
+  font-size: 17px;
+}
+
+.btn-next {
+  margin-top: 16px;
+}
+
+.btn-reset {
+  margin-top: 24px;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* === Home Buttons === */
+.home-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* === Filters === */
+.filters {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filters label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #7f8c8d;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.filters select {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #dce1e6;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #333;
+  -webkit-appearance: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M6 8L1 3h10z' fill='%237f8c8d'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  min-height: 48px;
+}
+
+/* === Dashboard === */
+.dashboard {
+  margin-bottom: 4px;
+}
+
+.progress-section {
+  margin-bottom: 16px;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #e8ecf1;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 4px;
+  background: #1a5276;
+  transition: width 0.3s ease;
+  width: 0%;
+}
+
+.progress-fill.success {
+  background: #27ae60;
+}
+
+.progress-fill.warning {
+  background: #f39c12;
+}
+
+.progress-fill.danger {
+  background: #e74c3c;
+}
+
+/* === Area Progress List === */
+.area-progress-list {
+  margin-bottom: 16px;
+}
+
+.area-progress-item {
+  margin-bottom: 10px;
+}
+
+.area-progress-item .progress-label {
+  font-size: 13px;
+}
+
+.area-progress-item .progress-bar {
+  height: 6px;
+}
+
+/* === Weak Areas === */
+.weak-areas {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #e8ecf1;
+}
+
+.weak-areas h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #e74c3c;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.weak-area-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.weak-area-item .weak-pct {
+  font-weight: 600;
+  color: #e74c3c;
+}
+
+/* === Stats Link === */
+.stats-link {
+  display: block;
+  text-align: center;
+  margin-top: 16px;
+  color: #1a5276;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px;
+}
+
+.stats-link:hover {
+  text-decoration: underline;
+}
+
+/* === View Header === */
+.view-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e8ecf1;
+}
+
+.counter {
+  font-size: 14px;
+  color: #7f8c8d;
+  font-weight: 500;
+}
+
+.view-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a5276;
+}
+
+/* === Question Area Badge === */
+.question-area {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #1a5276;
+  background: #eaf2f8;
+  padding: 4px 10px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* === Quiz Options === */
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option-btn {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 400;
+  text-align: left;
+  border: 2px solid #dce1e6;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #333;
+  cursor: pointer;
+  min-height: 48px;
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+  line-height: 1.4;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.option-btn:active {
+  transform: scale(0.98);
+}
+
+.option-btn:hover {
+  border-color: #1a5276;
+  background: #f8fbfd;
+}
+
+.option-btn.correct {
+  border-color: #27ae60;
+  background: #eafaf1;
+  color: #1e8449;
+  font-weight: 500;
+}
+
+.option-btn.wrong {
+  border-color: #e74c3c;
+  background: #fdedec;
+  color: #c0392b;
+  font-weight: 500;
+}
+
+.option-btn.disabled {
+  pointer-events: none;
+}
+
+/* === Explanation === */
+.explanation {
+  margin-top: 16px;
+  padding: 14px;
+  background: #eaf2f8;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #2c3e50;
+  border-left: 4px solid #1a5276;
+}
+
+/* === Flashcard === */
+.flashcard-answer {
+  margin-bottom: 16px;
+  padding: 16px;
+  background: #eafaf1;
+  border-radius: 8px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #2c3e50;
+  border-left: 4px solid #27ae60;
+}
+
+.self-assess {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.self-assess .btn {
+  flex: 1;
+  padding: 14px 8px;
+  font-size: 14px;
+}
+
+/* === Stats View === */
+.stats-overall {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.stat-big {
+  flex: 1;
+  text-align: center;
+  padding: 16px;
+  background: #f5f7fa;
+  border-radius: 8px;
+}
+
+.stat-number {
+  display: block;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a5276;
+  margin-bottom: 4px;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #7f8c8d;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stats-areas {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.stats-area-item {
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e8ecf1;
+}
+
+.stats-area-item:last-child {
+  border-bottom: none;
+}
+
+.stats-area-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.stats-area-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.stats-area-detail {
+  font-size: 13px;
+  color: #7f8c8d;
+}
+
+/* === Utility === */
+.hidden {
+  display: none !important;
+}
+
+/* === No Questions Message === */
+.no-questions {
+  text-align: center;
+  padding: 32px 16px;
+  color: #7f8c8d;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* === Responsive (already mobile-first, enhance for wider) === */
+@media (min-width: 400px) {
+  #app {
+    padding: 20px;
+  }
+
+  .card {
+    padding: 28px;
+  }
+}
+
+@media (min-width: 600px) {
+  #app {
+    padding: 24px;
+  }
+}

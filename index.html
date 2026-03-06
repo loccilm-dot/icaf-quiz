@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>ICAF Quiz - Esame Agente Immobiliare</title>
+  <meta name="theme-color" content="#1a5276">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="loading" class="view active">
+      <div class="card centered-card">
+        <p class="loading-text">Caricamento dati...</p>
+      </div>
+    </div>
+
+    <!-- HOME VIEW -->
+    <div id="home" class="view">
+      <div class="card">
+        <h1 class="app-title">ICAF Quiz</h1>
+        <p class="app-subtitle">Esame Agente Immobiliare</p>
+
+        <div class="dashboard" id="dashboard">
+          <div class="progress-section">
+            <div class="progress-label">
+              <span>Progresso totale</span>
+              <span id="total-progress-text">0/0</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" id="total-progress-bar"></div>
+            </div>
+          </div>
+
+          <div id="area-progress-list" class="area-progress-list"></div>
+
+          <div id="weak-areas" class="weak-areas">
+            <h3>Punti deboli</h3>
+            <div id="weak-areas-list"></div>
+          </div>
+        </div>
+
+        <div class="filters">
+          <label for="area-filter">Area</label>
+          <select id="area-filter">
+            <option value="all">Tutte le aree</option>
+          </select>
+
+          <label for="status-filter">Stato</label>
+          <select id="status-filter">
+            <option value="all">Tutte</option>
+            <option value="unseen">Mai viste</option>
+            <option value="wrong">Sbagliate</option>
+            <option value="uncertain">Incerte</option>
+          </select>
+        </div>
+
+        <div class="home-buttons">
+          <button class="btn btn-primary btn-large" id="btn-start-quiz">
+            Quiz a Risposta Multipla
+          </button>
+          <button class="btn btn-secondary btn-large" id="btn-start-flashcard">
+            Flashcard Orali
+          </button>
+        </div>
+
+        <a href="#stats" class="stats-link">Statistiche</a>
+      </div>
+    </div>
+
+    <!-- QUIZ VIEW -->
+    <div id="quiz" class="view">
+      <div class="card">
+        <div class="view-header">
+          <button class="btn btn-back" id="btn-quiz-back">&larr; Indietro</button>
+          <span class="counter" id="quiz-counter">Domanda 1 di 10</span>
+        </div>
+        <div class="question-area" id="quiz-area-badge"></div>
+        <p class="question-text" id="quiz-question-text"></p>
+        <div class="options" id="quiz-options"></div>
+        <div class="explanation hidden" id="quiz-explanation"></div>
+        <button class="btn btn-primary btn-next hidden" id="btn-quiz-next">Prossima domanda</button>
+      </div>
+    </div>
+
+    <!-- FLASHCARD VIEW -->
+    <div id="flashcard" class="view">
+      <div class="card">
+        <div class="view-header">
+          <button class="btn btn-back" id="btn-flashcard-back">&larr; Indietro</button>
+          <span class="counter" id="flashcard-counter">Domanda 1 di 10</span>
+        </div>
+        <div class="question-area" id="flashcard-area-badge"></div>
+        <p class="question-text" id="flashcard-question-text"></p>
+        <div class="flashcard-answer hidden" id="flashcard-answer"></div>
+        <button class="btn btn-secondary btn-large" id="btn-show-answer">Mostra Risposta</button>
+        <div class="self-assess hidden" id="self-assess">
+          <button class="btn btn-success" data-assess="correct">Lo so</button>
+          <button class="btn btn-warning" data-assess="uncertain">Incerto</button>
+          <button class="btn btn-danger" data-assess="wrong">Non lo so</button>
+        </div>
+        <button class="btn btn-primary btn-next hidden" id="btn-flashcard-next">Prossima domanda</button>
+      </div>
+    </div>
+
+    <!-- STATS VIEW -->
+    <div id="stats" class="view">
+      <div class="card">
+        <div class="view-header">
+          <button class="btn btn-back" id="btn-stats-back">&larr; Indietro</button>
+          <span class="view-title">Statistiche</span>
+        </div>
+
+        <div class="stats-overall" id="stats-overall">
+          <div class="stat-big">
+            <span class="stat-number" id="stats-accuracy">0%</span>
+            <span class="stat-label">Precisione complessiva</span>
+          </div>
+          <div class="stat-big">
+            <span class="stat-number" id="stats-seen">0/0</span>
+            <span class="stat-label">Domande viste</span>
+          </div>
+        </div>
+
+        <div id="stats-areas" class="stats-areas"></div>
+
+        <button class="btn btn-danger btn-reset" id="btn-reset">Resetta progressi</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+</body>
+</html>

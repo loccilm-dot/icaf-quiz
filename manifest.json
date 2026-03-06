@@ -1,0 +1,22 @@
+{
+  "name": "ICAF Quiz - Esame Agente Immobiliare",
+  "short_name": "ICAF Quiz",
+  "description": "1311 domande per l'esame di abilitazione agente immobiliare",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#1a5276",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
