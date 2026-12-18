@@ -1,0 +1,1045 @@
+[
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 1,
+    "text": "Una societa' commerciale:",
+    "options": [
+      "ha una autonomia patrimoniale perfetta",
+      "puo' svolgere solo una attivita' commerciale",
+      "puo' svolgere sia una attivita' commerciale che una attivita' non commerciale"
+    ],
+    "correct": 2,
+    "explanation": "Le societa' commerciali (s.n.c., s.a.s., s.p.a., s.r.l., ecc.) possono svolgere qualsiasi tipo di attivita' economica lecita, sia commerciale che non commerciale. L'autonomia patrimoniale perfetta e' propria solo delle societa' di capitali, non di tutte le societa' commerciali."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 2,
+    "text": "Lo scopo di lucro soggettivo ricorre:",
+    "options": [
+      "In tutte le societa'",
+      "Nelle societa' cooperative",
+      "Nelle societa' che prevedono la distribuzione degli utili ai soci"
+    ],
+    "correct": 2,
+    "explanation": "Il lucro soggettivo consiste nella distribuzione degli utili ai soci. Le cooperative hanno scopo mutualistico, non lucrativo soggettivo. Non tutte le societa' hanno scopo di lucro soggettivo (es. cooperative, societa' benefit)."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 3,
+    "text": "Sono i contratti per il cui perfezionamento e' richiesta la consegna della cosa",
+    "options": [
+      "ad effetti reali",
+      "reali",
+      "a titolo oneroso"
+    ],
+    "correct": 1,
+    "explanation": "I contratti reali sono quelli che si perfezionano con la consegna della cosa (es. mutuo, deposito, comodato, pegno). I contratti ad effetti reali trasferiscono la proprieta' con il semplice consenso."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 4,
+    "text": "Se il venditore non consegna il bene nella vendita:",
+    "options": [
+      "il contratto e' risolvibile per inadempimento",
+      "il contatto e' annullabile per inadempimento",
+      "il contratto e' rescindibile per inadempimento"
+    ],
+    "correct": 0,
+    "explanation": "La mancata consegna del bene costituisce inadempimento contrattuale, che da' diritto alla risoluzione del contratto ai sensi dell'art. 1453 c.c. L'annullabilita' riguarda vizi del consenso, la rescissione riguarda squilibrio originario delle prestazioni."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 5,
+    "text": "L'errore per determinare l'annullamento del contratto deve essere:",
+    "options": [
+      "essenziale",
+      "essenziale, riconoscibile, determinante",
+      "riconoscibile"
+    ],
+    "correct": 1,
+    "explanation": "Ai sensi degli artt. 1428-1431 c.c., l'errore per essere causa di annullamento deve essere essenziale (cadere su elementi fondamentali), riconoscibile dall'altro contraente e determinante del consenso."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 6,
+    "text": "I contratti preliminari di compravendita relativi a beni immobili vanno trascritti?",
+    "options": [
+      "si', a condizione che siano redatti mediante atto pubblico o scrittura provata autenticata",
+      "NO",
+      "si', in ogni caso"
+    ],
+    "correct": 0,
+    "explanation": "Ai sensi dell'art. 2645-bis c.c., i contratti preliminari aventi ad oggetto beni immobili possono essere trascritti, ma solo se risultano da atto pubblico o da scrittura privata autenticata o accertata giudizialmente."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 7,
+    "text": "Il creditore pignoratizio acquista un diritto di:",
+    "options": [
+      "prelazione",
+      "prescrizione",
+      "opzione"
+    ],
+    "correct": 0,
+    "explanation": "Il pegno e' un diritto reale di garanzia che conferisce al creditore pignoratizio il diritto di prelazione, cioe' di essere soddisfatto con preferenza rispetto ad altri creditori sul ricavato della vendita del bene dato in pegno (art. 2787 c.c.)."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 8,
+    "text": "Il proprietario che affidi le chiavi di uno stabile ad un amministratore perche' lo gestisce:",
+    "options": [
+      "ne perde il possesso",
+      "ne conserva il possesso",
+      "ne rimane solo detentore"
+    ],
+    "correct": 1,
+    "explanation": "L'amministratore e' un mero detentore qualificato nell'interesse del proprietario. Il proprietario conserva il possesso del bene tramite l'amministratore, che lo detiene in suo nome e per suo conto (possesso mediato)."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 9,
+    "text": "Quando deve essere adempiuta un'obbligazione, se non e' prevista alcuna scadenza?",
+    "options": [
+      "immediatamente",
+      "mai, data la mancanza del termine",
+      "alla data stabilita dal giudice"
+    ],
+    "correct": 0,
+    "explanation": "Ai sensi dell'art. 1183 c.c., se non e' determinato il tempo in cui la prestazione deve essere eseguita, il creditore puo' esigerla immediatamente, salvo che gli usi o la natura della prestazione richiedano un termine."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 10,
+    "text": "La cessione del diritto di usufrutto vuol dire che:",
+    "options": [
+      "il proprietario e' gravato da un peso",
+      "al proprietario e' rimasta la nuda proprieta'",
+      "il proprietario diventa fondo dominante"
+    ],
+    "correct": 1,
+    "explanation": "Quando viene costituito o ceduto l'usufrutto su un bene, al proprietario resta la nuda proprieta', cioe' il diritto di proprieta' spogliato del diritto di godimento e dei frutti. Il concetto di fondo dominante e' proprio delle servitu' prediali."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 11,
+    "text": "Lo spossessamento e':",
+    "options": [
+      "elemento costitutivo del pegno",
+      "elemento dichiarativo del pegno",
+      "elemento accidentale del pegno"
+    ],
+    "correct": 0,
+    "explanation": "Lo spossessamento (la consegna della cosa al creditore) e' un elemento costitutivo essenziale del pegno. Senza la consegna materiale del bene al creditore, il pegno non si perfeziona (art. 2786 c.c.)."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 12,
+    "text": "La risoluzione di un contratto si ha:",
+    "options": [
+      "Nei contratti unilaterali",
+      "Nei contratti a prestazioni corrispettive",
+      "Prima della conclusione"
+    ],
+    "correct": 1,
+    "explanation": "La risoluzione per inadempimento, per impossibilita' sopravvenuta o per eccessiva onerosita' si applica ai contratti a prestazioni corrispettive (sinallagmatici), dove c'e' un legame funzionale tra le prestazioni delle parti (artt. 1453 e ss. c.c.)."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 13,
+    "text": "Il mutuo ha per oggetto:",
+    "options": [
+      "solo denaro",
+      "denaro o altre cose fungibili",
+      "indifferentemente cose fungibili o infungibili"
+    ],
+    "correct": 1,
+    "explanation": "Ai sensi dell'art. 1813 c.c., il mutuo e' il contratto con il quale una parte consegna all'altra una determinata quantita' di denaro o di altre cose fungibili, con l'obbligo di restituire altrettante cose della stessa specie e qualita'."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 14,
+    "text": "Il diritto di chiedere la rescissione:",
+    "options": [
+      "non si prescrive mai",
+      "si prescrive in cinque anni",
+      "si prescrive in un anno dalla conclusione del contratto"
+    ],
+    "correct": 2,
+    "explanation": "Ai sensi dell'art. 1449 c.c., l'azione di rescissione si prescrive in un anno dalla conclusione del contratto. Tuttavia, per la rescissione per lesione ultra dimidium (art. 1448 c.c.) la prescrizione e' sempre di un anno dalla conclusione del contratto.",
+    "confidence": "medium"
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 15,
+    "text": "Un contratto puo' essere sciolto:",
+    "options": [
+      "per volonta' delle parti",
+      "per recesso unilaterale",
+      "per sentenza giudiziale"
+    ],
+    "correct": 0,
+    "explanation": "Ai sensi dell'art. 1372 c.c., il contratto puo' essere sciolto per mutuo consenso (volonta' delle parti) o per cause ammesse dalla legge. Il mutuo dissenso e' il modo ordinario e generale di scioglimento del contratto."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 16,
+    "text": "La cessione di ramo d'azienda senza immobili e' soggetta a:",
+    "options": [
+      "Iva 22%",
+      "Imposta di registro 3%",
+      "IRES 24,50%"
+    ],
+    "correct": 1,
+    "explanation": "La cessione d'azienda o di ramo d'azienda e' un'operazione esclusa dal campo IVA (art. 2 comma 3 lett. b DPR 633/72) e quindi soggetta ad imposta di registro proporzionale del 3% sul valore dell'avviamento e dei beni mobili."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 17,
+    "text": "L'imposta di registro e':",
+    "options": [
+      "un'imposta sui consumi",
+      "un'imposta personale",
+      "un'imposta sui trasferimenti per atti tra vivi a titolo oneroso"
+    ],
+    "correct": 2,
+    "explanation": "L'imposta di registro e' un'imposta indiretta che colpisce i trasferimenti di ricchezza per atti tra vivi a titolo oneroso (compravendite, cessioni, ecc.). Non e' un'imposta sui consumi ne' un'imposta personale."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 18,
+    "text": "Se si acquista una prima casa da un costruttore si applica l'IVA?",
+    "options": [
+      "no, solo l'imposta di registro",
+      "si', con aliquota al 4% ma viene pagata anche l'imposta di registro in misura fissa",
+      "si', con aliquota al 10%"
+    ],
+    "correct": 1,
+    "explanation": "Acquistando da un soggetto IVA (costruttore), si applica l'IVA al 4% per la prima casa (agevolazione prima casa). In aggiunta, l'imposta di registro, ipotecaria e catastale si pagano in misura fissa (200 euro ciascuna)."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 19,
+    "text": "I mediatori creditizi, per svolgere la loro attivita', sono obbligati ad iscriversi nel registro delle imprese?",
+    "options": [
+      "si'",
+      "no, perche' non soggetti ad alcun obbligo di iscrizione",
+      "no, perche' obbligati ad iscriversi presso l'OAM"
+    ],
+    "correct": 2,
+    "explanation": "I mediatori creditizi sono obbligati ad iscriversi presso l'OAM (Organismo degli Agenti e dei Mediatori), che e' l'organismo preposto alla tenuta degli elenchi degli agenti in attivita' finanziaria e dei mediatori creditizi, ai sensi del D.Lgs. 141/2010."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 20,
+    "text": "Da chi e' verificata la permanenza dei requisiti di legge per consentire lo svolgimento dell'attivita' di mediazione?",
+    "options": [
+      "dal Registro Imprese nella figura del Conservatore",
+      "dal Giudice delegato al Registro delle Imprese",
+      "dal Presidente della Camera di commercio"
+    ],
+    "correct": 0,
+    "explanation": "La verifica della permanenza dei requisiti per l'esercizio dell'attivita' di mediazione spetta al Registro Imprese nella figura del Conservatore, che verifica il mantenimento dei requisiti di legge previsti dalla L. 39/1989."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 21,
+    "text": "Le planimetrie delle unita' immobiliari depositate in Catasto possono essere consultate da chiunque:",
+    "options": [
+      "falso, possono essere consultati solo dai possessori o dai loro delegati",
+      "falso, possono essere consultati solo dai liberi professionisti",
+      "vero, come tutti i documenti catastali sono di pubblica consultazione"
+    ],
+    "correct": 0,
+    "explanation": "Le planimetrie catastali sono un'eccezione al principio di pubblicita' catastale: possono essere consultate solo dagli intestatari catastali (o aventi diritto) o dai loro delegati, per ragioni di tutela della privacy e sicurezza."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 22,
+    "text": "Cosa si intende per unita' immobiliare urbana?",
+    "options": [
+      "ogni immobile o parte di immobile censito dal catasto",
+      "ogni immobile o parte di immobile situato in zona non rurale",
+      "ogni immobile o parte di immobile che nello stato in cui si trova e' utile e atto a produrre reddito proprio"
+    ],
+    "correct": 2,
+    "explanation": "Per il DPR 1142/1949, l'unita' immobiliare urbana e' definita come ogni parte di immobile che, nello stato in cui si trova, e' di per se' stessa utile e atta a produrre un reddito proprio. Non basta essere censita o trovarsi in zona urbana."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 23,
+    "text": "Anche gli edifici galleggianti oppure sospesi a punti fissi dal suolo devono essere accatastati?",
+    "options": [
+      "non endemico",
+      "si' ma solo in alcune zone censuarie",
+      "si'"
+    ],
+    "correct": 2,
+    "explanation": "Ai sensi dell'art. 4 del R.D.L. 652/1939, devono essere accatastati anche gli edifici galleggianti o sospesi a punti fissi del suolo, purche' siano stabili e utilizzabili. La prima opzione non e' pertinente alla domanda."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 24,
+    "text": "Al NCEU la categoria catastale rappresenta:",
+    "options": [
+      "uno degli elementi per la formazione del reddito catastale",
+      "la sola rappresentazione grafica dell'immobile",
+      "l'ubicazione dell'immobile nel foglio di mappa"
+    ],
+    "correct": 0,
+    "explanation": "Al Nuovo Catasto Edilizio Urbano (NCEU), la categoria catastale e' uno degli elementi fondamentali per determinare la rendita catastale, insieme alla classe e alla consistenza. Non riguarda la rappresentazione grafica ne' l'ubicazione nel foglio."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 25,
+    "text": "Al Catasto dei fabbricati la categoria F/5 e':",
+    "options": [
+      "unita' in costruzione",
+      "lastrico solare",
+      "unita' collabenti"
+    ],
+    "correct": 1,
+    "explanation": "Nel gruppo F delle categorie catastali fittizie: F/1 = area urbana, F/2 = unita' collabenti, F/3 = unita' in corso di costruzione, F/4 = unita' in corso di definizione, F/5 = lastrico solare. Le unita' collabenti sono F/2, quelle in costruzione F/3."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 26,
+    "text": "Le mutazioni oggettive si comunicano al catasto tramite una denuncia di:",
+    "options": [
+      "denuncia di cambiamento dello stato del terreno",
+      "domanda di voltura di intestazione catastale",
+      "visura per immobile"
+    ],
+    "correct": 0,
+    "explanation": "Le mutazioni oggettive (variazioni fisiche del bene, frazionamenti, cambi di coltura, ecc.) si comunicano al catasto con una denuncia di cambiamento. La voltura riguarda le mutazioni soggettive (cambio di intestatario), la visura e' solo una consultazione."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 27,
+    "text": "Come viene ripartita la spesa per il riscaldamento?",
+    "options": [
+      "Secondo le dimensioni dell'immobile",
+      "In base al livello del piano ed al numero degli elementi radianti",
+      "Attraverso i millesimi d'uso specifici"
+    ],
+    "correct": 2,
+    "explanation": "Le spese per il riscaldamento condominiale vengono ripartite attraverso i millesimi d'uso specifici (tabella millesimale del riscaldamento), che tengono conto di vari fattori come superficie, esposizione, piano, e numero di elementi radianti."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 28,
+    "text": "Il regolamento assemblare:",
+    "options": [
+      "quando viene approvato dall'assemblea dei condomini con la maggioranza degli intervenuti che rappresentano almeno la maggioranza del valore dell'edificio",
+      "quando viene approvato dall'assemblea dei condomini con almeno 1/3 degli interventi che rappresentano almeno 1/3 del valore dell'edificio",
+      "quando viene approvato dall'assemblea dei condomini"
+    ],
+    "correct": 0,
+    "explanation": "Il regolamento condominiale assembleare viene approvato dall'assemblea con la maggioranza degli intervenuti che rappresentano almeno 500 millesimi (la meta' del valore dell'edificio), ai sensi dell'art. 1138 c.c."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 29,
+    "text": "L'esistenza di un contratto di locazione o di affitto, di vincoli di carattere urbanistico o ambientale, di servitu' passiva, rappresenta:",
+    "options": [
+      "le condizioni estrinseche",
+      "la situazione giuridica",
+      "gli scomodi particolari"
+    ],
+    "correct": 1,
+    "explanation": "Locazioni, vincoli urbanistici, servitu' passive sono tutti elementi che riguardano la situazione giuridica dell'immobile, cioe' i diritti, gli oneri e i vincoli di natura legale che gravano sul bene e ne influenzano il valore."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 30,
+    "text": "Quali sono generalmente le voci da calcolare nella stima analitica usata per la valutazione dei fabbricati?",
+    "options": [
+      "a) le spese di progetto, direzione e assistenza lavori: b) scavi e trasporto materiale: c) costo di tutti i materiali in opera: d) imposte e tasse da pagare: e) quote relative ai mezzi d'opera impiegati.",
+      "a) tutte le spese per scavi e trasporto materiale: b) costo di tutti i materiali di costruzione e dei mezzi d'opera impiegati: c) il valore dell'area occupata dal fabbricato e dalle dipendenze (es. giardino, cortile, ecc.)",
+      "a) tutte le spese per scavi e trasporto materiale: b) costo di tutti i materiali di costruzione e dei mezzi d'opera impiegati: c) il valore dell'area occupata dal fabbricato ed esclusione delle dipendenze (es. giardino, cortile, ecc.)"
+    ],
+    "correct": 1,
+    "explanation": "La stima analitica del costo di un fabbricato comprende tutte le spese per scavi e trasporti, il costo di tutti i materiali e mezzi d'opera, e il valore dell'area comprese le dipendenze (giardino, cortile, ecc.) che concorrono al valore complessivo."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 31,
+    "text": "Il tono sociale della zona e il comune di appartenenza del fabbricato fanno parte delle:",
+    "options": [
+      "caratteristiche intrinseche di un fabbricato",
+      "caratteristiche estrinseche di un fabbricato",
+      "caratteristiche giuridiche di un fabbricato"
+    ],
+    "correct": 1,
+    "explanation": "Il tono sociale della zona e il comune di appartenenza sono caratteristiche estrinseche, cioe' relative al contesto esterno in cui si trova l'immobile (ubicazione, vicinanza a servizi, livello socio-economico della zona). Le intrinseche riguardano le qualita' fisiche dell'edificio stesso."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 32,
+    "text": "In caso di esproprio parziale di un bene per pubblica utilita' e' rispondente ricercare:",
+    "options": [
+      "Il valore affettivo della parte espropriata",
+      "Il valore di trasformazione ottenibile con la doppia stima",
+      "Il valore complementare ottenuto per doppia stima"
+    ],
+    "correct": 2,
+    "explanation": "Nell'esproprio parziale si ricerca il valore complementare, cioe' la differenza tra il valore dell'intero bene prima dell'esproprio e il valore della parte residua dopo l'esproprio (doppia stima). Il valore affettivo non e' rilevante in estimo."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 33,
+    "text": "Un fabbricato abusivo presenta un proprio valore di mercato?",
+    "options": [
+      "Si, purche' l'irregolarita' della situazione sia sanabile",
+      "Si, perche' al pari degli altri fabbricati svolge una sua funzione abitativa o produttiva",
+      "No, perche' soggetto a sanzioni amministrative che possono portare alla demolizione"
+    ],
+    "correct": 0,
+    "explanation": "Un fabbricato abusivo ha un valore di mercato solo se l'irregolarita' e' sanabile (condono o sanatoria). Se non e' sanabile, il rischio di demolizione e le sanzioni ne annullano sostanzialmente il valore commerciale."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 34,
+    "text": "Il prezzo di mercato e':",
+    "options": [
+      "quanto e' stato effettivamente pagato in un dato luogo e istante per un determinato bene economico",
+      "quanto si deve spendere per produrre ed immettere sul mercato un bene economico",
+      "la previsione possibile circa la quotazione di mercato di un bene economico"
+    ],
+    "correct": 0,
+    "explanation": "Il prezzo di mercato e' un dato storico e oggettivo: e' la somma effettivamente pagata in una specifica compravendita, in un dato luogo e momento. Il costo di produzione e' il valore di costo; la previsione e' il valore di mercato stimato."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 35,
+    "text": "La scienza dell'estimo insegna:",
+    "options": [
+      "Per calcolare il valore di un bene economico.",
+      "Ad individuare il prezzo di mercato dei beni economici.",
+      "A esprimere motivati giudizi di valore."
+    ],
+    "correct": 2,
+    "explanation": "La definizione classica dell'estimo e' la disciplina che insegna a formulare motivati giudizi di valore. Non si limita al calcolo meccanico ne' alla sola individuazione dei prezzi, ma richiede un giudizio motivato e argomentato."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 36,
+    "text": "Attualmente la legge sull'equo canone",
+    "options": [
+      "non e' piu' in vigore",
+      "e' ancora in vigore per le localita' ad uso commerciale",
+      "e' ancora in vigore per le locazioni ad uso residenziale"
+    ],
+    "correct": 0,
+    "explanation": "La legge 392/1978 sull'equo canone e' stata sostanzialmente superata dalla legge 431/1998 per le locazioni abitative e dalla legge 392/1978 stessa (come modificata) per quelle commerciali. Il sistema dell'equo canone come meccanismo di determinazione del canone non e' piu' in vigore."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 37,
+    "text": "I mutui a gestione autonoma si riferiscono in particolare a:",
+    "options": [
+      "lavoratori autonomi",
+      "pensionati",
+      "lavoratori dipendenti"
+    ],
+    "correct": 0,
+    "explanation": "I mutui a gestione autonoma sono quelli in cui il mutuatario gestisce in proprio il pagamento delle rate, senza cessione del quinto o trattenuta automatica. Si riferiscono tipicamente ai lavoratori autonomi, che non hanno un datore di lavoro che possa trattenere la rata."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 38,
+    "text": "L'azione di riduzione tutela:",
+    "options": [
+      "I legatari",
+      "Gli eredi legittimi in caso di lesione legittima",
+      "Gli eredi testamentari diversi dai legittimari"
+    ],
+    "correct": 1,
+    "explanation": "L'azione di riduzione (artt. 553 e ss. c.c.) tutela i legittimari (eredi necessari: coniuge, figli, ascendenti) quando la loro quota di legittima e' stata lesa da disposizioni testamentarie o donazioni che eccedono la quota disponibile."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 39,
+    "text": "Che cos'e' il Piano per l'edilizia economica e popolare (PEEP)",
+    "options": [
+      "Uno strumento di attuazione del Programma di Fabbricazione riferito ad aree povere del Comune",
+      "Lo strumento esecutivo previsto dalla legge 167/62 a favore dell'edilizia economica e sovvenzionata",
+      "Uno strumento urbanistico redatto da cittadini interessati all'edificazione di un'area di loro proprieta' e soggetta a facilitazioni economiche"
+    ],
+    "correct": 1,
+    "explanation": "Il PEEP e' lo strumento urbanistico attuativo introdotto dalla legge 167/1962 per individuare le aree destinate all'edilizia economica e popolare (sovvenzionata, agevolata, convenzionata). E' un piano esecutivo di iniziativa pubblica."
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 40,
+    "text": "I piani di lottizzazione consentono il frazionamento di un terreno in varie porzioni (lotti) per la realizzazione di uno o piu' fabbricati a scopo:",
+    "options": [
+      "esclusivamente residenziale.",
+      "esclusivamente produttivo.",
+      "residenziale, turistico o industriale."
+    ],
+    "correct": 2,
+    "explanation": "I piani di lottizzazione sono strumenti urbanistici attuativi di iniziativa privata che possono avere destinazioni diverse: residenziale, turistica, industriale o commerciale. Non sono limitati ad una sola destinazione d'uso."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 1,
+    "text": "Quale forma deve avere la procura institoria ai fini dell'iscrizione presso il Registro delle imprese?",
+    "options": [
+      "nessuna forma particolare",
+      "la scrittura privata, senza necessita' dell'autenticazione della sottoscrizione",
+      "l'atto pubblico o la scrittura privata autenticata"
+    ],
+    "correct": 2,
+    "explanation": "Ai sensi dell'art. 2206 c.c., la procura institoria deve essere depositata per l'iscrizione nel Registro delle imprese. Per l'iscrizione e' necessario l'atto pubblico o la scrittura privata con sottoscrizione autenticata."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 2,
+    "text": "In un bene immobile gravato di usufrutto a chi spetta normalmente la manutenzione straordinaria?",
+    "options": [
+      "all'usufruttuario",
+      "all'inquilino",
+      "al proprietario"
+    ],
+    "correct": 2,
+    "explanation": "Ai sensi dell'art. 1005 c.c., le riparazioni straordinarie sono a carico del proprietario (nudo proprietario). All'usufruttuario spettano le riparazioni ordinarie e la manutenzione corrente del bene."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 3,
+    "text": "La prelazione puo' essere",
+    "options": [
+      "volontaria o costitutiva",
+      "volontaria o legale",
+      "volontaria o reale"
+    ],
+    "correct": 1,
+    "explanation": "La prelazione puo' essere volontaria (patto di prelazione tra le parti, con efficacia obbligatoria) o legale (prevista dalla legge, come la prelazione agraria, la prelazione del conduttore commerciale, la prelazione ereditaria)."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 4,
+    "text": "Il notaio che ha ricevuto un atto avente ad oggetto il trasferimento di beni immobili entro quale termine deve curare che venga eseguita la trascrizione:",
+    "options": [
+      "nel piu' breve tempo possibile",
+      "entro 5 anni dalla stipula",
+      "gli e' vietato chiedere la trascrizione"
+    ],
+    "correct": 0,
+    "explanation": "Ai sensi dell'art. 2671 c.c., il notaio che ha ricevuto o autenticato l'atto soggetto a trascrizione deve curare che questa venga eseguita nel piu' breve tempo possibile, ed e' responsabile dei danni in caso di ritardo."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 5,
+    "text": "Non e' una caratteristica dei diritti reali di garanzia:",
+    "options": [
+      "il diritto di sequela",
+      "la relativita'",
+      "l'immediatezza"
+    ],
+    "correct": 1,
+    "explanation": "I diritti reali (inclusi quelli di garanzia) sono caratterizzati da assolutezza, non da relativita'. La relativita' e' propria dei diritti di credito/obbligazione. Il diritto di sequela e l'immediatezza sono invece caratteristiche tipiche dei diritti reali."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 6,
+    "text": "La proprieta' e' un diritto assoluto perche':",
+    "options": [
+      "deve essere riconosciuto e rispettato da tutti",
+      "non puo' essere limitato da nessuno",
+      "conferisce al titolare poteri illimitati sul bene"
+    ],
+    "correct": 0,
+    "explanation": "La proprieta' e' un diritto assoluto nel senso che e' opponibile erga omnes, cioe' deve essere riconosciuto e rispettato da tutti. Non significa che sia illimitato: la legge puo' porre limiti e vincoli (art. 832 c.c.)."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 7,
+    "text": "Quante sono le tipologie di \"srl\" nel diritto italiano?",
+    "options": [
+      "due",
+      "tre",
+      "uno"
+    ],
+    "correct": 1,
+    "explanation": "Nel diritto italiano esistono tre tipologie di s.r.l.: la s.r.l. ordinaria, la s.r.l. semplificata (s.r.l.s., art. 2463-bis c.c.) e la s.r.l. con capitale ridotto (ora assorbita nella s.r.l. ordinaria con capitale minimo 1 euro). Le tre forme sono: ordinaria, semplificata e innovativa/start-up.",
+    "confidence": "medium"
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 8,
+    "text": "L'agente immobiliare deve essere titolare di conto fiscale per il pagamento delle imposte:",
+    "options": [
+      "solo in alcuni casi",
+      "no, perche' l'attivita' di mediazione non e' soggetta al conto fiscale.",
+      "si', perche' e' previsto per tutti i titolari di partita IVA"
+    ],
+    "correct": 2,
+    "explanation": "L'agente immobiliare, in quanto titolare di partita IVA, e' obbligato ad avere un conto fiscale per il pagamento delle imposte (F24), come previsto per tutti i soggetti titolari di partita IVA."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 9,
+    "text": "Il valore della nuda proprieta' si ottiene:",
+    "options": [
+      "Detraendo dal valore della piena proprieta' dell'immobile il valore del diritto di usufrutto.",
+      "Capitalizzando il beneficio fondiario al lordo degli oneri per la manutenzione ordinaria.",
+      "Capitalizzando il reddito netto dell'immobile."
+    ],
+    "correct": 0,
+    "explanation": "Il valore della nuda proprieta' si calcola sottraendo dal valore della piena proprieta' il valore del diritto di usufrutto. Quest'ultimo dipende dall'eta' dell'usufruttuario e dal tasso legale, secondo i coefficienti stabiliti dal DPR 131/1986."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 10,
+    "text": "Il modo e':",
+    "options": [
+      "un elemento essenziale del contratto",
+      "un elemento accidentale del contratto",
+      "un elemento naturale del contratto"
+    ],
+    "correct": 1,
+    "explanation": "Il modo (o onere) e' un elemento accidentale del contratto, insieme alla condizione e al termine. Si tratta di un peso o obbligo imposto al beneficiario di una liberalita' (donazione, testamento). Non e' ne' essenziale ne' naturale."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 11,
+    "text": "Il creditore pignoratizio ha il diritto di:",
+    "options": [
+      "ottenere il possesso dei beni oggetto del pegno",
+      "custodire i beni ricevuti in pegno",
+      "non usufruire degli eventuali frutti"
+    ],
+    "correct": 1,
+    "explanation": "Il creditore pignoratizio ha l'obbligo-diritto di custodire i beni ricevuti in pegno con la diligenza del buon padre di famiglia (art. 2790 c.c.). Non ne diventa possessore ma detentore, e deve conservarli per restituirli una volta estinto il debito."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 12,
+    "text": "Il creditore di una snc per essere soddisfatto deve rivolgersi",
+    "options": [
+      "solo alla societa'",
+      "indifferentemente sia alla societa' sia ai soci",
+      "prima alla societa' e in via sussidiaria ai soci"
+    ],
+    "correct": 2,
+    "explanation": "Nella s.n.c. vige il beneficio di escussione preventiva: il creditore deve prima rivolgersi al patrimonio sociale e solo in via sussidiaria, se questo e' insufficiente, puo' agire contro il patrimonio personale dei singoli soci (art. 2304 c.c.)."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 13,
+    "text": "Sono tributi locali:",
+    "options": [
+      "IMU, Addizionale comunale, IRES",
+      "TARI, Imposta sulla pubblicita'",
+      "TARI, IRES"
+    ],
+    "correct": 1,
+    "explanation": "La TARI (tassa rifiuti) e l'imposta sulla pubblicita' sono tributi locali di competenza comunale. L'IRES e' un'imposta statale sul reddito delle societa', quindi le opzioni che la includono sono errate."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 14,
+    "text": "Nel contratto per persona da nominare, la valida dichiarazione di nomina ha effetti retroattivi?",
+    "options": [
+      "no",
+      "dipende dalla previsione delle parti",
+      "si'"
+    ],
+    "correct": 2,
+    "explanation": "Ai sensi dell'art. 1404 c.c., quando la dichiarazione di nomina e' validamente fatta, la persona nominata acquista i diritti e assume gli obblighi derivanti dal contratto con effetto dal momento in cui il contratto fu stipulato. L'effetto e' quindi retroattivo."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 15,
+    "text": "Un'ipoteca si estingue:",
+    "options": [
+      "quando si estingue il relativo debito.",
+      "quando c'e' l'assenso alla cancellazione da parte del creditore.",
+      "quando l'ipoteca viene cancellata."
+    ],
+    "correct": 2,
+    "explanation": "L'ipoteca si estingue formalmente solo con la cancellazione dai registri immobiliari (art. 2882 c.c.). L'estinzione del debito e' una causa di estinzione sostanziale, ma l'ipoteca resta iscritta e produce effetti fino alla cancellazione formale."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 16,
+    "text": "La condizione",
+    "options": [
+      "e' un evento futuro e certo",
+      "e' un evento futuro e incerto",
+      "e' un elemento necessario del contratto"
+    ],
+    "correct": 1,
+    "explanation": "La condizione e' un elemento accidentale del contratto consistente in un evento futuro e incerto dal quale le parti fanno dipendere l'efficacia (condizione sospensiva) o la risoluzione (condizione risolutiva) del contratto (art. 1353 c.c.). L'evento futuro e certo e' il termine."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 17,
+    "text": "Una societa' che esercita un'attivita' non commerciale",
+    "options": [
+      "puo' adottare qualsiasi forma di societa'",
+      "puo' adottare la forma di societa' commerciale",
+      "puo' adottare la forma di societa' non commerciale"
+    ],
+    "correct": 0,
+    "explanation": "Nel diritto italiano, una societa' che esercita un'attivita' non commerciale puo' adottare qualsiasi forma societaria prevista dal codice civile (art. 2249 c.c.). Se adotta una forma commerciale (s.n.c., s.a.s., s.p.a., s.r.l.), sara' comunque soggetta alle relative norme."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 18,
+    "text": "Se una persona cede ad un'altra il proprio diritto di usufrutto su un bene:",
+    "options": [
+      "commette un abuso, per cui il diritto di usufrutto si estingue e il bene ritorna al proprietario",
+      "la cessione non ha effetto perche' l'usufrutto e' un diritto strettamente personale",
+      "il diritto si trasferisce all'acquirente ma si estingue al momento della morte dell'alienante"
+    ],
+    "correct": 2,
+    "explanation": "Ai sensi dell'art. 980 c.c., l'usufruttuario puo' cedere il proprio diritto. Tuttavia, la durata dell'usufrutto resta ancorata alla vita dell'usufruttuario originario (cedente): il diritto si estingue alla morte dell'alienante, non del cessionario."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 19,
+    "text": "La determinazione del reddito dell'agente immobiliare, in regime di contabilita' ordinaria, avviene:",
+    "options": [
+      "In base al criterio della competenza economica",
+      "In base al criterio di cassa",
+      "In base al criterio della competenza immobiliare"
+    ],
+    "correct": 0,
+    "explanation": "In regime di contabilita' ordinaria, il reddito d'impresa (incluso quello dell'agente immobiliare) si determina in base al principio di competenza economica: i ricavi e i costi si imputano all'esercizio in cui maturano, indipendentemente dall'incasso o pagamento."
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 20,
+    "text": "Nel contratto di locazione con canone convenzionato-agevolato \"uso abitativo\" la durata e':",
+    "options": [
+      "3 + 2",
+      "3 + 3",
+      "4 + 4"
+    ],
+    "correct": 0,
+    "explanation": "Il contratto a canone concordato (convenzionato-agevolato) per uso abitativo ha durata di 3 anni + 2 anni di rinnovo automatico, ai sensi dell'art. 2 comma 3 della legge 431/1998. Il 4+4 e' la durata del contratto a canone libero."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 21,
+    "text": "La richiesta del permesso a costruire un manufatto di tipo industriale e' inoltrata:",
+    "options": [
+      "All'Autorita' comunale e all'Agenzia del Territorio corredata da un progetto e dalle planimetrie necessarie per la dichiarazione di nuove unita'",
+      "All'Autorita' comunale e alla regione corredata da un progetto",
+      "All'Autorita' comunale corredata da un progetto redatto da professionista abilitato"
+    ],
+    "correct": 2,
+    "explanation": "Il permesso di costruire si richiede esclusivamente all'autorita' comunale (Sportello Unico per l'Edilizia), corredato da un progetto redatto da un professionista abilitato (architetto, ingegnere, geometra). Non serve coinvolgere Agenzia del Territorio o Regione."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 22,
+    "text": "La trascrizione degli atti di trasferimento della proprieta' o di altri diritti reali:",
+    "options": [
+      "Si eseguono al catasto",
+      "Si eseguono nei pubblici registri immobiliari",
+      "Si eseguono all'agenzia delle entrate"
+    ],
+    "correct": 1,
+    "explanation": "La trascrizione degli atti di trasferimento di proprieta' e diritti reali si esegue presso i pubblici registri immobiliari (Conservatoria dei Registri Immobiliari), ai sensi degli artt. 2643 e ss. c.c. Il catasto ha funzione fiscale e inventariale, non di pubblicita' legale."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 23,
+    "text": "A chi spetta l'indennizzo in caso di sopraelevazione di un condominio?",
+    "options": [
+      "Solo ai proprietari dell'ultimo piano",
+      "A nessuno",
+      "A tutti i condomini"
+    ],
+    "correct": 2,
+    "explanation": "Ai sensi dell'art. 1127 c.c., il proprietario dell'ultimo piano che sopraelevazione deve corrispondere un'indennita' a tutti gli altri condomini, in proporzione al valore del piano o porzione di piano di ciascuno."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 24,
+    "text": "Un giardino annesso ad un villino puo' essere stimato mediante il probabile valore:",
+    "options": [
+      "Complementare.",
+      "di surrogazione.",
+      "Di costo."
+    ],
+    "correct": 0,
+    "explanation": "Il giardino annesso ad un villino e' una pertinenza che da sola non avrebbe lo stesso valore di mercato. Si stima con il valore complementare: la differenza tra il valore dell'intero (villino + giardino) e il valore del villino senza giardino."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 25,
+    "text": "Quale tra queste caratteristiche di una unita' immobiliare e' utile per il calcolo dei millesimi?",
+    "options": [
+      "Il grado di rifiniture",
+      "L'altezza del piano",
+      "la vicinanza ai servizi pubblici"
+    ],
+    "correct": 1,
+    "explanation": "Per il calcolo dei millesimi condominiali si considerano le caratteristiche intrinseche dell'unita' immobiliare: superficie, altezza del piano, esposizione, luminosita'. L'altezza del piano influenza il valore tramite coefficienti correttivi. La vicinanza ai servizi e' estrinseca e non rileva."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 26,
+    "text": "La rendita catastale di un'unita' immobiliare a destinazione speciale si ottiene:",
+    "options": [
+      "applicando al valore di ricostruzione appositamente stimato un saggio di rendimento",
+      "moltiplicando la tariffa corrispondente alla zona censuaria, categoria e classe per la superficie",
+      "sommando i tributi al beneficio fondiario ordinario"
+    ],
+    "correct": 0,
+    "explanation": "Per le unita' a destinazione speciale (gruppi D ed E) non esistono tariffe d'estimo predefinite. La rendita catastale si determina con stima diretta: si calcola il valore di ricostruzione a nuovo, deprezzato, e si applica un saggio di rendimento."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 27,
+    "text": "Un terreno agricolo puo' essere edificabile?",
+    "options": [
+      "Si', se ricade in zone di espansione urbana",
+      "No",
+      "Si', in base agli indici della zona"
+    ],
+    "correct": 2,
+    "explanation": "Un terreno classificato come agricolo puo' essere edificabile nei limiti degli indici di edificabilita' previsti dal PRG/PGT per la zona agricola (zona E). Tali indici sono generalmente molto bassi (es. 0,03 mc/mq) e destinati a costruzioni funzionali all'attivita' agricola."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 28,
+    "text": "La consistenza catastale di abitazioni ed alloggi tipici dei luoghi (A/11) viene espressa in:",
+    "options": [
+      "mc",
+      "vani utili",
+      "mq"
+    ],
+    "correct": 1,
+    "explanation": "Per tutte le unita' immobiliari del gruppo A (compresa la categoria A/11 - abitazioni ed alloggi tipici dei luoghi), la consistenza catastale viene espressa in vani utili. I metri cubi si usano per il gruppo B, i metri quadri per il gruppo C."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 29,
+    "text": "Un bene economico si definisce tale quando:",
+    "options": [
+      "E' disponibile in quantita' illimitata, e' utile e puo' soddisfare un bisogno",
+      "E' disponibile in quantita' limitata, e' utile e soddisfa un bisogno",
+      "E' disponibile in quantita' limitata, non e' necessariamente utile, ma deve soddisfare un bisogno"
+    ],
+    "correct": 1,
+    "explanation": "Un bene economico deve avere tre caratteristiche: utilita' (capacita' di soddisfare un bisogno), scarsita' (disponibilita' limitata rispetto ai bisogni) e accessibilita'. Se fosse disponibile in quantita' illimitata sarebbe un bene libero, non economico."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 30,
+    "text": "Fra le condizioni influenti sui valori immobiliari si ha:",
+    "options": [
+      "L'amenita' della zona.",
+      "La solvibilita' del potenziale acquirente.",
+      "La presenza di agenzie immobiliari."
+    ],
+    "correct": 0,
+    "explanation": "L'amenita' della zona (panoramicita', tranquillita', bellezza del contesto) e' una caratteristica estrinseca che influenza significativamente il valore di un immobile. La solvibilita' dell'acquirente e la presenza di agenzie non sono fattori che influenzano il valore intrinseco del bene."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 31,
+    "text": "Al Catasto dei terreni le variazioni oggettive riguardano:",
+    "options": [
+      "Il trasferimento di una o piu' particelle per avvenuta compravendita",
+      "Le caratteristiche fisiche e di classamento delle particelle",
+      "Variazioni degli intestati delle particelle"
+    ],
+    "correct": 1,
+    "explanation": "Le variazioni oggettive riguardano le caratteristiche fisiche del bene (frazionamenti, cambi di coltura, nuove costruzioni) e il classamento (categoria, classe, consistenza). Il trasferimento di proprieta' e il cambio di intestazione sono variazioni soggettive (voltura)."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 32,
+    "text": "Ai fini della stima per capitalizzazione dei redditi gli scomodi:",
+    "options": [
+      "Aumentano il tasso di capitalizzazione",
+      "Riducono il tasso di capitalizzazione",
+      "Non modificano il tasso di capitalizzazione"
+    ],
+    "correct": 0,
+    "explanation": "Gli scomodi (fattori negativi come rumorosita', cattiva esposizione, piano basso senza ascensore) aumentano il tasso di capitalizzazione, perche' l'investitore richiede un rendimento maggiore per compensare il rischio/disagio. Un tasso piu' alto riduce il valore capitalizzato."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 33,
+    "text": "Un ettaro corrisponde a:",
+    "options": [
+      "10.000 mq",
+      "100 mq",
+      "1 mq"
+    ],
+    "correct": 0,
+    "explanation": "Un ettaro (ha) equivale a 10.000 metri quadrati, ovvero un quadrato di 100 metri di lato. E' l'unita' di misura standard per le superfici agrarie. 100 mq corrispondono a un'ara."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 34,
+    "text": "Un'unita' immobiliare urbana viene identificata con tre numeri riferiti a:",
+    "options": [
+      "tariffa, partita e livello di piano",
+      "tariffa, categoria e classe",
+      "foglio, mappale e subalterno"
+    ],
+    "correct": 2,
+    "explanation": "L'identificativo catastale di un'unita' immobiliare urbana e' composto da tre numeri: foglio (porzione di territorio comunale), mappale o particella (porzione di fabbricato nel foglio), e subalterno (singola unita' immobiliare all'interno del mappale)."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 35,
+    "text": "Si dice che una caratteristica e' ordinaria se:",
+    "options": [
+      "Risulta la piu' frequente.",
+      "Si ritiene la piu' idonea nell'attuale situazione.",
+      "Ha scarsa influenza sul mercato."
+    ],
+    "correct": 0,
+    "explanation": "In estimo, una caratteristica si definisce ordinaria quando e' la piu' frequente, la piu' comune nella zona e nel tipo di bene considerato. L'ordinarita' si basa sulla frequenza statistica, non sull'idoneita' o sull'influenza sul mercato."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 36,
+    "text": "In caso di compravendita, la presenza di una locazione determina una diminuzione del valore di mercato",
+    "options": [
+      "sempre uguale senza riferimenti al tipo di contratto in corso",
+      "diversa a seconda del bene e del tipo di contratto di locazione",
+      "diversa a seconda del tipo di contratto di locazione"
+    ],
+    "correct": 1,
+    "explanation": "La diminuzione di valore causata dalla presenza di una locazione varia in base sia al tipo di bene (residenziale, commerciale, industriale) sia al tipo di contratto (canone libero, concordato, durata residua, condizioni contrattuali). Entrambi i fattori influenzano l'entita' del deprezzamento."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 37,
+    "text": "Le stime cauzionali stabiliscono di solito un valore del bene su cui accendere un mutuo ipotecario",
+    "options": [
+      "uguale al valore di mercato del bene stesso",
+      "inferiore al valore di mercato del bene stesso",
+      "superiore al valore di mercato del bene stesso"
+    ],
+    "correct": 1,
+    "explanation": "Le stime cauzionali (per la concessione di mutui ipotecari) stabiliscono un valore prudenziale del bene, tipicamente inferiore al valore di mercato, per garantire alla banca un margine di sicurezza (loan-to-value generalmente 70-80%)."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 38,
+    "text": "Quali metodologie di stima sintetica sono corrette?",
+    "options": [
+      "Parametrica, per capitalizzazione dei redditi, per valori tipici",
+      "Per coefficienti di differenziazione, per valori unitari",
+      "Multiparametrica, con computo metrico estimativo"
+    ],
+    "correct": 0,
+    "explanation": "Le metodologie di stima sintetica includono: la stima parametrica (per valori unitari), la capitalizzazione dei redditi e la stima per valori tipici. Il computo metrico estimativo e' una stima analitica, non sintetica.",
+    "confidence": "medium"
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 39,
+    "text": "Oggetto dell'accertamento del catasto dei fabbricati e':",
+    "options": [
+      "la particella edilizia per l'inserimento nel foglio di mappa.",
+      "i soggetti a cui il fabbricato urbano e' intestato.",
+      "l'unita' immobiliare urbana."
+    ],
+    "correct": 2,
+    "explanation": "L'oggetto dell'accertamento del catasto dei fabbricati (NCEU) e' l'unita' immobiliare urbana, intesa come ogni parte di immobile che nello stato in cui si trova e' di per se' utile e atta a produrre un reddito proprio. Non la particella edilizia ne' i soggetti intestatari."
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 40,
+    "text": "Ci sono diversi metodi per l'estinzione del debito, in Italia si utilizza?",
+    "options": [
+      "metodo francese",
+      "metodo tedesco",
+      "metodo americano"
+    ],
+    "correct": 0,
+    "explanation": "In Italia il metodo di ammortamento dei mutui piu' diffuso e' il metodo francese (a rate costanti), in cui ogni rata comprende una quota capitale crescente e una quota interessi decrescente. Il metodo tedesco e americano sono usati in altri paesi."
+  }
+]

@@ -1,0 +1,754 @@
+[
+  {
+    "id": "OR-NO-095",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Usufrutto (cessione, durata)",
+    "answer": "L'usufrutto e' cedibile a terzi salvo divieto nel titolo, ma la durata resta legata alla vita dell'usufruttuario originario (o max 30 anni se persona giuridica). Si estingue per morte, rinuncia, prescrizione ventennale, consolidazione o perimento della cosa."
+  },
+  {
+    "id": "OR-NO-096",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Cosa significa \"concorsuale\"?",
+    "answer": "Si riferisce alle procedure concorsuali (fallimento, concordato preventivo, liquidazione giudiziale) che coinvolgono tutti i creditori di un'impresa insolvente. Lo scopo e' garantire la par condicio creditorum, cioe' il trattamento equo di tutti i creditori."
+  },
+  {
+    "id": "OR-NO-097",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Cos'e' la novazione?",
+    "answer": "La novazione (art. 1230 c.c.) estingue un'obbligazione esistente sostituendola con una nuova, diversa per oggetto o titolo. Il debito vecchio si estingue con tutti i suoi accessori (garanzie, interessi). Non e' novazione il semplice cambio delle modalita' di pagamento."
+  },
+  {
+    "id": "OR-NO-098",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Si parla tanto della privacy: cos'e' e perche' secondo lei e' importante per gli agenti immobiliari?",
+    "answer": "La privacy tutela i dati personali delle persone (Regolamento UE 2016/679 - GDPR). Per l'agente immobiliare e' fondamentale perche' tratta dati sensibili dei clienti (documenti, redditi, situazione patrimoniale) e deve raccogliere il consenso informato al trattamento."
+  },
+  {
+    "id": "OR-NO-099",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Antiriciclaggio",
+    "answer": "La normativa antiriciclaggio (D.Lgs. 231/2007) impone agli agenti immobiliari obblighi di adeguata verifica della clientela, conservazione dei dati e segnalazione di operazioni sospette. I pagamenti superiori a determinate soglie devono essere tracciabili."
+  },
+  {
+    "id": "OR-NO-100",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Cosa si intende per usucapione? Fare esempi",
+    "answer": "L'usucapione (art. 1158 c.c.) e' l'acquisto della proprieta' a titolo originario tramite possesso continuato, pacifico e pubblico per 20 anni (10 anni con buona fede e titolo trascritto). Esempio: chi coltiva un terreno abbandonato per 20 anni ne diventa proprietario."
+  },
+  {
+    "id": "OR-NO-101",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Come si interrompe l'usucapione?",
+    "answer": "L'usucapione si interrompe con un atto di rivendicazione del proprietario (es. citazione in giudizio, diffida) o con la perdita del possesso da parte dell'usucapiente per oltre un anno. L'interruzione fa ricominciare da zero il conteggio dei 20 anni."
+  },
+  {
+    "id": "OR-NO-102",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Cos'e' il contratto di fidejussione?",
+    "answer": "La fidejussione (art. 1936 c.c.) e' una garanzia personale con cui un soggetto (fidejussore) si obbliga verso il creditore a garantire l'adempimento dell'obbligazione del debitore principale. Il fidejussore risponde con tutto il proprio patrimonio, in solido con il debitore."
+  },
+  {
+    "id": "OR-NO-103",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Cos'e' un contratto reale? Significato ed esempi",
+    "answer": "Il contratto reale si perfeziona non con il semplice consenso ma con la consegna materiale della cosa (traditio). Esempi: mutuo (consegna del denaro), comodato (consegna del bene), pegno (consegna del bene mobile), deposito."
+  },
+  {
+    "id": "OR-NO-104",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Differenza tra contratto reale e contratto ad effetti reali",
+    "answer": "Il contratto reale si perfeziona con la consegna della cosa (es. mutuo, pegno). Il contratto ad effetti reali trasferisce la proprieta' con il solo consenso delle parti (es. compravendita, art. 1376 c.c.). Sono concetti diversi: uno riguarda la formazione, l'altro gli effetti."
+  },
+  {
+    "id": "OR-NO-105",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Che tipo di contratto e' la donazione?",
+    "answer": "La donazione (art. 769 c.c.) e' un contratto a titolo gratuito con cui il donante arricchisce il donatario disponendo di un proprio diritto o assumendo un'obbligazione. Richiede la forma dell'atto pubblico con due testimoni, a pena di nullita'."
+  },
+  {
+    "id": "OR-NO-106",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Caratteristiche della donazione",
+    "answer": "La donazione e' un contratto formale (atto pubblico + 2 testimoni), a titolo gratuito, con spirito di liberalita'. E' revocabile per ingratitudine o sopravvenienza di figli. E' soggetta a riduzione se lede la quota di legittima degli eredi necessari."
+  },
+  {
+    "id": "OR-NO-107",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Perche' si dice che la donazione \"e' rischiosa\"?",
+    "answer": "Perche' gli eredi legittimari (coniuge, figli, ascendenti) possono impugnare la donazione con azione di riduzione se lede la loro quota di legittima, anche dopo anni e contro terzi acquirenti. Questo rende gli immobili donati difficili da vendere e da ipotecare per mutui."
+  },
+  {
+    "id": "OR-NO-108",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Nuovo regolamento privacy -- il GDPR puo' interessare l'agente d'affari in mediazione? Perche'?",
+    "answer": "Si'. Il GDPR (Reg. UE 2016/679) si applica a chiunque tratti dati personali. L'agente immobiliare raccoglie dati identificativi, reddituali e patrimoniali dei clienti, quindi deve fornire informativa, ottenere consenso, garantire sicurezza dei dati e nominare un responsabile del trattamento."
+  },
+  {
+    "id": "OR-NO-109",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Normativa antiriciclaggio: cos'e' e perche' e' tanto importante nel settore immobiliare?",
+    "answer": "Il D.Lgs. 231/2007 impone obblighi di identificazione del cliente, tracciabilita' dei pagamenti e segnalazione di operazioni sospette. Nel settore immobiliare e' cruciale perche' gli immobili sono uno dei principali veicoli di riciclaggio di denaro illecito."
+  },
+  {
+    "id": "OR-NO-110",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Cos'e' il contratto preliminare di compravendita?",
+    "answer": "Il preliminare (art. 1351 c.c.) e' il contratto con cui le parti si obbligano a stipulare un futuro contratto definitivo. Non trasferisce la proprieta' ma crea un obbligo a contrarre. Deve avere forma scritta e contenere gli elementi essenziali del definitivo."
+  },
+  {
+    "id": "OR-NO-111",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Quali sono gli elementi necessari del contratto?",
+    "answer": "Gli elementi essenziali del contratto (art. 1325 c.c.) sono quattro: accordo delle parti, causa (funzione economico-sociale), oggetto (possibile, lecito, determinato o determinabile) e forma (quando prescritta dalla legge). La mancanza di uno causa nullita'."
+  },
+  {
+    "id": "OR-NO-112",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "In mancanza degli elementi minimi il contratto e' valido?",
+    "answer": "No. Se manca anche uno solo dei quattro elementi essenziali (accordo, causa, oggetto, forma ad substantiam), il contratto e' nullo (art. 1418 c.c.). La nullita' e' imprescrittibile, rilevabile d'ufficio e il contratto non puo' essere convalidato."
+  },
+  {
+    "id": "OR-NO-113",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Quali sono gli elementi del possesso?",
+    "answer": "Il possesso (art. 1140 c.c.) ha due elementi: il corpus (potere materiale di fatto sulla cosa, cioe' la disponibilita' fisica) e l'animus possidendi (volonta' di comportarsi come proprietario). Se manca l'animus, si ha semplice detenzione."
+  },
+  {
+    "id": "OR-NO-114",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Servitu' (volontaria, coattiva, apparenti o non...)",
+    "answer": "La servitu' prediale (art. 1027 c.c.) e' un peso su un fondo servente a vantaggio di un fondo dominante. Volontaria: nasce da contratto o testamento. Coattiva: imposta dalla legge (es. fondo intercluso). Apparente: con opere visibili (es. acquedotto). Non apparente: senza opere visibili (es. divieto di costruire)."
+  },
+  {
+    "id": "OR-NO-115",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Contratto di locazione a canone concordato, chi lo fa, perche', chi stabilisce il prezzo, risparmio fiscale.",
+    "answer": "Il canone concordato (L. 431/1998) prevede un canone fissato entro limiti stabiliti dagli accordi tra organizzazioni di proprietari e inquilini. Vantaggi: aliquota cedolare secca ridotta al 10%, riduzione IMU e base imponibile IRPEF del 30%. Il canone e' inferiore a quello di mercato."
+  },
+  {
+    "id": "OR-NO-116",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Usufrutto diritti e doveri dell'usufruttuario",
+    "answer": "Diritti: godere del bene e trarne i frutti, cedere l'usufrutto, dare in locazione. Doveri: redigere inventario iniziale, prestare cauzione, sostenere la manutenzione ordinaria, conservare la destinazione economica, restituire il bene alla scadenza. La manutenzione straordinaria spetta al nudo proprietario."
+  },
+  {
+    "id": "OR-NO-117",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Evizione",
+    "answer": "L'evizione (artt. 1483-1489 c.c.) si verifica quando il compratore viene privato del bene da un terzo che vanta un diritto anteriore alla vendita. Il venditore deve garantire dall'evizione: in caso di evizione totale deve restituire il prezzo e risarcire il danno; in caso di evizione parziale, riduzione del prezzo o risoluzione."
+  },
+  {
+    "id": "OR-NO-118",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Definizione di societa'",
+    "answer": "La societa' (art. 2247 c.c.) e' il contratto con cui due o piu' persone conferiscono beni o servizi per l'esercizio in comune di un'attivita' economica allo scopo di dividerne gli utili. E' un contratto plurilaterale con comunione di scopo."
+  },
+  {
+    "id": "OR-NO-119",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Qual e' lo scopo finale di un contratto societario?",
+    "answer": "Lo scopo e' la divisione degli utili derivanti dall'esercizio in comune di un'attivita' economica (scopo lucrativo, art. 2247 c.c.). Eccezione: le societa' cooperative hanno scopo mutualistico, cioe' fornire beni o servizi ai soci a condizioni vantaggiose."
+  },
+  {
+    "id": "OR-NO-120",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Cosa sono gli utili",
+    "answer": "Gli utili sono i guadagni netti della societa', cioe' la differenza positiva tra ricavi e costi dell'esercizio. Vengono ripartiti tra i soci in proporzione alle quote o azioni possedute, dopo l'approvazione del bilancio e le eventuali riserve obbligatorie."
+  },
+  {
+    "id": "OR-NO-121",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Societa' di persone",
+    "answer": "Le societa' di persone (S.S., S.N.C., S.A.S.) hanno autonomia patrimoniale imperfetta: i soci rispondono illimitatamente e solidalmente con il proprio patrimonio personale per i debiti sociali. Non hanno personalita' giuridica. Regime fiscale a trasparenza (IRPEF in capo ai soci)."
+  },
+  {
+    "id": "OR-NO-122",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Societa' di capitali",
+    "answer": "Le societa' di capitali (S.R.L., S.P.A., S.A.P.A.) hanno autonomia patrimoniale perfetta e personalita' giuridica. I soci rispondono solo con il capitale conferito. Pagano IRES (24%) e richiedono contabilita' ordinaria con bilancio depositato."
+  },
+  {
+    "id": "OR-NO-123",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "SNC",
+    "answer": "La S.N.C. (Societa' in Nome Collettivo, artt. 2291-2312 c.c.) e' una societa' di persone in cui tutti i soci rispondono illimitatamente, solidalmente e sussidiariamente per le obbligazioni sociali. Tutti i soci possono essere amministratori. Non ha personalita' giuridica."
+  },
+  {
+    "id": "OR-NO-124",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Cos'e' l'imprenditore commerciale?",
+    "answer": "L'imprenditore commerciale (art. 2195 c.c.) e' chi esercita professionalmente un'attivita' industriale, di intermediazione, di trasporto, bancaria o assicurativa. Ha obblighi specifici: iscrizione al Registro Imprese, tenuta delle scritture contabili ed e' soggetto a fallimento."
+  },
+  {
+    "id": "OR-NO-125",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Qual e' la differenza tra le due tipologie di soci in una SAS?",
+    "answer": "Nella S.A.S. (artt. 2313-2324 c.c.) i soci accomandatari gestiscono la societa' e rispondono illimitatamente e solidalmente con il patrimonio personale. I soci accomandanti apportano solo capitale e rispondono limitatamente al conferimento, senza poter gestire la societa'."
+  },
+  {
+    "id": "OR-NO-126",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Cosa succede se un socio accomandante si infila nella gestione ordinaria?",
+    "answer": "Se l'accomandante viola il divieto di ingerenza nella gestione (art. 2320 c.c.), perde il beneficio della responsabilita' limitata e risponde illimitatamente e solidalmente come un accomandatario per tutte le obbligazioni sociali."
+  },
+  {
+    "id": "OR-NO-127",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Tipi di societa' di capitali",
+    "answer": "Le societa' di capitali sono: S.R.L. (capitale diviso in quote, minimo 1 euro per S.R.L.S. o 10.000 euro), S.P.A. (capitale diviso in azioni, minimo 50.000 euro), S.A.P.A. (come S.A.S. ma con azioni) e Societa' Cooperativa (scopo mutualistico)."
+  },
+  {
+    "id": "OR-NO-128",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Autonomia patrimoniale",
+    "answer": "L'autonomia patrimoniale indica il grado di separazione tra patrimonio della societa' e patrimonio personale dei soci. E' imperfetta nelle societa' di persone (i creditori sociali possono aggredire i beni personali dei soci) e perfetta nelle societa' di capitali (i soci rischiano solo il conferimento)."
+  },
+  {
+    "id": "OR-NO-129",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Societa' semplice",
+    "answer": "La S.S. (artt. 2251-2290 c.c.) e' una societa' di persone che NON puo' svolgere attivita' commerciale. Usata per gestione patrimoni, investimenti, attivita' agricole. Non e' soggetta a fallimento. I soci rispondono illimitatamente e solidalmente per le obbligazioni sociali."
+  },
+  {
+    "id": "OR-NO-130",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Differenza, secondo il codice civile, tra azienda, ditta e impresa (con esempi)",
+    "answer": "L'impresa e' l'attivita' economica organizzata (art. 2082 c.c.). L'azienda e' il complesso di beni organizzati per l'esercizio dell'impresa (art. 2555 c.c.), es. locali, macchinari, merci. La ditta e' il nome commerciale con cui l'imprenditore opera sul mercato (art. 2563 c.c.)."
+  },
+  {
+    "id": "OR-NO-131",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Differenza tra rappresentanza e amministrazione (si riferiva ai soci della SNC-SAS-SPA)",
+    "answer": "L'amministrazione e' il potere di gestione interna della societa' (decidere, organizzare). La rappresentanza e' il potere di agire in nome e per conto della societa' verso i terzi (firmare contratti, stare in giudizio). Un socio puo' avere l'amministrazione senza la rappresentanza."
+  },
+  {
+    "id": "OR-NO-132",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Responsabilita' e retroattivita' in riferimento al divieto di ingerenza",
+    "answer": "Se l'accomandante viola il divieto di ingerenza (art. 2320 c.c.), la responsabilita' illimitata ha effetto retroattivo: risponde per tutte le obbligazioni sociali, anche quelle sorte prima dell'ingerenza. Puo' inoltre essere escluso dalla societa'."
+  },
+  {
+    "id": "OR-NO-133",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Cos'e' l'ipoteca?",
+    "answer": "L'ipoteca (art. 2808 c.c.) e' un diritto reale di garanzia su beni immobili o mobili registrati. Il debitore conserva il possesso del bene. Si costituisce con iscrizione nei registri immobiliari, dura 20 anni rinnovabili e attribuisce al creditore il diritto di prelazione in caso di inadempimento."
+  },
+  {
+    "id": "OR-NO-134",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Come si costituisce l'ipoteca?",
+    "answer": "L'ipoteca si costituisce con l'iscrizione nei registri immobiliari presso la Conservatoria (oggi Agenzia delle Entrate). Senza iscrizione non ha effetto. Puo' essere volontaria (accordo tra le parti), giudiziale (sentenza/decreto ingiuntivo) o legale (prevista dalla legge)."
+  },
+  {
+    "id": "OR-NO-135",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Cosa sono i \"gradi\" dell'ipoteca?",
+    "answer": "Il grado dell'ipoteca e' determinato dall'ordine cronologico di iscrizione nei registri immobiliari. La prima ipoteca iscritta ha grado 1 e viene soddisfatta per prima. Se residua, si soddisfa la seconda, e cosi' via. Il grado determina la priorita' tra creditori ipotecari."
+  },
+  {
+    "id": "OR-NO-136",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Come puo' nascere l'ipoteca?",
+    "answer": "L'ipoteca puo' nascere in tre modi: volontaria (per accordo tra le parti, tipica del mutuo bancario), giudiziale (da sentenza di condanna o decreto ingiuntivo), legale (nasce direttamente dalla legge, es. ipoteca del venditore a garanzia del pagamento del prezzo, art. 2817 c.c.)."
+  },
+  {
+    "id": "OR-NO-137",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Quanto dura l'ipoteca?",
+    "answer": "L'ipoteca ha efficacia per 20 anni dalla data di iscrizione. Se non viene rinnovata prima della scadenza, perde effetto. La rinnovazione deve essere richiesta dal creditore e iscritta nei registri immobiliari."
+  },
+  {
+    "id": "OR-NO-138",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Per quali motivi si puo' estinguere l'ipoteca?",
+    "answer": "L'ipoteca si estingue per: pagamento integrale del debito garantito, scadenza del termine ventennale senza rinnovazione, rinuncia del creditore, perimento del bene, cancellazione ordinata dal giudice, o estinzione dell'obbligazione garantita per qualsiasi causa."
+  },
+  {
+    "id": "OR-NO-139",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Quali sono i beni oggetto di ipoteca?",
+    "answer": "L'ipoteca puo' gravare su beni immobili (terreni, fabbricati), beni mobili registrati (autoveicoli, navi, aeromobili), usufrutto su immobili, diritto di superficie e rendite dello Stato. Non puo' gravare su beni mobili non registrati (per quelli si usa il pegno)."
+  },
+  {
+    "id": "OR-NO-140",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Cos'e' il leasing?",
+    "answer": "Il leasing (locazione finanziaria) e' un contratto atipico con cui un soggetto (concedente) acquista un bene e lo cede in uso a un utilizzatore dietro pagamento di canoni periodici. Alla scadenza, l'utilizzatore puo' riscattare il bene pagando un prezzo residuo."
+  },
+  {
+    "id": "OR-NO-141",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Cos'e' il piano di ammortamento?",
+    "answer": "Il piano di ammortamento e' il prospetto che descrive come un debito (mutuo o leasing) viene rimborsato nel tempo. Indica il numero e l'importo delle rate, la suddivisione tra quota capitale e quota interessi, e il debito residuo dopo ogni pagamento."
+  },
+  {
+    "id": "OR-NO-142",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Come e' composto il canone leasing?",
+    "answer": "Il canone leasing e' composto da una quota capitale (rimborso del valore del bene), una quota interessi (remunerazione del finanziamento) e una quota servizi (assicurazione, manutenzione se prevista). Il primo canone (maxi-canone) e' spesso piu' elevato."
+  },
+  {
+    "id": "OR-NO-143",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Quali sono gli obblighi delle parti nel contratto di compravendita?",
+    "answer": "Il venditore (art. 1476 c.c.) deve: consegnare la cosa, far acquistare la proprieta', garantire dall'evizione e dai vizi. Il compratore (art. 1498 c.c.) deve: pagare il prezzo nel termine e luogo stabiliti. Le spese della vendita sono a carico del compratore salvo patto contrario."
+  },
+  {
+    "id": "OR-NO-144",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "La clausola penale",
+    "answer": "La clausola penale (art. 1382 c.c.) e' il patto con cui le parti fissano in anticipo l'importo del risarcimento in caso di inadempimento o ritardo. Il creditore non puo' chiedere di piu', salvo espressa previsione. Il giudice puo' ridurla se manifestamente eccessiva (art. 1384 c.c.)."
+  },
+  {
+    "id": "OR-NO-145",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Impresa commerciale, attivita' connesse e vincoli",
+    "answer": "L'impresa commerciale (art. 2195 c.c.) comprende attivita' industriali, di intermediazione, trasporto, bancarie e assicurative. Le attivita' connesse sono quelle accessorie all'attivita' principale. L'imprenditore commerciale e' vincolato a: iscrizione al Registro Imprese, scritture contabili, e soggezione al fallimento."
+  },
+  {
+    "id": "OR-NO-146",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Cos'e' il fallimento?",
+    "answer": "Il fallimento (oggi liquidazione giudiziale, D.Lgs. 14/2019) e' la procedura concorsuale che si apre quando un imprenditore commerciale e' insolvente, cioe' non e' in grado di adempiere regolarmente alle proprie obbligazioni. Il patrimonio viene liquidato per soddisfare i creditori."
+  },
+  {
+    "id": "OR-NO-147",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Fallimento ed eventuali danni ai creditori",
+    "answer": "Nel fallimento i creditori vengono soddisfatti secondo un ordine di priorita': prima i privilegiati (ipotecari, pignoratizi), poi i chirografari (senza garanzia). Se l'attivo non basta, i creditori subiscono una perdita proporzionale. Il curatore gestisce la liquidazione nell'interesse di tutti i creditori."
+  },
+  {
+    "id": "OR-NO-148",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Cosa sono e quali sono le societa' di capitali?",
+    "answer": "Le societa' di capitali hanno autonomia patrimoniale perfetta e personalita' giuridica. Sono: S.R.L. (capitale in quote, minimo 10.000 euro), S.P.A. (capitale in azioni, minimo 50.000 euro), S.A.P.A. (accomandita per azioni) e Societa' Cooperativa (scopo mutualistico)."
+  },
+  {
+    "id": "OR-NO-149",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Cosa sono e quali sono le societa' di persone?",
+    "answer": "Le societa' di persone hanno autonomia patrimoniale imperfetta e non hanno personalita' giuridica. Sono: Societa' Semplice (S.S., solo attivita' non commerciale), Societa' in Nome Collettivo (S.N.C., tutti responsabili illimitatamente) e Societa' in Accomandita Semplice (S.A.S., due categorie di soci)."
+  },
+  {
+    "id": "OR-NO-150",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Quali sono le responsabilita' dei soci?",
+    "answer": "Nelle societa' di persone i soci rispondono illimitatamente e solidalmente (nella S.A.S. solo gli accomandatari). Nelle societa' di capitali i soci rispondono solo con il capitale conferito. \"Illimitatamente\" = con tutto il patrimonio; \"solidalmente\" = il creditore puo' chiedere tutto a ciascun socio."
+  },
+  {
+    "id": "OR-NO-151",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Quali sono le cause di scioglimento di una societa'?",
+    "answer": "Le cause di scioglimento sono: decorso del termine, conseguimento o impossibilita' dell'oggetto sociale, volonta' dei soci, riduzione dei soci sotto il minimo legale, cause previste dall'atto costitutivo, fallimento, e nelle societa' di persone anche la morte o il recesso di un socio (salvo clausola di continuazione)."
+  },
+  {
+    "id": "OR-NO-152",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Spiegazione dettagliata di \"illimitato, solidale e sussidiario\"",
+    "answer": "Illimitato: il socio risponde con tutto il proprio patrimonio personale, senza limiti. Solidale: il creditore puo' chiedere l'intero debito a qualsiasi socio (che ha poi regresso verso gli altri). Sussidiario: i creditori devono prima escutere il patrimonio sociale, e solo se insufficiente aggredire quello dei soci."
+  },
+  {
+    "id": "OR-NO-153",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Cos'e' l'azienda?",
+    "answer": "L'azienda (art. 2555 c.c.) e' il complesso dei beni organizzati dall'imprenditore per l'esercizio dell'impresa. Comprende beni materiali (locali, attrezzature, merci) e immateriali (avviamento, marchi, brevetti, clientela). Non va confusa con l'impresa, che e' l'attivita' economica."
+  },
+  {
+    "id": "OR-NO-154",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Cosa comporta il trasferimento dell'azienda?",
+    "answer": "Nel trasferimento d'azienda (art. 2556 c.c.) passano al cessionario: beni aziendali, contratti non personali, crediti (se pubblicati sulla Gazzetta Ufficiale) e debiti (se risultanti dalle scritture contabili, con responsabilita' solidale cedente-cessionario). Richiede forma scritta e iscrizione al Registro Imprese."
+  },
+  {
+    "id": "OR-NO-155",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Nel trasferimento di azienda devono essere trasferiti tutti i beni dell'azienda?",
+    "answer": "No. Le parti possono escludere singoli beni dal trasferimento, purche' cio' sia espressamente previsto nel contratto. Tuttavia, deve essere trasferito un complesso di beni idoneo a costituire un'azienda funzionante. L'avviamento si trasferisce automaticamente."
+  },
+  {
+    "id": "OR-NO-156",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Autonomia patrimoniale perfetta ed imperfetta",
+    "answer": "Perfetta (societa' di capitali): il patrimonio della societa' e' completamente separato da quello dei soci; i creditori sociali possono aggredire solo il patrimonio della societa'. Imperfetta (societa' di persone): i creditori sociali, esaurito il patrimonio sociale, possono aggredire il patrimonio personale dei soci."
+  },
+  {
+    "id": "OR-NO-157",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Quali sono gli effetti della messa in mora del debitore?",
+    "answer": "La mora del debitore (art. 1219 c.c.) produce: decorrenza degli interessi moratori, passaggio del rischio per il perimento fortuito della cosa al debitore, e risarcimento del danno da ritardo. La costituzione in mora avviene con intimazione scritta ad adempiere."
+  },
+  {
+    "id": "OR-NO-158",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Valutazione di eventuali benefici fiscali con cedolare secca rispetto al regime ordinario",
+    "answer": "La cedolare secca sostituisce IRPEF, addizionali e imposta di registro con un'aliquota fissa: 21% per canone libero, 10% per canone concordato. Conviene quando l'aliquota IRPEF marginale del proprietario supera il 21%. Non si possono aggiornare i canoni con l'ISTAT."
+  },
+  {
+    "id": "OR-NO-159",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Possibilita' di mettere a reddito l'unita' immobiliare con ipotesi di canone concordato/libero/transitorio",
+    "answer": "Canone libero (4+4): il proprietario fissa liberamente il canone. Canone concordato (3+2): canone entro limiti degli accordi territoriali, con vantaggi fiscali. Transitorio (1-18 mesi): per esigenze temporanee documentate. La scelta dipende da zona, domanda e convenienza fiscale."
+  },
+  {
+    "id": "OR-NO-160",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Cespiti aziendali",
+    "answer": "I cespiti aziendali sono i beni durevoli che compongono il patrimonio dell'azienda: immobili, impianti, macchinari, attrezzature, automezzi, mobili, brevetti, marchi. Sono iscritti nello stato patrimoniale e soggetti ad ammortamento, cioe' la ripartizione del costo lungo la vita utile del bene."
+  },
+  {
+    "id": "OR-NO-161",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Cos'e' il reverse charge?",
+    "answer": "Il reverse charge (inversione contabile) e' un meccanismo IVA in cui l'obbligo di versare l'imposta passa dal venditore all'acquirente. Si applica in edilizia (subappalti), cessioni di immobili strumentali e operazioni intracomunitarie. Serve a contrastare le frodi fiscali."
+  },
+  {
+    "id": "OR-NO-162",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Impresa familiare e differenza con le altre societa' (specificare perche' non e' una societa')",
+    "answer": "L'impresa familiare (art. 230-bis c.c.) e' un'impresa individuale in cui collaborano familiari del titolare. Non e' una societa' perche' manca il contratto sociale: il titolare e' l'unico imprenditore e risponde da solo. I familiari hanno diritto a partecipazione agli utili e agli incrementi."
+  },
+  {
+    "id": "OR-NO-163",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Rischio d'impresa",
+    "answer": "Il rischio d'impresa e' la possibilita' di subire perdite economiche nello svolgimento dell'attivita'. E' un elemento essenziale dell'impresa: l'imprenditore sopporta il rischio di non coprire i costi, di non ottenere utili o di perdere il capitale investito. E' inseparabile dalla figura dell'imprenditore."
+  },
+  {
+    "id": "OR-NO-164",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Compagine sociale",
+    "answer": "La compagine sociale e' l'insieme dei soci che compongono una societa'. Definisce la struttura proprietaria: chi sono i soci, quante quote o azioni detengono, e i rapporti di forza interni. Puo' cambiare nel tempo con cessioni di quote, aumenti di capitale o ingresso di nuovi soci."
+  },
+  {
+    "id": "OR-NO-165",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Definizione imprenditore con richiami allo schema organizzativo della S.P.A",
+    "answer": "L'imprenditore (art. 2082 c.c.) e' chi esercita professionalmente un'attivita' economica organizzata al fine della produzione o dello scambio. Nella S.P.A. l'organizzazione prevede: assemblea dei soci (decisioni), consiglio di amministrazione (gestione), collegio sindacale (controllo)."
+  },
+  {
+    "id": "OR-NO-166",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Differenza tra azienda ed impresa",
+    "answer": "L'impresa e' l'attivita' economica organizzata svolta dall'imprenditore (art. 2082 c.c.), cioe' un concetto dinamico. L'azienda e' il complesso dei beni organizzati per esercitare l'impresa (art. 2555 c.c.), cioe' un concetto statico. L'impresa usa l'azienda come strumento."
+  },
+  {
+    "id": "OR-NO-167",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "L'esercizio dell'impresa puo' essere collettivo?",
+    "answer": "Si'. L'impresa collettiva si ha quando piu' persone esercitano insieme un'attivita' economica organizzata, tipicamente attraverso una societa' (di persone o di capitali). Il contratto di societa' (art. 2247 c.c.) e' lo strumento giuridico per l'esercizio collettivo dell'impresa."
+  },
+  {
+    "id": "OR-NO-168",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Societa' di persone e societa' di capitale: quali sono le differenze nelle obbligazioni sociali?",
+    "answer": "Nelle societa' di persone i soci rispondono illimitatamente e solidalmente per le obbligazioni sociali (con beneficio di preventiva escussione del patrimonio sociale). Nelle societa' di capitali i soci rispondono solo con il capitale conferito; i creditori possono aggredire solo il patrimonio della societa'."
+  },
+  {
+    "id": "OR-NO-169",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Nelle societa' di persone cosa si deve dichiarare ai fini fiscali?",
+    "answer": "Le societa' di persone sono soggette a trasparenza fiscale: il reddito prodotto dalla societa' viene imputato ai singoli soci in proporzione alla quota di partecipazione, indipendentemente dalla distribuzione. Ogni socio dichiara la propria quota nella dichiarazione IRPEF personale."
+  },
+  {
+    "id": "OR-NO-170",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Contratto di franchising: perche' e' atipico?",
+    "answer": "Il franchising e' atipico perche' non e' disciplinato dal Codice Civile tra i contratti nominati, ma da una legge speciale (L. 129/2004). Un affiliante concede all'affiliato il diritto di usare marchio, know-how e sistema commerciale in cambio di corrispettivi (fee d'ingresso e royalties)."
+  },
+  {
+    "id": "OR-NO-171",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Quali sono gli obblighi dell'imprenditore commerciale?",
+    "answer": "L'imprenditore commerciale deve: iscriversi al Registro delle Imprese, tenere le scritture contabili obbligatorie (libro giornale, libro degli inventari), conservare la corrispondenza commerciale per 10 anni. E' soggetto alle procedure concorsuali (fallimento/liquidazione giudiziale)."
+  },
+  {
+    "id": "OR-NO-172",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Cos'e' una SAS",
+    "answer": "La S.A.S. (Societa' in Accomandita Semplice, artt. 2313-2324 c.c.) e' una societa' di persone con due categorie di soci: accomandatari (gestiscono e rispondono illimitatamente) e accomandanti (conferiscono capitale e rispondono solo con esso). Ha autonomia patrimoniale imperfetta."
+  },
+  {
+    "id": "OR-NO-173",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Che tipo di autonomia ha la societa' di persone?",
+    "answer": "La societa' di persone ha autonomia patrimoniale imperfetta: il patrimonio sociale e' distinto da quello dei soci, ma se non basta a soddisfare i creditori sociali, questi possono aggredire il patrimonio personale dei soci illimitatamente responsabili (con beneficio di preventiva escussione)."
+  },
+  {
+    "id": "OR-NO-174",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Quali requisiti ha l'imprenditore commerciale?",
+    "answer": "L'imprenditore commerciale deve: esercitare un'attivita' economica (produzione o scambio di beni/servizi), in modo professionale (abituale, non occasionale), organizzata (con mezzi e collaboratori), e l'attivita' deve rientrare nelle categorie dell'art. 2195 c.c. (industria, intermediazione, trasporto, banca, assicurazione)."
+  },
+  {
+    "id": "OR-NO-175",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "L'imprenditore commerciale e' obbligato ad avere l'utile?",
+    "answer": "No. L'imprenditore ha lo scopo di produrre utili ma non l'obbligo di conseguirli. Il rischio d'impresa include la possibilita' di perdite. Tuttavia, perdite sistematiche possono portare all'insolvenza e quindi alle procedure concorsuali (fallimento/liquidazione giudiziale)."
+  },
+  {
+    "id": "OR-NO-176",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Chi sono i soggetti passivi del reddito d'impresa?",
+    "answer": "I soggetti passivi del reddito d'impresa sono: imprenditori individuali (tassati IRPEF), societa' di persone (trasparenza fiscale, IRPEF sui soci), societa' di capitali (tassate IRES al 24%). Anche gli enti commerciali e le stabili organizzazioni di soggetti non residenti producono reddito d'impresa."
+  },
+  {
+    "id": "OR-NO-177",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Cosa si intende per impresa collettiva?",
+    "answer": "L'impresa collettiva e' l'attivita' economica organizzata esercitata da piu' persone insieme, tipicamente attraverso un contratto di societa' (art. 2247 c.c.). Si distingue dall'impresa individuale perche' la titolarita' e il rischio sono condivisi tra i soci."
+  },
+  {
+    "id": "OR-NO-178",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Impresa individuale",
+    "answer": "L'impresa individuale e' gestita da una sola persona fisica (imprenditore) che ne e' l'unico titolare. Non c'e' separazione patrimoniale: l'imprenditore risponde con tutto il proprio patrimonio per i debiti dell'impresa. E' la forma piu' semplice, con costi di gestione minimi."
+  },
+  {
+    "id": "OR-NO-179",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Che reddito dichiarano i liberi professionisti?",
+    "answer": "I liberi professionisti dichiarano reddito di lavoro autonomo (art. 53 TUIR), non reddito d'impresa. E' determinato dalla differenza tra compensi percepiti e spese sostenute nell'esercizio della professione. Sono soggetti a IRPEF (o regime forfettario se ne hanno i requisiti)."
+  },
+  {
+    "id": "OR-NO-180",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Obblighi dell'imprenditore commerciale",
+    "answer": "Gli obblighi sono: iscrizione al Registro Imprese, tenuta delle scritture contabili (libro giornale, libro inventari), conservazione della corrispondenza per 10 anni. E' soggetto a fallimento (liquidazione giudiziale). Il piccolo imprenditore e' esonerato da scritture contabili e fallimento."
+  },
+  {
+    "id": "OR-NO-181",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Differenze tra imprenditore commerciale e non commerciale",
+    "answer": "L'imprenditore commerciale (art. 2195 c.c.) svolge attivita' industriale, intermediazione, trasporto, bancaria o assicurativa; e' obbligato a scritture contabili, iscrizione al Registro Imprese e soggetto a fallimento. L'imprenditore non commerciale (es. agricolo) non ha questi obblighi e non fallisce."
+  },
+  {
+    "id": "OR-NO-182",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Se nella vita volesse fare l'imprenditore come potrebbe operare?",
+    "answer": "Si puo' operare come impresa individuale (P.IVA, costi bassi ma responsabilita' illimitata), societa' di persone (S.N.C. o S.A.S., con soci ma responsabilita' illimitata per i gestori), o societa' di capitali (S.R.L. o S.P.A., patrimonio personale protetto ma costi maggiori)."
+  },
+  {
+    "id": "OR-NO-183",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Differenze tra piccolo e grande imprenditore",
+    "answer": "Il piccolo imprenditore (art. 2083 c.c.: coltivatore diretto, artigiano, piccolo commerciante) lavora prevalentemente con il proprio lavoro personale e familiare. Non e' soggetto a fallimento ne' a obbligo di scritture contabili. Il grande imprenditore ha organizzazione prevalente sul lavoro personale ed e' soggetto a tutti gli obblighi."
+  },
+  {
+    "id": "OR-NO-184",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Parliamo di cessione d'azienda: cosa si trasferisce e in che modo? Come vengono trattati i debiti, i crediti e i contratti?",
+    "answer": "Si trasferiscono beni, avviamento, contratti non personali. I debiti anteriori gravano solidalmente su cedente e cessionario se risultano dalle scritture contabili. I crediti passano al cessionario con pubblicazione in Gazzetta Ufficiale. Serve forma scritta e iscrizione al Registro Imprese."
+  },
+  {
+    "id": "OR-NO-185",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Cessione del ramo d'azienda: cos'e'?",
+    "answer": "La cessione di ramo d'azienda e' il trasferimento di una parte dell'azienda che costituisce un'articolazione funzionalmente autonoma, cioe' un complesso di beni organizzato e idoneo a svolgere un'attivita' economica indipendente. Si applicano le stesse regole della cessione d'azienda intera."
+  },
+  {
+    "id": "OR-NO-186",
+    "type": "flashcard",
+    "area": "commerciale",
+    "source": "paniere-orale",
+    "text": "Fai una descrizione del concordato preventivo e del concordato fallimentare",
+    "answer": "Il concordato preventivo (art. 160 L.F.) evita il fallimento: l'imprenditore in crisi propone ai creditori un piano di ristrutturazione o liquidazione. Il concordato fallimentare avviene durante il fallimento: il fallito propone ai creditori il pagamento parziale dei debiti per chiudere la procedura."
+  },
+  {
+    "id": "OR-NO-187",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Aste",
+    "answer": "L'asta giudiziaria e' la vendita forzata di beni (spesso immobili) disposta dal tribunale per soddisfare i creditori del debitore esecutato. Puo' essere con incanto (offerte pubbliche in aula) o senza incanto (offerte in busta chiusa). L'aggiudicazione avviene al miglior offerente."
+  },
+  {
+    "id": "OR-NO-188",
+    "type": "flashcard",
+    "area": "diritto-civile",
+    "source": "paniere-orale",
+    "text": "Funzionamento delle aste",
+    "answer": "Il tribunale pubblica l'avviso di vendita con descrizione, prezzo base e data. I partecipanti depositano cauzione (10%). Si svolgono con offerte al rialzo (incanto) o busta chiusa (senza incanto). L'aggiudicatario paga il saldo entro il termine fissato. Se deserta, si ribassa il prezzo e si ripete."
+  }
+]

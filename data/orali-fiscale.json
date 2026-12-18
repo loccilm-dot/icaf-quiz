@@ -1,0 +1,706 @@
+[
+  {
+    "id": "OR-FI-001",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "IRAP",
+    "answer": "Imposta Regionale sulle Attivita' Produttive, colpisce il valore della produzione netta. Aliquota base 3,9%, si applica a imprese e professionisti con organizzazione autonoma. E' l'unica imposta pagata a livello societario dalle societa' di persone."
+  },
+  {
+    "id": "OR-FI-002",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "IRPEF",
+    "answer": "Imposta sul Reddito delle Persone Fisiche: diretta, personale e progressiva a scaglioni. Si applica a persone fisiche, ditte individuali e soci di societa' di persone (per trasparenza fiscale). Tre scaglioni: 23% fino a 28.000, 35% fino a 50.000, 43% oltre."
+  },
+  {
+    "id": "OR-FI-003",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Come aumenta l'IRPEF rispetto all'imponibile?",
+    "answer": "L'IRPEF e' progressiva per scaglioni: l'aliquota cresce all'aumentare del reddito (23%, 35%, 43%). Ogni scaglione si applica solo alla porzione di reddito corrispondente, quindi l'imposta totale cresce piu' che proporzionalmente rispetto all'imponibile."
+  },
+  {
+    "id": "OR-FI-004",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Ai fini IRPEF cosa va ad incidere sui redditi fondiari?",
+    "answer": "I redditi fondiari (domenicale e agrario) concorrono al reddito complessivo IRPEF del proprietario o del coltivatore. Il reddito domenicale spetta al proprietario del terreno, il reddito agrario a chi lo coltiva effettivamente."
+  },
+  {
+    "id": "OR-FI-005",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cosa sono le tasse e quali tipologie ci sono?",
+    "answer": "Le tasse sono tributi pagati come corrispettivo per un servizio pubblico specifico richiesto dal cittadino. Si distinguono in tasse amministrative (es. tassa rifiuti), tasse giudiziarie (es. contributo unificato) e tasse di concessione governativa."
+  },
+  {
+    "id": "OR-FI-006",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "IRPEF: che obblighi ha la societa' nei confronti dell'imposta?",
+    "answer": "Le societa' di persone (SNC, SAS) non pagano IRPEF direttamente ma determinano il reddito e lo attribuiscono ai soci per trasparenza fiscale. La societa' deve presentare la dichiarazione dei redditi e comunicare le quote ai soci, che le inseriscono nella propria IRPEF."
+  },
+  {
+    "id": "OR-FI-007",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cos'e' l'IRES?",
+    "answer": "Imposta sul Reddito delle Societa': diretta e proporzionale al 24%, colpisce il reddito delle societa' di capitali (SRL, SPA, SAPA, cooperative). A differenza dell'IRPEF, la societa' e' soggetto fiscale autonomo, senza trasparenza."
+  },
+  {
+    "id": "OR-FI-008",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Qual e' la differenza tra proporzionale e progressiva?",
+    "answer": "L'imposta proporzionale ha aliquota fissa indipendente dal reddito (es. IRES al 24%). L'imposta progressiva ha aliquota crescente per scaglioni all'aumentare del reddito (es. IRPEF: 23%, 35%, 43%), colpendo maggiormente chi guadagna di piu'."
+  },
+  {
+    "id": "OR-FI-009",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Quali sono i redditi sottoposti all'IRPEF?",
+    "answer": "I sei redditi IRPEF sono: redditi fondiari (terreni e fabbricati), redditi di capitale, redditi di lavoro dipendente, redditi di lavoro autonomo, redditi d'impresa e redditi diversi. La somma costituisce il reddito complessivo imponibile."
+  },
+  {
+    "id": "OR-FI-010",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Quali sono i redditi fondiari nell'IRPEF?",
+    "answer": "I redditi fondiari sono il reddito domenicale (spetta al proprietario del terreno), il reddito agrario (spetta a chi coltiva il fondo) e il reddito dei fabbricati (derivante dalla proprieta' di immobili). Sono determinati su base catastale."
+  },
+  {
+    "id": "OR-FI-011",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Quali sono le imposte dirette e perche' si chiamano cosi'?",
+    "answer": "Le imposte dirette colpiscono direttamente la capacita' contributiva del soggetto (reddito o patrimonio). Esempi: IRPEF (reddito persone fisiche), IRES (reddito societa' capitali), IMU (patrimonio immobiliare). Si chiamano dirette perche' gravano sul contribuente senza traslazione."
+  },
+  {
+    "id": "OR-FI-012",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Quali sono le imposte indirette e perche' si chiamano cosi'?",
+    "answer": "Le imposte indirette colpiscono il consumo, il trasferimento o lo scambio di beni e servizi, non il reddito. Esempi: IVA (consumi), imposta di registro (trasferimenti), imposte ipotecaria e catastale. Si chiamano indirette perche' il peso si trasla sul consumatore finale."
+  },
+  {
+    "id": "OR-FI-013",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "L'imposta di registro chi la paga?",
+    "answer": "L'imposta di registro e' dovuta solidalmente da tutte le parti del contratto. Nella prassi immobiliare, la paga l'acquirente. Si applica in misura proporzionale (2% prima casa, 9% seconda casa tra privati) o fissa (200 EUR) quando c'e' IVA."
+  },
+  {
+    "id": "OR-FI-014",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Aliquote IVA",
+    "answer": "Le aliquote IVA in Italia sono: 4% (beni di prima necessita' e prima casa da costruttore), 5% (alcune prestazioni socio-sanitarie), 10% (alimentari, ristrutturazioni, abitazioni non di lusso da costruttore) e 22% (aliquota ordinaria)."
+  },
+  {
+    "id": "OR-FI-015",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Aliquota IVA 5%",
+    "answer": "L'aliquota IVA al 5% si applica a prestazioni socio-sanitarie, educative e assistenziali rese da cooperative sociali, e ad alcune cessioni di prodotti alimentari specifici (es. basilico, origano). E' un'aliquota super-ridotta introdotta dalla Legge di Stabilita' 2016."
+  },
+  {
+    "id": "OR-FI-016",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Quale e' il procedimento per il calcolo dell'IRPEF?",
+    "answer": "Si sommano tutti i redditi per ottenere il reddito complessivo, si sottraggono gli oneri deducibili per avere il reddito imponibile. Si applica l'imposta per scaglioni (23%, 35%, 43%) ottenendo l'imposta lorda, da cui si sottraggono le detrazioni per avere l'imposta netta."
+  },
+  {
+    "id": "OR-FI-017",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cos'e' il contributo?",
+    "answer": "Il contributo e' un tributo pagato da chi trae un vantaggio specifico da un'opera o un servizio pubblico, anche senza averlo richiesto. Esempio: contributo di bonifica, contributo per urbanizzazione. Si distingue dalla tassa perche' non richiede una domanda del contribuente."
+  },
+  {
+    "id": "OR-FI-018",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cosa sono i tributi?",
+    "answer": "I tributi sono prestazioni patrimoniali obbligatorie imposte dallo Stato per finanziare la spesa pubblica. Si dividono in tre categorie: imposte (legate alla capacita' contributiva), tasse (corrispettivo di un servizio) e contributi (legati a un vantaggio specifico)."
+  },
+  {
+    "id": "OR-FI-019",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cos'e' l'IVA?",
+    "answer": "L'Imposta sul Valore Aggiunto e' un'imposta indiretta sui consumi, proporzionale ed erariale. Colpisce il valore aggiunto in ogni fase produttiva. E' neutrale per le imprese grazie al meccanismo di detrazione; il peso finale grava sul consumatore."
+  },
+  {
+    "id": "OR-FI-020",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Marchi registrati e non registrati",
+    "answer": "Il marchio registrato gode di tutela legale esclusiva su tutto il territorio nazionale tramite registrazione all'UIBM, con durata 10 anni rinnovabili. Il marchio non registrato (di fatto) ha tutela limitata all'ambito territoriale e merceologico di preuso."
+  },
+  {
+    "id": "OR-FI-021",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Tasse industriali in riferimento al marchio sui metalli preziosi",
+    "answer": "I produttori e commercianti di metalli preziosi devono registrare un marchio di identificazione presso la Camera di Commercio e pagare tasse di concessione governativa. Il marchio garantisce la tracciabilita' del prodotto e la certificazione del titolo del metallo."
+  },
+  {
+    "id": "OR-FI-022",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Quali sono le differenze tra il modello di calcolo IRPEF italiano e tedesco?",
+    "answer": "L'IRPEF italiana usa scaglioni discreti con aliquote fisse per ciascun scaglione (progressivita' per scaglioni). Il modello tedesco applica una formula matematica continua che rende la progressivita' graduale, evitando i salti di aliquota tipici del sistema italiano."
+  },
+  {
+    "id": "OR-FI-023",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Quali sono i redditi IRPEF?",
+    "answer": "Sei categorie: redditi fondiari (terreni e fabbricati), redditi di capitale (interessi, dividendi), redditi di lavoro dipendente, redditi di lavoro autonomo, redditi d'impresa e redditi diversi (plusvalenze, redditi occasionali). Sono elencati nel TUIR (DPR 917/1986)."
+  },
+  {
+    "id": "OR-FI-024",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "IVA a debito",
+    "answer": "L'IVA a debito e' l'IVA che il soggetto IVA incassa dai clienti sulle vendite e deve versare all'erario. Rappresenta l'IVA addebitata in fattura sulle operazioni imponibili effettuate nel periodo di riferimento."
+  },
+  {
+    "id": "OR-FI-025",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "IVA a credito",
+    "answer": "L'IVA a credito e' l'IVA che il soggetto IVA paga ai fornitori sugli acquisti e che puo' detrarre dall'IVA a debito. Se l'IVA a credito supera quella a debito, il contribuente ha un credito verso l'erario, utilizzabile in compensazione o a rimborso."
+  },
+  {
+    "id": "OR-FI-026",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Perche' l'IRPEF e' progressivo?",
+    "answer": "L'IRPEF e' progressiva per attuare l'art. 53 della Costituzione: tutti devono concorrere alla spesa pubblica in ragione della propria capacita' contributiva, con criteri di progressivita'. Chi guadagna di piu' paga un'aliquota marginale piu' alta."
+  },
+  {
+    "id": "OR-FI-027",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Perche' l'IRPEF e' proporzionale?",
+    "answer": "L'IRPEF NON e' proporzionale, e' progressiva. Tuttavia, all'interno di ciascun scaglione l'aliquota e' fissa, quindi il prelievo e' proporzionale al reddito in quella fascia. La proporzionalita' e' caratteristica dell'IRES (aliquota fissa 24%)."
+  },
+  {
+    "id": "OR-FI-028",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cosa succede se l'IVA e' nulla per l'imprenditore? Su chi ricade?",
+    "answer": "L'IVA e' neutrale per l'imprenditore: l'IVA pagata sugli acquisti si detrae dall'IVA incassata sulle vendite, versando solo la differenza. Il peso economico dell'IVA ricade interamente sul consumatore finale, che non puo' detrarla."
+  },
+  {
+    "id": "OR-FI-029",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cosa si intende con imposta progressiva? Esempio",
+    "answer": "Un'imposta progressiva ha aliquota che cresce all'aumentare della base imponibile: chi guadagna di piu' paga una percentuale maggiore. Esempio: IRPEF con scaglioni al 23%, 35% e 43%. Attua il principio costituzionale di capacita' contributiva."
+  },
+  {
+    "id": "OR-FI-030",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cosa si intende con imposta proporzionale? Esempio",
+    "answer": "Un'imposta proporzionale ha aliquota fissa, indipendente dall'ammontare della base imponibile. Esempio: IRES al 24% sul reddito delle societa' di capitali, IVA al 22%. L'importo cresce proporzionalmente ma la percentuale resta uguale."
+  },
+  {
+    "id": "OR-FI-031",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Esistono le imposte fisse? Un esempio di imposta fissa",
+    "answer": "Si', le imposte fisse prevedono un importo predeterminato indipendente dal valore dell'operazione. Esempio: nelle compravendite soggette a IVA, le imposte di registro, ipotecaria e catastale sono in misura fissa di 200 EUR ciascuna."
+  },
+  {
+    "id": "OR-FI-032",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Effettuare il calcolo dell'imposta di registro",
+    "answer": "Si determina la base imponibile (prezzo o valore catastale con prezzo-valore) e si applica l'aliquota. Esempio: seconda casa tra privati, rendita 1.000 EUR: valore catastale = 1.000 x 1,05 x 120 = 126.000 EUR. Registro = 126.000 x 9% = 11.340 EUR."
+  },
+  {
+    "id": "OR-FI-033",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Presupposti impositivi dell'IVA",
+    "answer": "Per applicare l'IVA devono coesistere tre presupposti: soggettivo (operazione svolta da soggetto IVA nell'esercizio d'impresa o professione), oggettivo (cessione di beni o prestazione di servizi) e territoriale (operazione effettuata nel territorio dello Stato)."
+  },
+  {
+    "id": "OR-FI-034",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Quali sono le caratteristiche dell'IRPEF?",
+    "answer": "L'IRPEF e' un'imposta diretta, personale (tiene conto della situazione del contribuente), progressiva per scaglioni, generale (colpisce tutti i redditi) e principale (e' la piu' importante fonte di gettito). E' disciplinata dal TUIR (DPR 917/1986)."
+  },
+  {
+    "id": "OR-FI-035",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cos'e' l'imposta di registro?",
+    "answer": "E' un'imposta indiretta che colpisce la registrazione di atti giuridici (contratti, sentenze, atti notarili). Puo' essere proporzionale (percentuale sul valore, es. 2% o 9% nelle compravendite immobiliari) o fissa (importo predeterminato, es. 200 EUR)."
+  },
+  {
+    "id": "OR-FI-036",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Quale e' la funzione dell'imposta di registro?",
+    "answer": "Ha una doppia funzione: fiscale (generare gettito per lo Stato) e giuridica (conferire data certa all'atto registrato, rendendolo opponibile ai terzi). La registrazione e' obbligatoria per atti di trasferimento immobiliare e contratti di locazione."
+  },
+  {
+    "id": "OR-FI-037",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Vantaggi della cedolare secca",
+    "answer": "La cedolare secca sostituisce IRPEF, addizionali e imposta di registro sulla locazione, con aliquota fissa del 21% (canone libero) o 10% (canone concordato). Vantaggi: tassazione ridotta, niente imposta di registro, niente bollo, blocco dell'aggiornamento ISTAT del canone."
+  },
+  {
+    "id": "OR-FI-038",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "IRPEF: definire tutti i soggetti e redditi previsti",
+    "answer": "Soggetti: persone fisiche residenti e non residenti, ditte individuali, soci di societa' di persone. Redditi: fondiari, di capitale, di lavoro dipendente, di lavoro autonomo, d'impresa e diversi. La somma di tutti i redditi forma il reddito complessivo."
+  },
+  {
+    "id": "OR-FI-039",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "IRPEF: calcolo dell'imponibile",
+    "answer": "Reddito complessivo (somma dei sei redditi) meno oneri deducibili (contributi previdenziali, assegno di mantenimento, ecc.) uguale reddito imponibile. Su questo si applicano le aliquote per scaglioni per ottenere l'imposta lorda."
+  },
+  {
+    "id": "OR-FI-040",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "IRPEF: dichiarazione dei redditi",
+    "answer": "E' il documento con cui il contribuente comunica all'Agenzia delle Entrate i propri redditi e calcola le imposte dovute. Si presenta con Modello 730 (dipendenti e pensionati) o Modello Redditi PF (autonomi, imprenditori). Scadenza annuale."
+  },
+  {
+    "id": "OR-FI-041",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "IRPEF -- detrazioni -- in che misura?",
+    "answer": "Le detrazioni riducono l'imposta lorda. Principali: per lavoro dipendente/pensione (variabili per reddito), per familiari a carico, per spese sanitarie (19%), per interessi su mutuo prima casa (19% fino a 4.000 EUR), per ristrutturazioni (50%) e bonus edilizi."
+  },
+  {
+    "id": "OR-FI-042",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Calcolo dell'IMU per un A/10",
+    "answer": "Per un A/10 (ufficio): rendita catastale rivalutata del 5% moltiplicata per il coefficiente 80. Esempio: rendita 1.000 EUR x 1,05 x 80 = 84.000 EUR di base imponibile. Si applica l'aliquota comunale (ordinariamente 0,76%, variabile dal Comune)."
+  },
+  {
+    "id": "OR-FI-043",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Definizione IVA, quali sono i soggetti imponibili e collegamento con reverse charge",
+    "answer": "L'IVA e' un'imposta indiretta sui consumi. Soggetti imponibili: imprese, professionisti e artisti con partita IVA. Il reverse charge inverte l'obbligo di versamento: l'acquirente (se soggetto IVA) auto-addebita l'IVA. Si applica nelle cessioni immobiliari con opzione IVA dopo 5 anni."
+  },
+  {
+    "id": "OR-FI-044",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Imposte trasferimento immobili",
+    "answer": "Tra privati: registro 2% (prima casa) o 9% (altri) + ipotecaria e catastale 50 EUR ciascuna. Da costruttore con IVA: IVA 4%/10%/22% + registro, ipotecaria e catastale 200 EUR ciascuna. Vale il principio di alternativita' IVA/registro."
+  },
+  {
+    "id": "OR-FI-045",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cos'e' l'IMU? (soggetti, esenzioni, aliquota, calcolo, base imponibile ecc.)",
+    "answer": "Imposta Municipale Unica: imposta patrimoniale diretta sugli immobili. Soggetti: proprietari e titolari di diritti reali. Esente l'abitazione principale (tranne A/1, A/8, A/9). Base imponibile: rendita x 1,05 x coefficiente catastale. Aliquota base 0,76%, variabile dal Comune."
+  },
+  {
+    "id": "OR-FI-046",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Differenze tra imposte, tasse e contributi con esempi",
+    "answer": "Imposte: prelievo senza controprestazione diretta, basato sulla capacita' contributiva (es. IRPEF, IMU). Tasse: corrispettivo per un servizio pubblico richiesto (es. tassa rifiuti, tassa concessione). Contributi: legati a un vantaggio derivante da opera pubblica (es. contributo di bonifica)."
+  },
+  {
+    "id": "OR-FI-047",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Acronimo di IRPEF",
+    "answer": "Imposta sul Reddito delle Persone Fisiche. E' disciplinata dal Testo Unico delle Imposte sui Redditi (TUIR, DPR 917/1986) ed e' la principale imposta diretta del sistema fiscale italiano."
+  },
+  {
+    "id": "OR-FI-048",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cos'e' la base imponibile?",
+    "answer": "La base imponibile e' il valore su cui si calcola l'imposta applicando l'aliquota. Per l'IRPEF e' il reddito complessivo meno gli oneri deducibili. Per l'imposta di registro immobiliare puo' essere il prezzo dichiarato o il valore catastale (con prezzo-valore)."
+  },
+  {
+    "id": "OR-FI-049",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Come si arriva alla base imponibile nel caso IRPEF?",
+    "answer": "Si sommano tutti i redditi delle sei categorie (fondiari, capitale, lavoro dipendente, lavoro autonomo, impresa, diversi) per ottenere il reddito complessivo. Da questo si sottraggono gli oneri deducibili (deduzioni) per ottenere la base imponibile (reddito imponibile)."
+  },
+  {
+    "id": "OR-FI-050",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Qual e' il percorso per giungere all'imposta da liquidare?",
+    "answer": "Reddito complessivo - oneri deducibili = reddito imponibile. Si applicano le aliquote per scaglioni = imposta lorda. Imposta lorda - detrazioni = imposta netta. Imposta netta - crediti d'imposta - ritenute d'acconto gia' subite = imposta da versare (o credito)."
+  },
+  {
+    "id": "OR-FI-051",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cosa sono le scritture contabili?",
+    "answer": "Sono i registri obbligatori in cui l'imprenditore commerciale annota le operazioni aziendali. Comprendono il libro giornale, il libro degli inventari, i registri IVA (acquisti e vendite) e il registro dei beni ammortizzabili. Servono per determinare reddito e imposte."
+  },
+  {
+    "id": "OR-FI-052",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cos'e' il bilancio?",
+    "answer": "Il bilancio e' il documento contabile annuale obbligatorio per le societa' di capitali, composto da stato patrimoniale (attivita' e passivita'), conto economico (ricavi e costi = utile o perdita) e nota integrativa. Fotografa la situazione economico-patrimoniale dell'impresa."
+  },
+  {
+    "id": "OR-FI-053",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Quale imposta rispetta maggiormente l'articolo 53 della Costituzione?",
+    "answer": "L'IRPEF, perche' l'art. 53 prevede che tutti concorrano alla spesa pubblica in ragione della propria capacita' contributiva con criteri di progressivita'. L'IRPEF e' l'unica imposta che rispetta entrambi i principi: capacita' contributiva e progressivita' per scaglioni."
+  },
+  {
+    "id": "OR-FI-054",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Esempi di \"redditi diversi\"",
+    "answer": "Plusvalenze da cessione di immobili entro 5 anni dall'acquisto (salvo prima casa), plusvalenze finanziarie, redditi da attivita' occasionali, vincite e premi, redditi da sublocazione, indennita' di cessazione di rapporti di agenzia. Sono la categoria residuale dell'IRPEF."
+  },
+  {
+    "id": "OR-FI-055",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Operazioni IVA: quando sono imponibili, non imponibili...",
+    "answer": "Imponibili: tutti e tre i presupposti (soggettivo, oggettivo, territoriale) presenti. Non imponibili: esportazioni e operazioni intracomunitarie (IVA 0% ma con diritto a detrazione). Esenti: art. 10 DPR 633/72 (es. cessione abitazioni dopo 5 anni senza opzione). Escluse: fuori campo IVA."
+  },
+  {
+    "id": "OR-FI-056",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cosa sono le tasse?",
+    "answer": "Le tasse sono tributi pagati dal cittadino come controprestazione per un servizio pubblico divisibile richiesto o utilizzato. Si distinguono dalle imposte (che non prevedono controprestazione). Esempi: tassa sui rifiuti, tassa di concessione governativa, contributo unificato."
+  },
+  {
+    "id": "OR-FI-057",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Come si classificano le tasse ed esempi per ogni tipologia di tassa",
+    "answer": "Tasse amministrative: per servizi della PA (es. rilascio documenti, tassa rifiuti). Tasse giudiziarie: per accesso alla giustizia (es. contributo unificato). Tasse di concessione governativa: per autorizzazioni statali (es. concessioni, licenze, iscrizioni in albi)."
+  },
+  {
+    "id": "OR-FI-058",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Imposta di bollo",
+    "answer": "Imposta indiretta che colpisce determinati atti, documenti e registri (contratti, ricevute, estratti conto). Si applica in misura fissa (es. 2 EUR per fatture non soggette a IVA, 16 EUR per atti notarili). Dovuta quando l'atto non e' soggetto a IVA."
+  },
+  {
+    "id": "OR-FI-059",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Deduzione e detrazione fiscale",
+    "answer": "La deduzione riduce la base imponibile (prima del calcolo dell'imposta, es. contributi previdenziali). La detrazione riduce l'imposta lorda gia' calcolata (es. 19% sulle spese mediche). La deduzione avvantaggia di piu' i redditi alti, la detrazione e' piu' equa."
+  },
+  {
+    "id": "OR-FI-060",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Concetto di \"piu' che proporzionale\" relativo alla progressivita' dell'imposta",
+    "answer": "La progressivita' fa si' che l'imposta cresca piu' che proporzionalmente rispetto al reddito: raddoppiando il reddito, l'imposta piu' che raddoppia. Questo avviene perche' le porzioni di reddito superiori vengono tassate ad aliquote marginali crescenti."
+  },
+  {
+    "id": "OR-FI-061",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Concetto di contributo con esempi pratici",
+    "answer": "Il contributo e' un tributo dovuto da chi riceve un vantaggio specifico da un'opera o attivita' pubblica. Esempi: contributi di urbanizzazione (per il permesso di costruire), contributo di bonifica (proprietari di terreni bonificati), oneri di urbanizzazione primaria e secondaria."
+  },
+  {
+    "id": "OR-FI-062",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Differenza tra IRPEF e IRES",
+    "answer": "IRPEF: imposta progressiva a scaglioni (23-43%) per persone fisiche e ditte individuali. IRES: imposta proporzionale fissa al 24% per societa' di capitali (SRL, SPA). Le societa' di persone non pagano ne' IRPEF ne' IRES come societa': il reddito va ai soci per trasparenza."
+  },
+  {
+    "id": "OR-FI-063",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Calcolo dell'IMU per un A/10",
+    "answer": "Rendita catastale rivalutata del 5% (x 1,05) moltiplicata per coefficiente 80 = base imponibile. Aliquota ordinaria 0,76% (variabile dal Comune). L'A/10 (ufficio) non gode mai dell'esenzione per abitazione principale. Si paga in due rate (giugno e dicembre)."
+  },
+  {
+    "id": "OR-FI-064",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Differenza tra tasse ed imposte con esempi",
+    "answer": "Le imposte sono prelievi obbligatori senza controprestazione diretta, basati sulla capacita' contributiva (es. IRPEF, IMU, IVA). Le tasse sono pagamenti per un servizio pubblico specifico richiesto dal contribuente (es. tassa rifiuti, tassa concessione governativa)."
+  },
+  {
+    "id": "OR-FI-065",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Differenze tra deduzioni e detrazioni",
+    "answer": "Le deduzioni riducono il reddito imponibile prima del calcolo dell'imposta (es. contributi INPS). Le detrazioni riducono l'imposta lorda gia' calcolata (es. 19% su spese mediche). Le deduzioni generano un risparmio proporzionale all'aliquota marginale del contribuente."
+  },
+  {
+    "id": "OR-FI-066",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cos'e' l'INPS?",
+    "answer": "Istituto Nazionale della Previdenza Sociale: ente pubblico che gestisce la previdenza obbligatoria (pensioni), le indennita' di disoccupazione, malattia, maternita' e cassa integrazione. I contributi INPS sono obbligatori per lavoratori dipendenti, autonomi e parasubordinati."
+  },
+  {
+    "id": "OR-FI-067",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Differenza e caratteristiche INPS e INAIL",
+    "answer": "INPS gestisce la previdenza sociale (pensioni, disoccupazione, maternita', malattia). INAIL (Istituto Nazionale Assicurazione Infortuni sul Lavoro) gestisce l'assicurazione obbligatoria contro infortuni sul lavoro e malattie professionali. L'INAIL tutela il rischio lavorativo."
+  },
+  {
+    "id": "OR-FI-068",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Chi paga la segretaria in maternita'?",
+    "answer": "L'indennita' di maternita' e' a carico dell'INPS. Il datore di lavoro anticipa l'importo in busta paga e poi lo compensa con i contributi INPS dovuti. Il datore sostiene il costo della sostituzione ma non l'indennita' diretta alla lavoratrice."
+  },
+  {
+    "id": "OR-FI-069",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Quali sono le principali differenze tra fattura elettronica e fattura non elettronica?",
+    "answer": "La fattura elettronica e' in formato XML, trasmessa obbligatoriamente tramite il Sistema di Interscambio (SDI), conservata digitalmente per 10 anni. La fattura cartacea era in formato libero, consegnata direttamente. Dal 2019 la fattura elettronica e' obbligatoria per tutti i soggetti IVA."
+  },
+  {
+    "id": "OR-FI-070",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "A che cosa serve il Sistema di Interscambio (SDI)?",
+    "answer": "Il SDI e' il sistema informatico dell'Agenzia delle Entrate che riceve le fatture elettroniche, le controlla formalmente e le recapita al destinatario. Garantisce tracciabilita', contrasto all'evasione IVA e semplificazione dei controlli fiscali."
+  },
+  {
+    "id": "OR-FI-071",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cosa deve contenere obbligatoriamente una fattura elettronica?",
+    "answer": "Dati del cedente e del cessionario (P.IVA, CF, denominazione), data e numero progressivo, descrizione dei beni/servizi, quantita', prezzo unitario, aliquota IVA, importo totale, codice destinatario SDI o PEC. Formato XML conforme alle specifiche dell'Agenzia delle Entrate."
+  },
+  {
+    "id": "OR-FI-072",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cosa bisogna inserire nel codice destinatario se il cliente e' un soggetto con codice fiscale?",
+    "answer": "Se il cliente e' un privato (persona fisica senza P.IVA), si inserisce il codice destinatario '0000000' (sette zeri) e il codice fiscale del destinatario. La fattura sara' disponibile nel cassetto fiscale del cliente sul sito dell'Agenzia delle Entrate."
+  },
+  {
+    "id": "OR-FI-073",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cos'e' la ritenuta d'acconto?",
+    "answer": "E' un anticipo dell'imposta sul reddito trattenuto dal sostituto d'imposta (chi paga) al momento del pagamento e versato all'erario. Generalmente e' del 20% per i lavoratori autonomi. Il percipiente la scomputa dall'IRPEF dovuta in dichiarazione dei redditi."
+  },
+  {
+    "id": "OR-FI-074",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Soggetti passivi IVA",
+    "answer": "Sono soggetti passivi IVA gli imprenditori, i professionisti e gli artisti che esercitano abitualmente attivita' economica. Devono avere partita IVA, emettere fattura, registrare le operazioni, effettuare le liquidazioni periodiche e versare l'IVA dovuta."
+  },
+  {
+    "id": "OR-FI-075",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Sostituto d'imposta",
+    "answer": "E' il soggetto obbligato a trattenere le imposte (ritenute) dai compensi che eroga e a versarle all'erario per conto del percipiente. Esempio: il datore di lavoro trattiene IRPEF e contributi dalla busta paga del dipendente. Rilascia la Certificazione Unica (CU) annuale."
+  },
+  {
+    "id": "OR-FI-076",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Se un privato acquista da un'impresa quali sono le imposte?",
+    "answer": "Se l'impresa e' costruttrice/ristrutturatrice entro 5 anni: IVA (4% prima casa, 10% o 22% altri) + registro 200 + ipotecaria 200 + catastale 200. Se impresa non costruttrice o dopo 5 anni senza opzione: esente IVA, registro proporzionale 2% o 9% + ipotecaria e catastale 50 ciascuna."
+  },
+  {
+    "id": "OR-FI-077",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cos'e' l'erario?",
+    "answer": "L'erario e' il complesso delle entrate finanziarie dello Stato, ovvero la cassa pubblica. Per estensione indica lo Stato come soggetto creditore delle imposte. Le imposte si versano all'erario tramite modello F24 presso banche, poste o telematicamente."
+  },
+  {
+    "id": "OR-FI-078",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "I libri contabili",
+    "answer": "Sono i registri obbligatori dell'imprenditore commerciale: libro giornale (registrazione cronologica operazioni), libro degli inventari (situazione patrimoniale annuale), registri IVA (acquisti e vendite), registro beni ammortizzabili. Le societa' di capitali tengono anche libro soci e verbali assemblee."
+  },
+  {
+    "id": "OR-FI-079",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cosa succede se falsifichi i libri contabili?",
+    "answer": "La falsificazione dei libri contabili costituisce reato penale: falso in bilancio (art. 2621 c.c.), frode fiscale o dichiarazione fraudolenta (D.Lgs. 74/2000). Le pene includono reclusione, sanzioni pecuniarie, interdizione dall'esercizio di impresa e responsabilita' civile verso i creditori."
+  },
+  {
+    "id": "OR-FI-080",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "IVA definizione e caratteristiche IVA indiretta, proporzionale, erariale",
+    "answer": "L'IVA e' indiretta (colpisce i consumi, non il reddito), proporzionale (aliquota fissa per categoria di bene/servizio), erariale (il gettito va allo Stato centrale) e neutrale per le imprese. Grava economicamente sul consumatore finale, disciplinata dal DPR 633/1972."
+  },
+  {
+    "id": "OR-FI-081",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cosa sono gli oneri deducibili?",
+    "answer": "Sono spese che si sottraggono dal reddito complessivo per determinare il reddito imponibile, riducendo la base su cui si calcola l'imposta. Esempi: contributi previdenziali obbligatori, assegni periodici al coniuge, contributi a fondi pensione complementare."
+  },
+  {
+    "id": "OR-FI-082",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cosa sono gli oneri detraibili?",
+    "answer": "Sono spese che riducono direttamente l'imposta lorda gia' calcolata, generalmente nella misura del 19%. Esempi: spese mediche, interessi su mutuo prima casa, spese di istruzione, spese funebri, ristrutturazioni edilizie (50%), ecobonus (65%)."
+  },
+  {
+    "id": "OR-FI-083",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Il reddito del mediatore che tipo di reddito e'?",
+    "answer": "Se il mediatore opera come lavoratore autonomo con P.IVA, produce reddito di lavoro autonomo. Se opera come impresa (agenzia immobiliare con organizzazione), produce reddito d'impresa. In entrambi i casi e' soggetto a IRPEF, contributi INPS e IVA sulle provvigioni."
+  },
+  {
+    "id": "OR-FI-084",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Cos'e' il mutuo?",
+    "answer": "Contratto reale con cui una parte (mutuante, tipicamente la banca) consegna una somma di denaro all'altra (mutuatario), che si obbliga a restituirla con gli interessi in rate periodiche secondo un piano di ammortamento. Se immobiliare, e' garantito da ipoteca di primo grado."
+  },
+  {
+    "id": "OR-FI-085",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Mutuo a tasso variabile",
+    "answer": "Nel mutuo a tasso variabile, il tasso di interesse cambia nel tempo seguendo un parametro di riferimento (tipicamente l'Euribor) piu' uno spread fisso. La rata varia periodicamente: puo' diminuire o aumentare. Vantaggioso se i tassi scendono, rischioso se salgono."
+  },
+  {
+    "id": "OR-FI-086",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Finanziamenti",
+    "answer": "I finanziamenti sono operazioni con cui un soggetto (banca, finanziaria) eroga capitali a un altro soggetto a titolo di prestito, con obbligo di restituzione maggiorata degli interessi. Tipologie principali: mutuo ipotecario, prestito personale, fido bancario, leasing, credito al consumo."
+  },
+  {
+    "id": "OR-FI-087",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "I collaboratori subordinati chi sono?",
+    "answer": "Sono lavoratori dipendenti che prestano attivita' sotto la direzione e il controllo del datore di lavoro, con vincolo di subordinazione (orario, luogo, modalita'). Producono reddito di lavoro dipendente. Il datore e' sostituto d'imposta per IRPEF e contributi."
+  },
+  {
+    "id": "OR-FI-088",
+    "type": "flashcard",
+    "area": "fiscalita",
+    "source": "paniere-orale",
+    "text": "Indici di subordinazione",
+    "answer": "Sono criteri per distinguere il lavoro subordinato da quello autonomo: vincolo di orario, obbligo di presenza in sede, uso di strumenti del datore, potere disciplinare, retribuzione fissa periodica, inserimento stabile nell'organizzazione aziendale, esclusivita' del rapporto."
+  }
+]

@@ -1,0 +1,801 @@
+[
+  {
+    "id": "SC-CO-001",
+    "text": "A chi e' subordinato l'institore?",
+    "options": [
+      "All'imprenditore che lo ha preposto all'esercizio dell'impresa",
+      "All'assemblea dei soci",
+      "Al collegio sindacale della societa'"
+    ],
+    "correct": 0,
+    "explanation": "L'institore e' il soggetto preposto dall'imprenditore alla direzione dell'impresa o di una sede secondaria, ed e' a lui subordinato (art. 2203 c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-002",
+    "text": "Quando coincidono il capitale sociale e il patrimonio sociale?",
+    "options": [
+      "Quando la societa' realizza utili",
+      "Al momento della liquidazione della societa'",
+      "Al momento della costituzione della societa'"
+    ],
+    "correct": 2,
+    "explanation": "Capitale sociale e patrimonio sociale coincidono al momento della costituzione, poiche' il patrimonio e' formato esclusivamente dai conferimenti iniziali dei soci.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-003",
+    "text": "Cos'e' un titolo di credito?",
+    "options": [
+      "Un documento che incorpora un diritto, il cui esercizio e' subordinato al possesso del documento stesso",
+      "Un certificato rilasciato dalla banca che attesta la solvibilita' di un soggetto",
+      "Un contratto tra creditore e debitore registrato presso la Camera di Commercio"
+    ],
+    "correct": 0,
+    "explanation": "Il titolo di credito e' un documento che incorpora un diritto: chi possiede il documento e' legittimato ad esercitare il diritto in esso contenuto.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-004",
+    "text": "Cosa e' l'azienda?",
+    "options": [
+      "La sede legale dove l'imprenditore svolge la propria attivita'",
+      "L'insieme dei dipendenti e dei collaboratori dell'impresa",
+      "Il complesso dei beni organizzati dall'imprenditore per l'esercizio dell'impresa"
+    ],
+    "correct": 2,
+    "explanation": "L'azienda e' definita dall'art. 2555 c.c. come il complesso dei beni organizzati dall'imprenditore per l'esercizio dell'impresa.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-005",
+    "text": "Da che cosa e' costituito il capitale sociale?",
+    "options": [
+      "Dal fatturato annuale della societa'",
+      "Dai conferimenti effettuati dai soci al momento della costituzione della societa'",
+      "Dagli utili non distribuiti ai soci"
+    ],
+    "correct": 1,
+    "explanation": "Il capitale sociale e' costituito dall'insieme dei conferimenti effettuati dai soci al momento della costituzione (o successivamente in caso di aumento).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-006",
+    "text": "Quale organo di una societa' delibera sulle modificazioni statutarie?",
+    "options": [
+      "Il consiglio di amministrazione",
+      "Il collegio sindacale",
+      "L'assemblea straordinaria dei soci"
+    ],
+    "correct": 2,
+    "explanation": "Le modifiche dello statuto sociale sono di competenza dell'assemblea straordinaria dei soci, che delibera con le maggioranze rafforzate previste dalla legge.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-007",
+    "text": "Di regola, che cosa non possono fare i soci accomandanti di una S.a.s.?",
+    "options": [
+      "Compiere atti di amministrazione e gestione della societa'",
+      "Partecipare alle assemblee dei soci",
+      "Percepire utili dalla societa'"
+    ],
+    "correct": 0,
+    "explanation": "I soci accomandanti non possono compiere atti di amministrazione: se si ingeriscono nella gestione, perdono il beneficio della responsabilita' limitata (art. 2320 c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-008",
+    "text": "Qual e' l'organo deliberativo di una S.p.a.?",
+    "options": [
+      "L'assemblea dei soci",
+      "Il collegio sindacale",
+      "Il consiglio di amministrazione"
+    ],
+    "correct": 0,
+    "explanation": "L'assemblea dei soci e' l'organo deliberativo della S.p.A., dove i soci esercitano il diritto di voto sulle decisioni fondamentali della societa'.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-009",
+    "text": "Entro quale termine deve essere iscritto nel Registro delle Imprese il contratto di cessione aziendale?",
+    "options": [
+      "Entro 60 giorni dalla stipula",
+      "Entro 90 giorni dalla stipula",
+      "Entro 30 giorni dalla stipula"
+    ],
+    "correct": 2,
+    "explanation": "Il contratto di cessione d'azienda deve essere iscritto nel Registro delle Imprese entro 30 giorni dalla stipula dell'atto.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-010",
+    "text": "Quali sono i conferimenti della societa' semplice?",
+    "options": [
+      "Beni, crediti, prestazioni d'opera e qualsiasi altra utilita'",
+      "Esclusivamente conferimenti in denaro",
+      "Solo beni immobili e partecipazioni societarie"
+    ],
+    "correct": 0,
+    "explanation": "Nella societa' semplice i conferimenti possono essere di qualsiasi tipo: denaro, beni (mobili e immobili), crediti e anche prestazioni d'opera da parte dei soci.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-011",
+    "text": "Il bilancio d'esercizio e' composto da",
+    "options": [
+      "Stato patrimoniale, conto economico e nota integrativa",
+      "Solo stato patrimoniale e conto economico",
+      "Conto economico, piano dei conti e relazione di gestione"
+    ],
+    "correct": 0,
+    "explanation": "Il bilancio d'esercizio e' composto da stato patrimoniale, conto economico e nota integrativa (art. 2423 c.c.), a cui si aggiunge il rendiconto finanziario per le societa' di maggiori dimensioni.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-012",
+    "text": "Che tipo di contratto e' il contratto di societa'?",
+    "options": [
+      "Un contratto bilaterale a prestazioni corrispettive",
+      "Un contratto plurilaterale con comunione di scopo",
+      "Un contratto unilaterale a titolo gratuito"
+    ],
+    "correct": 1,
+    "explanation": "Il contratto di societa' e' un contratto plurilaterale con comunione di scopo: piu' soggetti conferiscono beni o servizi per l'esercizio in comune di un'attivita' economica allo scopo di dividerne gli utili (art. 2247 c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-013",
+    "text": "A chi si applica il divieto di concorrenza all'interno di una S.n.c.?",
+    "options": [
+      "Solo agli amministratori della societa'",
+      "A tutti i soci della societa'",
+      "Solo ai soci di maggioranza"
+    ],
+    "correct": 1,
+    "explanation": "Nella S.n.c. il divieto di concorrenza si applica a tutti i soci: nessun socio puo' esercitare per conto proprio o altrui un'attivita' concorrente senza il consenso degli altri (art. 2301 c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-014",
+    "text": "Qual e' il presupposto oggettivo del fallimento?",
+    "options": [
+      "Lo stato di insolvenza dell'imprenditore commerciale",
+      "Il superamento di un determinato fatturato annuo",
+      "La mancata presentazione del bilancio annuale"
+    ],
+    "correct": 0,
+    "explanation": "Il presupposto oggettivo del fallimento (ora liquidazione giudiziale) e' lo stato di insolvenza, cioe' l'incapacita' dell'imprenditore di soddisfare regolarmente le proprie obbligazioni.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-015",
+    "text": "Cos'e' il protesto?",
+    "options": [
+      "Un atto pubblico che certifica il mancato pagamento o la mancata accettazione di un titolo di credito",
+      "Una dichiarazione del debitore con cui contesta la validita' del titolo di credito",
+      "Una procedura giudiziaria per il recupero forzoso del credito"
+    ],
+    "correct": 0,
+    "explanation": "Il protesto e' un atto pubblico redatto da un notaio o ufficiale giudiziario che attesta formalmente il mancato pagamento o la mancata accettazione di una cambiale o assegno.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-016",
+    "text": "Come puo' essere la denominazione sociale in una S.p.A.?",
+    "options": [
+      "Deve contenere obbligatoriamente il nome di almeno un socio fondatore",
+      "Deve corrispondere all'attivita' sociale indicata nell'oggetto sociale",
+      "Puo' essere liberamente scelta, purche' contenga l'indicazione 'S.p.A.'"
+    ],
+    "correct": 2,
+    "explanation": "La denominazione sociale di una S.p.A. puo' essere liberamente scelta dai soci, con l'unico obbligo di contenere l'indicazione 'societa' per azioni' o 'S.p.A.' (art. 2326 c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-017",
+    "text": "A cosa corrisponde l'attivita' organizzata dall'imprenditore?",
+    "options": [
+      "Alla ragione sociale della ditta",
+      "Alla sede legale registrata presso la Camera di Commercio",
+      "All'azienda, cioe' al complesso dei beni organizzati per l'esercizio dell'impresa"
+    ],
+    "correct": 2,
+    "explanation": "L'attivita' organizzata dall'imprenditore si concretizza nell'azienda, definita dall'art. 2555 c.c. come il complesso dei beni organizzati per l'esercizio dell'impresa.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-018",
+    "text": "Qual e' lo scopo dell'azione revocatoria fallimentare?",
+    "options": [
+      "Annullare tutti i contratti stipulati dal fallito negli ultimi dieci anni",
+      "Rendere inefficaci gli atti compiuti dal fallito prima della dichiarazione di fallimento che hanno danneggiato i creditori",
+      "Revocare la sentenza di fallimento su richiesta del debitore"
+    ],
+    "correct": 1,
+    "explanation": "L'azione revocatoria fallimentare mira a rendere inefficaci gli atti dispositivi del patrimonio compiuti dal debitore nel periodo sospetto prima del fallimento, per ricostituire il patrimonio a beneficio dei creditori.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-019",
+    "text": "L'imprenditore che svolge attivita' di impresa prevalentemente con lavoro proprio e dei familiari e' definito dal C.C.",
+    "options": [
+      "Imprenditore agricolo",
+      "Piccolo imprenditore",
+      "Imprenditore commerciale"
+    ],
+    "correct": 1,
+    "explanation": "L'art. 2083 c.c. definisce piccoli imprenditori i coltivatori diretti, gli artigiani, i piccoli commercianti e coloro che esercitano un'attivita' prevalentemente con il lavoro proprio e dei familiari.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-020",
+    "text": "La ditta puo' essere trasferita separatamente dall'azienda?",
+    "options": [
+      "Si', ma solo con l'autorizzazione della Camera di Commercio",
+      "No, la ditta puo' essere trasferita solo insieme all'azienda",
+      "Si', in qualsiasi momento con atto pubblico"
+    ],
+    "correct": 1,
+    "explanation": "La ditta non puo' essere trasferita separatamente dall'azienda: il trasferimento della ditta e' consentito solo insieme al trasferimento dell'azienda (art. 2565 c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-021",
+    "text": "Qual e' la principale differenza tra societa' di persone e societa' di capitali?",
+    "options": [
+      "Le societa' di persone possono avere piu' di due soci, quelle di capitali no",
+      "Le societa' di capitali non possono svolgere attivita' commerciale",
+      "Il tipo di autonomia patrimoniale: imperfetta nelle societa' di persone, perfetta nelle societa' di capitali"
+    ],
+    "correct": 2,
+    "explanation": "La differenza fondamentale riguarda l'autonomia patrimoniale: imperfetta nelle societa' di persone (i soci rispondono anche col patrimonio personale), perfetta nelle societa' di capitali (i soci rispondono solo col capitale conferito).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-022",
+    "text": "Da cosa puo' dipendere la richiesta di dichiarazione di fallimento?",
+    "options": [
+      "Solo dal tribunale competente d'ufficio",
+      "Dal debitore stesso, da uno o piu' creditori, o dal pubblico ministero",
+      "Esclusivamente dalla richiesta di un creditore"
+    ],
+    "correct": 1,
+    "explanation": "La dichiarazione di fallimento (ora liquidazione giudiziale) puo' essere richiesta dal debitore stesso, da uno o piu' creditori, o dal pubblico ministero.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-023",
+    "text": "Quali sono le opzioni di finanziamento disponibili per una S.r.l.?",
+    "options": [
+      "Conferimenti dei soci, finanziamenti dei soci, prestiti bancari e titoli di debito",
+      "Solo prestiti bancari e conferimenti dei soci",
+      "Emissione di azioni e obbligazioni quotate in borsa"
+    ],
+    "correct": 0,
+    "explanation": "La S.r.l. puo' finanziarsi tramite conferimenti dei soci, finanziamenti dei soci, prestiti bancari e, dal 2003, anche con l'emissione di titoli di debito (non azioni ne' obbligazioni, riservate alle S.p.A.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-024",
+    "text": "Che tipo di societa' e' la S.p.A.?",
+    "options": [
+      "Una societa' cooperativa a scopo mutualistico",
+      "Una societa' di persone con responsabilita' illimitata",
+      "Una societa' di capitali con autonomia patrimoniale perfetta"
+    ],
+    "correct": 2,
+    "explanation": "La S.p.A. e' una societa' di capitali dotata di autonomia patrimoniale perfetta e personalita' giuridica, il cui capitale e' diviso in azioni (artt. 2325 ss. c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-025",
+    "text": "Che cosa rappresentano le azioni in una societa'?",
+    "options": [
+      "I debiti della societa' verso i propri creditori",
+      "Le frazioni in cui e' diviso il capitale sociale, che attribuiscono la qualita' di socio",
+      "I dividendi distribuiti annualmente ai soci"
+    ],
+    "correct": 1,
+    "explanation": "Le azioni rappresentano le frazioni di uguale valore in cui e' diviso il capitale sociale di una S.p.A.; il loro possesso attribuisce la qualita' di socio e i relativi diritti.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-026",
+    "text": "Le societa' hanno un proprio patrimonio?",
+    "options": [
+      "No, il patrimonio e' sempre dei singoli soci",
+      "Si', le societa' hanno un patrimonio autonomo distinto da quello dei soci",
+      "Solo le societa' di capitali hanno un patrimonio proprio"
+    ],
+    "correct": 1,
+    "explanation": "Tutte le societa' (di persone e di capitali) hanno un patrimonio autonomo distinto da quello dei soci, anche se il grado di separazione varia (perfetta o imperfetta).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-027",
+    "text": "Che cosa succede ai contratti aziendali durante il trasferimento di azienda?",
+    "options": [
+      "I contratti proseguono automaticamente con il cessionario, salvo diversa pattuizione",
+      "Tutti i contratti si estinguono automaticamente al momento del trasferimento",
+      "I contratti devono essere rinegoziati singolarmente dal cessionario"
+    ],
+    "correct": 0,
+    "explanation": "Nel trasferimento d'azienda, i contratti stipulati per l'esercizio dell'impresa proseguono automaticamente con l'acquirente (cessionario), a meno che non sia pattuito diversamente (art. 2558 c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-028",
+    "text": "Nel valore patrimoniale di un'azienda e' compreso il valore dell'avviamento?",
+    "options": [
+      "Si', l'avviamento e' un elemento del patrimonio aziendale",
+      "No, l'avviamento non ha valore patrimoniale",
+      "Solo se l'azienda e' quotata in borsa"
+    ],
+    "correct": 0,
+    "explanation": "L'avviamento e' un bene immateriale che fa parte del patrimonio aziendale e rappresenta la capacita' dell'azienda di produrre reddito; deve essere considerato nella valutazione patrimoniale.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-029",
+    "text": "A chi spetta il diritto di voto nell'assemblea straordinaria di una S.p.A.?",
+    "options": [
+      "A tutti gli azionisti con diritto di voto",
+      "Solo agli azionisti di maggioranza",
+      "Solo ai membri del consiglio di amministrazione"
+    ],
+    "correct": 0,
+    "explanation": "Nell'assemblea straordinaria di una S.p.A. il diritto di voto spetta a tutti gli azionisti titolari di azioni con diritto di voto, secondo le regole statutarie e di legge.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-030",
+    "text": "Nella valutazione globale di un'azienda bisogna tenere conto simultaneamente di 2 valori: quali?",
+    "options": [
+      "Il fatturato annuo e l'utile netto",
+      "Il valore patrimoniale e il valore di avviamento (reddituale)",
+      "Il valore catastale e il valore di mercato"
+    ],
+    "correct": 1,
+    "explanation": "La valutazione globale di un'azienda deve considerare sia il valore patrimoniale (beni materiali e immateriali) sia il valore di avviamento, legato alla capacita' di produrre reddito.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-031",
+    "text": "Nelle societa' di capitali chi risponde per le obbligazioni sociali?",
+    "options": [
+      "La societa' con il proprio patrimonio",
+      "Gli amministratori in solido con i soci",
+      "I soci con il proprio patrimonio personale"
+    ],
+    "correct": 0,
+    "explanation": "Nelle societa' di capitali, grazie all'autonomia patrimoniale perfetta, e' la societa' stessa a rispondere delle obbligazioni sociali con il proprio patrimonio; i soci rispondono solo nei limiti del capitale conferito.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-032",
+    "text": "Qual e' il tipo di societa' non commerciale?",
+    "options": [
+      "La societa' semplice",
+      "La societa' a responsabilita' limitata",
+      "La societa' in nome collettivo"
+    ],
+    "correct": 0,
+    "explanation": "La societa' semplice (S.S.) e' l'unico tipo di societa' che non puo' esercitare attivita' commerciale; e' utilizzata per attivita' agricole, professionali o di gestione patrimoniale (art. 2249 c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-033",
+    "text": "Qual e' lo scopo fondamentale che hanno i soci nel costituire una societa'?",
+    "options": [
+      "Ottenere agevolazioni fiscali e ridurre le imposte",
+      "Limitare la propria responsabilita' patrimoniale personale",
+      "Esercitare in comune un'attivita' economica allo scopo di dividerne gli utili"
+    ],
+    "correct": 2,
+    "explanation": "Lo scopo del contratto di societa' e' l'esercizio in comune di un'attivita' economica allo scopo di dividerne gli utili, come stabilito dall'art. 2247 c.c.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-034",
+    "text": "Quando una S.p.A. acquista la personalita' giuridica?",
+    "options": [
+      "Dopo il primo esercizio sociale con bilancio approvato",
+      "Con l'iscrizione nel Registro delle Imprese",
+      "Al momento della firma dell'atto costitutivo davanti al notaio"
+    ],
+    "correct": 1,
+    "explanation": "La S.p.A. acquista la personalita' giuridica con l'iscrizione dell'atto costitutivo nel Registro delle Imprese (art. 2331 c.c.); prima di tale momento non esiste come soggetto giuridico autonomo.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-035",
+    "text": "A cosa incorre l'imprenditore commerciale che non riesce a far fronte ai propri debiti?",
+    "options": [
+      "Alla sola sospensione dell'attivita' per sei mesi",
+      "Alla cancellazione dal Registro delle Imprese",
+      "Al fallimento (liquidazione giudiziale)"
+    ],
+    "correct": 2,
+    "explanation": "L'imprenditore commerciale che si trova in stato di insolvenza e' soggetto a fallimento (ora denominato liquidazione giudiziale ai sensi del D.Lgs. 14/2019).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-036",
+    "text": "Chi acquista azioni di una S.p.A. ne diventa",
+    "options": [
+      "Creditore",
+      "Socio (azionista)",
+      "Amministratore"
+    ],
+    "correct": 1,
+    "explanation": "Chi acquista azioni di una S.p.A. ne diventa socio (azionista), acquisendo i diritti patrimoniali (dividendi) e amministrativi (voto in assemblea) connessi alla partecipazione.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-037",
+    "text": "Cosa significa che l'attivita' economica deve essere esercitata professionalmente?",
+    "options": [
+      "Che deve essere svolta in modo abituale, sistematico e non occasionale",
+      "Che deve essere svolta da un professionista iscritto ad un albo",
+      "Che deve generare un fatturato minimo annuo previsto dalla legge"
+    ],
+    "correct": 0,
+    "explanation": "L'esercizio professionale dell'attivita' economica significa che l'attivita' deve essere svolta in modo abituale, sistematico e continuativo, non in modo occasionale o isolato.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-038",
+    "text": "Qual e' lo scopo di un contratto societario?",
+    "options": [
+      "Conferire beni o servizi per l'esercizio in comune di un'attivita' economica e dividerne gli utili",
+      "Regolare i rapporti tra impresa e dipendenti",
+      "Stabilire i prezzi dei beni e servizi offerti dalla societa'"
+    ],
+    "correct": 0,
+    "explanation": "Il contratto di societa' ha lo scopo di far conferire beni o servizi da due o piu' persone per l'esercizio in comune di un'attivita' economica allo scopo di dividerne gli utili (art. 2247 c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-039",
+    "text": "Quale societa' e' dotata di autonomia patrimoniale perfetta?",
+    "options": [
+      "La societa' semplice (S.s.)",
+      "La societa' in nome collettivo (S.n.c.)",
+      "La societa' a responsabilita' limitata (S.r.l.)"
+    ],
+    "correct": 2,
+    "explanation": "Le societa' di capitali (S.r.l., S.p.A., S.a.p.a.) sono dotate di autonomia patrimoniale perfetta: il patrimonio della societa' e' completamente separato da quello personale dei soci.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-040",
+    "text": "Chi sono i creditori che non godono di diritti di prelazione sui crediti?",
+    "options": [
+      "I creditori pignoratizi",
+      "I creditori chirografari",
+      "I creditori ipotecari"
+    ],
+    "correct": 1,
+    "explanation": "I creditori chirografari sono quelli privi di cause legittime di prelazione (pegno, ipoteca, privilegio) e vengono soddisfatti solo dopo i creditori privilegiati, in misura proporzionale.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-041",
+    "text": "Cosa puo' fare il creditore particolare di un socio di una S.n.c.?",
+    "options": [
+      "Chiedere immediatamente il fallimento della societa'",
+      "Chiedere la liquidazione della quota del socio debitore se gli altri beni sono insufficienti",
+      "Aggredire direttamente la quota del socio nel patrimonio sociale"
+    ],
+    "correct": 1,
+    "explanation": "Il creditore particolare del socio di S.n.c. non puo' aggredire direttamente il patrimonio sociale, ma puo' chiedere la liquidazione della quota del socio debitore se i beni personali di questo sono insufficienti (art. 2305 c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-042",
+    "text": "Qual e' la definizione di fallimento?",
+    "options": [
+      "La chiusura volontaria di un'attivita' imprenditoriale con la cancellazione dal Registro Imprese",
+      "Una procedura concorsuale che mira alla liquidazione del patrimonio dell'imprenditore insolvente per soddisfare i creditori",
+      "La sospensione temporanea dell'attivita' d'impresa disposta dal tribunale"
+    ],
+    "correct": 1,
+    "explanation": "Il fallimento (ora liquidazione giudiziale) e' una procedura concorsuale che ha lo scopo di liquidare il patrimonio dell'imprenditore commerciale insolvente per soddisfare in modo concorsuale i creditori.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-043",
+    "text": "Che cosa identifica il marchio?",
+    "options": [
+      "La sede legale dell'impresa",
+      "I prodotti o servizi di un'impresa, distinguendoli da quelli delle altre",
+      "Il settore merceologico in cui opera l'impresa"
+    ],
+    "correct": 1,
+    "explanation": "Il marchio e' un segno distintivo che identifica i prodotti o servizi di un'impresa, distinguendoli da quelli offerti dai concorrenti (artt. 2569 ss. c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-044",
+    "text": "In caso di aumento reale del capitale sociale, di quale diritto godono i soci?",
+    "options": [
+      "Del diritto di opzione sulle nuove azioni o quote emesse",
+      "Del diritto di veto sull'aumento di capitale",
+      "Del diritto di recesso dalla societa'"
+    ],
+    "correct": 0,
+    "explanation": "In caso di aumento reale del capitale sociale, i soci godono del diritto di opzione, cioe' del diritto di sottoscrivere le nuove azioni o quote in proporzione alla propria partecipazione (art. 2441 c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-045",
+    "text": "In caso di cessione di azienda, che cosa e' obbligato a fare il cessionario?",
+    "options": [
+      "Cambiare la ragione sociale dell'azienda entro 30 giorni",
+      "Mantenere i rapporti di lavoro esistenti e rispondere dei debiti aziendali risultanti dalle scritture contabili",
+      "Licenziare tutti i dipendenti e riassumerli con nuovi contratti"
+    ],
+    "correct": 1,
+    "explanation": "Il cessionario e' obbligato a mantenere i contratti di lavoro in essere e risponde in solido con il cedente per i debiti aziendali anteriori al trasferimento, se risultano dai libri contabili obbligatori (artt. 2112, 2560 c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-046",
+    "text": "Che cosa contiene l'assegno bancario?",
+    "options": [
+      "Una promessa di pagamento da parte della banca emittente",
+      "Un impegno di finanziamento della banca a favore del beneficiario",
+      "Un ordine incondizionato di pagamento rivolto alla banca presso cui il traente ha fondi disponibili"
+    ],
+    "correct": 2,
+    "explanation": "L'assegno bancario contiene un ordine incondizionato di pagamento rivolto alla banca (trattario) presso la quale il traente ha fondi disponibili a copertura.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-047",
+    "text": "Che cos'e' una azione?",
+    "options": [
+      "Una frazione del capitale sociale di una S.p.A. che attribuisce la qualita' di socio",
+      "Un diritto di credito del socio verso la societa'",
+      "Un titolo di debito emesso dalla societa' per finanziarsi"
+    ],
+    "correct": 0,
+    "explanation": "L'azione e' una quota di partecipazione al capitale sociale di una S.p.A., di uguale valore nominale, che attribuisce al possessore la qualita' di socio e i relativi diritti.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-048",
+    "text": "Per quale ragione la cambiale e' considerata un titolo astratto?",
+    "options": [
+      "Perche' puo' essere emessa senza l'apposizione del bollo",
+      "Perche' il diritto di credito e' svincolato dal rapporto sottostante che l'ha originata",
+      "Perche' non e' necessario indicare la data di scadenza"
+    ],
+    "correct": 1,
+    "explanation": "La cambiale e' un titolo astratto perche' il diritto in essa incorporato e' svincolato dalla causa (rapporto sottostante) che ha dato origine all'emissione; al portatore non si puo' opporre la mancanza di causa.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-049",
+    "text": "La ditta puo' essere trasferita a terzi?",
+    "options": [
+      "Si', liberamente e senza vincoli",
+      "No, la ditta non e' mai trasferibile",
+      "Si', ma solo insieme al trasferimento dell'azienda o di un ramo di essa"
+    ],
+    "correct": 2,
+    "explanation": "La ditta puo' essere trasferita a terzi, ma solo congiuntamente al trasferimento dell'azienda o di un suo ramo (art. 2565 c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-050",
+    "text": "Che tipo di societa' e' l'impresa familiare?",
+    "options": [
+      "Una societa' di capitali a responsabilita' limitata",
+      "Una societa' di persone disciplinata come la S.n.c.",
+      "Non e' una societa', ma un'impresa individuale in cui collaborano i familiari dell'imprenditore"
+    ],
+    "correct": 2,
+    "explanation": "L'impresa familiare non e' una societa' ma un'impresa individuale in cui collaborano il coniuge, i parenti entro il terzo grado e gli affini entro il secondo, con diritti patrimoniali specifici (art. 230-bis c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-051",
+    "text": "Nelle S.n.c., qual e' il tipo di responsabilita' dei soci?",
+    "options": [
+      "Sussidiaria e limitata alla propria quota di partecipazione",
+      "Illimitata e solidale per le obbligazioni sociali",
+      "Limitata al capitale conferito nella societa'"
+    ],
+    "correct": 1,
+    "explanation": "Nella S.n.c. tutti i soci rispondono illimitatamente e solidalmente per le obbligazioni sociali: i creditori possono rivolgersi a qualsiasi socio per l'intero debito (art. 2291 c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-052",
+    "text": "Per la disciplina U.E. quali sono le piccole imprese?",
+    "options": [
+      "Imprese con meno di 250 dipendenti e fatturato annuo non superiore a 50 milioni di euro",
+      "Imprese con meno di 10 dipendenti e fatturato annuo non superiore a 2 milioni di euro",
+      "Imprese con meno di 50 dipendenti e fatturato annuo non superiore a 10 milioni di euro"
+    ],
+    "correct": 2,
+    "explanation": "Secondo la Raccomandazione UE 2003/361/CE, le piccole imprese sono quelle con meno di 50 dipendenti e un fatturato annuo (o totale di bilancio) non superiore a 10 milioni di euro.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-053",
+    "text": "Per le modificazioni dell'atto costitutivo di una S.n.c., che cosa e' richiesto?",
+    "options": [
+      "La maggioranza semplice dei soci",
+      "Il consenso unanime di tutti i soci, salvo diversa pattuizione",
+      "L'approvazione del tribunale competente"
+    ],
+    "correct": 1,
+    "explanation": "Le modificazioni dell'atto costitutivo di una S.n.c. richiedono il consenso di tutti i soci, salvo che l'atto costitutivo preveda diversamente con una clausola di maggioranza (art. 2252 c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-054",
+    "text": "Quali soci possono essere amministratori nella societa' in accomandita semplice?",
+    "options": [
+      "Sia i soci accomandatari che i soci accomandanti",
+      "Solo i soci accomandanti",
+      "Solo i soci accomandatari"
+    ],
+    "correct": 2,
+    "explanation": "Nella S.a.s. l'amministrazione spetta esclusivamente ai soci accomandatari; i soci accomandanti non possono compiere atti di amministrazione, pena la perdita della responsabilita' limitata (artt. 2318, 2320 c.c.).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-055",
+    "text": "Quante sono le tipologie di S.r.l. nel diritto italiano?",
+    "options": [
+      "Una sola: la S.r.l. ordinaria",
+      "Due: S.r.l. ordinaria e S.r.l. semplificata",
+      "Tre: S.r.l. ordinaria, S.r.l. semplificata e S.r.l. a capitale ridotto"
+    ],
+    "correct": 2,
+    "explanation": "Nel diritto italiano esistono tre tipologie di S.r.l.: la S.r.l. ordinaria (capitale minimo 10.000 euro), la S.r.l. semplificata e la S.r.l. a capitale ridotto (entrambe con capitale inferiore a 10.000 euro).",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte",
+    "confidence": "medium"
+  },
+  {
+    "id": "SC-CO-056",
+    "text": "Si puo' costituire un tipo di S.r.l. con capitale sociale inferiore a 10.000 euro?",
+    "options": [
+      "Si', ma solo se i soci sono tutti persone fisiche con meno di 35 anni",
+      "No, il capitale minimo e' sempre 10.000 euro per qualsiasi S.r.l.",
+      "Si', la S.r.l. semplificata puo' avere un capitale da 1 a 9.999 euro"
+    ],
+    "correct": 2,
+    "explanation": "La S.r.l. semplificata (art. 2463-bis c.c.) puo' essere costituita con un capitale sociale compreso tra 1 euro e 9.999 euro, con atto costitutivo conforme al modello standard.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CO-057",
+    "text": "Un negoziante che non riesce a vendere neanche uno dei suoi prodotti e' un imprenditore?",
+    "options": [
+      "Solo se ha almeno un dipendente assunto",
+      "Si', perche' e' imprenditore chi esercita professionalmente un'attivita' economica organizzata, indipendentemente dal risultato",
+      "No, perche' non produce reddito e non svolge attivita' economica"
+    ],
+    "correct": 1,
+    "explanation": "E' imprenditore chi esercita professionalmente un'attivita' economica organizzata al fine della produzione o scambio di beni o servizi (art. 2082 c.c.); il risultato economico non rileva ai fini della qualifica.",
+    "type": "quiz",
+    "area": "commerciale",
+    "source": "database-scritte"
+  }
+]

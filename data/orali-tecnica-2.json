@@ -1,0 +1,810 @@
+[
+  {
+    "id": "OR-TE-102",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Indici che servono per edificare",
+    "answer": "I principali indici sono: indice di edificabilita' fondiaria (mc/mq sul lotto), indice di edificabilita' territoriale (mc/mq sull'intera zona), rapporto di copertura (superficie coperta/superficie fondiaria), altezza massima e distanze dai confini. Sono stabiliti dal PGT/PRG."
+  },
+  {
+    "id": "OR-TE-103",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Come trovo cubatura edificabile?",
+    "answer": "Si moltiplica la superficie fondiaria del terreno per l'indice di edificabilita' fondiaria (If) previsto dal PGT/PRG. Ad esempio: terreno 1.000 mq con If = 1,5 mc/mq genera una cubatura edificabile di 1.500 mc."
+  },
+  {
+    "id": "OR-TE-104",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Cosa rappresenta l'indice di edificabilita'?",
+    "answer": "E' il rapporto tra il volume edificabile e la superficie del terreno. Puo' essere fondiario (riferito al singolo lotto) o territoriale (riferito all'intera zona, incluse aree per servizi). Si esprime in mc/mq ed e' fissato dal piano urbanistico."
+  },
+  {
+    "id": "OR-TE-105",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Cosa rappresenta il valore di mercato di un immobile?",
+    "answer": "E' il prezzo piu' probabile al quale un immobile puo' essere compravenduto in condizioni normali di mercato, tra parti indipendenti, con adeguata informazione e senza costrizioni. E' il criterio di stima piu' utilizzato nelle compravendite."
+  },
+  {
+    "id": "OR-TE-106",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Come si puo' determinare il valore di mercato di un immobile?",
+    "answer": "Si usa principalmente la stima sintetico-comparativa: si confronta l'immobile con beni simili recentemente venduti nella stessa zona. Si moltiplica la superficie commerciale per il prezzo unitario al mq desunto dai comparabili, applicando aggiunte e detrazioni."
+  },
+  {
+    "id": "OR-TE-107",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Quali sono gli scopi del catasto italiano?",
+    "answer": "Gli scopi sono: fiscale (determinare la base imponibile per le imposte), civile (identificare univocamente gli immobili tramite dati catastali), e informativo (fornire conoscenza del territorio e dei suoi beni). Ha anche funzione di inventario generale dei beni immobili."
+  },
+  {
+    "id": "OR-TE-108",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Cos'e' il reddito agrario?",
+    "answer": "E' il reddito medio ordinario spettante a chi coltiva il terreno, calcolato al netto delle spese di produzione ma al lordo delle imposte. Comprende il compenso per il lavoro e il capitale di esercizio dell'imprenditore agricolo. E' indicato nel Catasto Terreni."
+  },
+  {
+    "id": "OR-TE-109",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Cosa rappresentano il reddito domenicale ed il reddito agrario?",
+    "answer": "Il reddito domenicale e' il reddito spettante al proprietario del terreno (rendita fondiaria). Il reddito agrario e' il reddito spettante a chi coltiva (compenso per lavoro e capitale d'esercizio). Entrambi sono indicati nel Catasto Terreni e servono come base imponibile IRPEF."
+  },
+  {
+    "id": "OR-TE-110",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Cos'e' il frazionamento catastale?",
+    "answer": "E' l'operazione tecnica che divide una particella catastale in due o piu' particelle distinte, ciascuna con un proprio numero identificativo. Si effettua tramite tipo di frazionamento redatto da un tecnico abilitato e presentato all'Agenzia delle Entrate."
+  },
+  {
+    "id": "OR-TE-111",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Cosa rappresenta il subalterno?",
+    "answer": "Il subalterno e' il numero che identifica la singola unita' immobiliare all'interno di una particella nel Catasto Fabbricati. Ad esempio, in un condominio sulla stessa particella, ogni appartamento, box e cantina ha un subalterno diverso."
+  },
+  {
+    "id": "OR-TE-112",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Cosa fare se la planimetria catastale non e' conforme?",
+    "answer": "Bisogna incaricare un tecnico abilitato che presenti una variazione catastale tramite procedura DOCFA all'Agenzia delle Entrate, aggiornando la planimetria allo stato di fatto. Senza conformita' catastale il notaio non puo' rogitare (obbligo dal D.L. 78/2010)."
+  },
+  {
+    "id": "OR-TE-113",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Che differenza c'e' tra DIA e SCIA?",
+    "answer": "La DIA (Denuncia di Inizio Attivita') e' stata sostituita dalla SCIA (Segnalazione Certificata di Inizio Attivita') dal DPR 380/2001 modificato. La SCIA e' piu' semplice: basta la segnalazione con asseverazione del tecnico. Il Comune ha 30 giorni per inibire i lavori."
+  },
+  {
+    "id": "OR-TE-114",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Cosa significa stimare?",
+    "answer": "Stimare significa esprimere un giudizio motivato sul valore di un bene, espresso in termini monetari. La stima si basa su criteri oggettivi (comparazione, capitalizzazione, costo) e tiene conto delle caratteristiche intrinseche ed estrinseche dell'immobile."
+  },
+  {
+    "id": "OR-TE-115",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Cosa sono i range per il calcolo della consistenza commerciale?",
+    "answer": "Sono le percentuali convenzionali usate per convertire le superfici accessorie in superficie commerciale. Ad esempio: balconi 25-35%, cantine 25-50%, box 40-80%, giardino privato 10-15%. Variano in base a prassi locali e tipo di immobile."
+  },
+  {
+    "id": "OR-TE-116",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Che cos'e' la consistenza catastale?",
+    "answer": "E' la dimensione dell'unita' immobiliare registrata al Catasto, misurata in unita' diverse a seconda del gruppo: vani per il gruppo A (abitazioni), metri cubi per il gruppo B (collettivita'), metri quadri per il gruppo C (commerciale/pertinenze)."
+  },
+  {
+    "id": "OR-TE-117",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Cos'e' un'unita' immobiliare?",
+    "answer": "E' una porzione di fabbricato, un intero fabbricato o un insieme di fabbricati che presenta autonomia funzionale e reddituale. Deve avere potenzialita' di autonomia: accesso indipendente e capacita' di produrre reddito proprio."
+  },
+  {
+    "id": "OR-TE-118",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Come si stima un box?",
+    "answer": "Si usa la stima sintetico-comparativa: si individua il prezzo al mq di box simili venduti nella stessa zona e si moltiplica per la superficie del box. Il valore dipende da: posizione, accessibilita', dimensione, tipologia (singolo/doppio), presenza di serranda automatica."
+  },
+  {
+    "id": "OR-TE-119",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "La mappa catastale",
+    "answer": "E' la rappresentazione grafica del territorio comunale che mostra la suddivisione in fogli e particelle. E' in scala (1:2.000 per i centri urbani, 1:4.000 per le zone extraurbane). Si richiede come estratto di mappa all'Agenzia delle Entrate."
+  },
+  {
+    "id": "OR-TE-120",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "La scheda catastale con cambio di destinazione d'uso",
+    "answer": "Quando si cambia destinazione d'uso (es. da ufficio A/10 ad abitazione A/2), serve un aggiornamento catastale tramite DOCFA con nuova planimetria. Cambiano categoria, classe, rendita catastale e consistenza. Serve anche il titolo abilitativo edilizio."
+  },
+  {
+    "id": "OR-TE-121",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Ricostruire la storia di un'ipotetica vendita leggendo visura e atti",
+    "answer": "Dalla visura storica si leggono i passaggi di proprieta' con date, quote, diritti reali e titoli (compravendita, successione, donazione). Si verificano: intestatari, estremi dell'atto notarile, eventuali variazioni catastali, e si incrocia con la visura ipotecaria."
+  },
+  {
+    "id": "OR-TE-122",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Come si calcola la rendita catastale?",
+    "answer": "Per i gruppi A, B, C: Rendita = Tariffa x Consistenza. La tariffa e' stabilita per ogni categoria e classe in ogni comune. Per i gruppi D e E la rendita e' determinata con stima diretta dell'immobile. Le categorie F non hanno rendita."
+  },
+  {
+    "id": "OR-TE-123",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Differenza tra due planimetrie senza opere",
+    "answer": "Due planimetrie diverse senza opere edilizie possono differire per: cambio di destinazione d'uso (da ufficio a abitazione), diversa distribuzione degli arredi o indicazione degli ambienti, aggiornamento della grafica catastale (da NCEU a Catasto Fabbricati moderno)."
+  },
+  {
+    "id": "OR-TE-124",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Differenza tra due planimetrie con opere",
+    "answer": "Le differenze possono riguardare: spostamento o demolizione di tramezzi, apertura/chiusura porte, creazione/eliminazione di bagni, cambio di distribuzione interna. Ogni modifica richiede un titolo abilitativo (CILA o SCIA) e aggiornamento catastale tramite DOCFA."
+  },
+  {
+    "id": "OR-TE-125",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Visura catastale > se dovesse vendere quell'immobile, come andrebbe a definirne il valore?",
+    "answer": "Dalla visura si ricavano categoria, classe, consistenza e rendita. Per stimare il valore di mercato si usa la stima comparativa: si moltiplica la superficie commerciale per il prezzo al mq della zona, tenendo conto di caratteristiche intrinseche ed estrinseche."
+  },
+  {
+    "id": "OR-TE-126",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Stima a valore di mercato",
+    "answer": "Si determina il prezzo piu' probabile in condizioni normali di mercato. Il metodo principale e' quello sintetico-comparativo: si confrontano immobili simili per zona, tipologia e stato, recentemente venduti, e si applica il prezzo unitario al mq alla superficie commerciale."
+  },
+  {
+    "id": "OR-TE-127",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Spiegare la gestione delle difformita' edilizie",
+    "answer": "Se un immobile presenta difformita' rispetto ai titoli abilitativi, va verificata la sanabilita'. Se conforme alla normativa attuale e a quella dell'epoca: sanatoria ordinaria (art. 36 TUE, doppia conformita'). Altrimenti si valuta la sanatoria semplificata (art. 36-bis, Decreto Salva Casa) o il ripristino."
+  },
+  {
+    "id": "OR-TE-128",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "APE",
+    "answer": "L'APE (Attestato di Prestazione Energetica) e' il documento che classifica l'efficienza energetica di un immobile su scala da A4 (migliore) a G (peggiore). E' obbligatorio per vendita, locazione e nuova costruzione. Va redatto da un certificatore energetico abilitato e ha validita' 10 anni."
+  },
+  {
+    "id": "OR-TE-129",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "SLP cos'e' (superficie lorda pavimento), in quali documenti la troviamo, come si calcola, come si calcola il volume partendo dalla SLP",
+    "answer": "La SLP e' la somma delle superfici lorde di tutti i piani fuori terra, misurate al perimetro esterno dei muri. Si trova nei titoli abilitativi e nelle NTA del PGT. Il volume si calcola: SLP x altezza virtuale del piano (generalmente 3 m)."
+  },
+  {
+    "id": "OR-TE-130",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Qualita' (catasto)",
+    "answer": "Nel Catasto Terreni la qualita' indica il tipo di coltura prevalente di una particella (seminativo, vigneto, prato, bosco, pascolo, orto, ecc.). Nel Catasto Fabbricati il concetto equivalente e' la categoria, che indica la destinazione d'uso dell'immobile."
+  },
+  {
+    "id": "OR-TE-131",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Classe (catasto)",
+    "answer": "La classe indica il livello di redditivita' all'interno della stessa qualita' (terreni) o categoria (fabbricati). Nel Catasto Terreni va dalla classe 1 (piu' produttiva) in giu'. Nel Catasto Fabbricati la classe piu' alta corrisponde al reddito maggiore."
+  },
+  {
+    "id": "OR-TE-132",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Quali sono i punti importanti del catasto?",
+    "answer": "Il Catasto e' generale (comprende tutti gli immobili), geometrico (basato su mappe), particellare (unita' minima = particella), ad estimo indiretto (rendite tramite tariffe), e non probatorio (non prova la proprieta'). Ha funzione fiscale, civile e informativa."
+  },
+  {
+    "id": "OR-TE-133",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Dove il catasto non e' probatorio?",
+    "answer": "Il Catasto non e' probatorio in tutta Italia: i dati catastali non costituiscono mai prova giuridica della proprieta'. La prova della titolarita' si ottiene dalla Conservatoria dei Registri Immobiliari (trascrizioni). Il Catasto ha solo valore fiscale e informativo."
+  },
+  {
+    "id": "OR-TE-134",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Definizione di valore",
+    "answer": "Il valore e' la quantita' di moneta che si attribuisce a un bene in base a un giudizio di stima. E' un concetto soggettivo legato allo scopo della stima (valore di mercato, di costo, di trasformazione, ecc.) e non coincide necessariamente con il prezzo."
+  },
+  {
+    "id": "OR-TE-135",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Definizione di costo",
+    "answer": "Il costo e' l'insieme delle spese sostenute per produrre o riprodurre un bene. Comprende materiali, manodopera, spese tecniche, oneri di urbanizzazione e utile dell'impresa. Si distingue dal valore perche' non tiene conto delle dinamiche di domanda e offerta."
+  },
+  {
+    "id": "OR-TE-136",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Definizione di prezzo",
+    "answer": "Il prezzo e' la quantita' di moneta effettivamente scambiata in una compravendita. E' un dato storico e oggettivo (e' gia' avvenuto), a differenza del valore che e' una previsione. Il prezzo puo' differire dal valore per fattori soggettivi o contingenti."
+  },
+  {
+    "id": "OR-TE-137",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Permesso di costruire",
+    "answer": "E' il titolo abilitativo necessario per nuove costruzioni, ristrutturazioni pesanti e ristrutturazioni urbanistiche (artt. 10-15 DPR 380/2001). Si richiede al Comune, rilascio entro 90 gg (silenzio-assenso). Comporta il pagamento di oneri di urbanizzazione e costo di costruzione."
+  },
+  {
+    "id": "OR-TE-138",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Urbanizzazione primaria",
+    "answer": "Sono le opere infrastrutturali di base necessarie per rendere un'area idonea all'edificazione: strade residenziali, fognature, rete idrica, illuminazione pubblica, rete gas ed elettrica, spazi di verde attrezzato e parcheggi pubblici. I relativi oneri si pagano con il permesso di costruire."
+  },
+  {
+    "id": "OR-TE-139",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Urbanizzazione secondaria",
+    "answer": "Sono le opere per servizi collettivi: scuole (asili, elementari, medie), edifici pubblici (uffici comunali, biblioteche), chiese, centri sociali, aree verdi di quartiere e impianti sportivi pubblici. I relativi oneri si pagano con il permesso di costruire."
+  },
+  {
+    "id": "OR-TE-140",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Abitazione",
+    "answer": "E' un'unita' immobiliare destinata alla residenza, classificata nel gruppo A del Catasto Fabbricati (da A/1 signorile a A/11 tipica dei luoghi). Deve rispettare requisiti minimi: altezza 2,70 m, RAI 1/8, camera doppia almeno 14 mq, camera singola almeno 9 mq."
+  },
+  {
+    "id": "OR-TE-141",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Elencare tutti gli elementi ricavabili da una determinata visura",
+    "answer": "Da una visura si ricavano: dati identificativi (comune, foglio, particella, subalterno), dati di classamento (categoria, classe, consistenza, rendita catastale, superficie in mq), intestatari con diritti reali e quote, indirizzo, eventuali annotazioni e atti di provenienza."
+  },
+  {
+    "id": "OR-TE-142",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Una casa abusiva si puo' condonare?",
+    "answer": "Oggi non piu': i tre condoni edilizi (L. 47/1985, L. 724/1994, L. 326/2003) avevano termini per la presentazione delle domande gia' scaduti. Si puo' solo tentare la sanatoria ordinaria (art. 36 DPR 380/2001) se sussiste la doppia conformita' urbanistica."
+  },
+  {
+    "id": "OR-TE-143",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Cosa ci vuole per condonare una casa abusiva?",
+    "answer": "Per i condoni (ormai scaduti) serviva: domanda entro i termini di legge, pagamento dell'oblazione e degli oneri concessori, dichiarazione dell'opera abusiva. Oggi resta la sanatoria ordinaria (doppia conformita') o la sanatoria semplificata del Decreto Salva Casa (art. 36-bis)."
+  },
+  {
+    "id": "OR-TE-144",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Cos'e' il condono edilizio?",
+    "answer": "E' una legge straordinaria (non ripetibile) che ha consentito di regolarizzare abusi edilizi anche non conformi alla normativa, pagando un'oblazione. Ci sono stati tre condoni: L. 47/1985, L. 724/1994, L. 326/2003. I termini sono tutti scaduti."
+  },
+  {
+    "id": "OR-TE-145",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Come si calcola la superficie commerciale?",
+    "answer": "Superficie commerciale = superficie calpestabile + quota muri interni (100%) + quota muri perimetrali (50%, max 25 cm) + quote pertinenze con coefficienti riduttivi (balconi 25-35%, cantine 25-50%, box 40-80%, giardino 10-15%)."
+  },
+  {
+    "id": "OR-TE-146",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "I coefficienti per calcolare la superficie commerciale sono sempre uguali?",
+    "answer": "No, i coefficienti variano in base alla prassi locale, alla tipologia dell'immobile e alla zona di mercato. Esistono linee guida dell'Agenzia delle Entrate e dell'OMI, ma i range possono oscillare. Ad esempio il balcone puo' valere dal 25% al 35% a seconda del contesto."
+  },
+  {
+    "id": "OR-TE-147",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Procedimento estimativo: cos'e'?",
+    "answer": "E' il percorso logico e metodologico che il perito segue per giungere al giudizio di stima. Si articola in: definizione dello scopo, raccolta dati, scelta del criterio di stima, individuazione dei comparabili, calcolo del valore, applicazione di aggiunte e detrazioni."
+  },
+  {
+    "id": "OR-TE-148",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Quali sono i 6 valori estimativi?",
+    "answer": "I sei aspetti economici dell'estimo sono: valore di mercato, valore di costo (costruzione/ricostruzione), valore di trasformazione, valore complementare, valore di capitalizzazione (o di rendimento), valore di surrogazione. Ciascuno si applica in base allo scopo della stima."
+  },
+  {
+    "id": "OR-TE-149",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Valore di costo",
+    "answer": "E' la somma di tutte le spese necessarie per costruire (o ricostruire) un immobile identico o equivalente: costo del terreno, materiali, manodopera, spese tecniche, oneri di urbanizzazione, utile dell'impresa. Si usa per immobili speciali senza mercato di riferimento."
+  },
+  {
+    "id": "OR-TE-150",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Se devo costruire un palazzo, come stabilisco a che altezza devono stare i piani?",
+    "answer": "L'altezza dei piani e' stabilita dal regolamento edilizio comunale, dalle NTA del PGT/PRG e dal D.M. 1975: minimo 2,70 m per locali abitabili e 2,40 m per servizi. L'altezza massima dell'edificio e' fissata dagli indici urbanistici della zona."
+  },
+  {
+    "id": "OR-TE-151",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Cosa sono i redditi fondiari?",
+    "answer": "Sono i redditi derivanti dalla proprieta' di beni immobili (terreni e fabbricati). Comprendono il reddito domenicale, il reddito agrario e il reddito dei fabbricati. Sono determinati catastalmente e concorrono alla formazione del reddito complessivo ai fini IRPEF."
+  },
+  {
+    "id": "OR-TE-152",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Cosa sono i redditi agrari?",
+    "answer": "Il reddito agrario e' il reddito medio ordinario imputabile al capitale di esercizio e al lavoro di organizzazione della produzione agricola. Spetta a chi coltiva il fondo (proprietario o affittuario). E' indicato nel Catasto Terreni per ogni qualita' e classe."
+  },
+  {
+    "id": "OR-TE-153",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Cosa sono i redditi domenicali?",
+    "answer": "Il reddito domenicale e' il reddito medio ordinario spettante al proprietario del terreno per il solo fatto di possederlo (rendita fondiaria). Corrisponde alla quota del prodotto netto attribuibile alla terra e al capitale fondiario. E' la base imponibile IRPEF per i terreni."
+  },
+  {
+    "id": "OR-TE-154",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Detrazioni",
+    "answer": "In estimo, le detrazioni (o diminuzioni) sono riduzioni del valore ordinario di un immobile dovute a caratteristiche negative rispetto alla media dei comparabili. Esempi: piano basso, esposizione sfavorevole, rumorosita', necessita' di manutenzione straordinaria, vincoli."
+  },
+  {
+    "id": "OR-TE-155",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Aggiunte",
+    "answer": "In estimo, le aggiunte (o aumenti) sono incrementi del valore ordinario di un immobile dovuti a caratteristiche positive rispetto alla media dei comparabili. Esempi: piano alto con vista, terrazzo, finiture di pregio, ristrutturazione recente, doppio affaccio."
+  },
+  {
+    "id": "OR-TE-156",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Comodi",
+    "answer": "I comodi sono le caratteristiche positive di un immobile che ne aumentano il valore rispetto all'ordinario. Possono essere intrinseci (luminosita', ampiezza, stato di conservazione) o estrinseci (posizione, vicinanza a servizi, panorama). Si traducono in aggiunte nella stima."
+  },
+  {
+    "id": "OR-TE-157",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Scomodi",
+    "answer": "Gli scomodi sono le caratteristiche negative di un immobile che ne diminuiscono il valore rispetto all'ordinario. Possono essere intrinseci (umidita', scarsa luminosita', layout sfavorevole) o estrinseci (zona rumorosa, lontananza dai servizi). Si traducono in detrazioni nella stima."
+  },
+  {
+    "id": "OR-TE-158",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Come si concretizzano le diminuzioni del valore ordinario?",
+    "answer": "Le diminuzioni si applicano sottraendo dal valore ordinario una somma corrispondente agli scomodi rilevati: costo di ripristino per difetti fisici, perdita di reddito per svantaggi posizionali, o percentuali di deprezzamento per obsolescenza o vetusta'."
+  },
+  {
+    "id": "OR-TE-159",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Come si concretizzano gli aumenti del valore ordinario?",
+    "answer": "Gli aumenti si applicano aggiungendo al valore ordinario una somma corrispondente ai comodi rilevati: valore della ristrutturazione recente, maggior reddito per posizione privilegiata, plusvalore di finiture o dotazioni superiori alla media."
+  },
+  {
+    "id": "OR-TE-160",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Analisi di una visura ipotecaria",
+    "answer": "La visura ipotecaria (dalla Conservatoria) riporta: trascrizioni (compravendite, donazioni, successioni), iscrizioni (ipoteche volontarie, giudiziarie, legali) e annotazioni (cancellazioni, rettifiche). Serve a verificare la piena titolarita' e l'assenza di gravami sull'immobile."
+  },
+  {
+    "id": "OR-TE-161",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Analisi di una scheda catastale",
+    "answer": "La scheda catastale (planimetria) mostra: pianta dell'immobile in scala, destinazione dei vani, altezze, orientamento, piano, dati identificativi (foglio/particella/subalterno), intestatario, categoria e classe. Va confrontata con lo stato di fatto per verificare la conformita'."
+  },
+  {
+    "id": "OR-TE-162",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Cooperative edilizie",
+    "answer": "Sono societa' cooperative che hanno come scopo la costruzione di alloggi per i propri soci a costi contenuti. Possono essere a proprieta' divisa (il socio diventa proprietario) o indivisa (la cooperativa resta proprietaria e il socio ha diritto di godimento). Spesso beneficiano di agevolazioni."
+  },
+  {
+    "id": "OR-TE-163",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Convenzioni comunali",
+    "answer": "Sono accordi tra Comune e privati (o cooperative) che disciplinano la costruzione di edilizia convenzionata. Fissano il prezzo massimo di vendita e/o il canone massimo di locazione degli alloggi, in cambio di agevolazioni sugli oneri di urbanizzazione e sulla cessione delle aree."
+  },
+  {
+    "id": "OR-TE-164",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Cosa si intende con edilizia convenzionata?",
+    "answer": "E' edilizia realizzata su aree cedute dal Comune o con agevolazioni, in cambio di vincoli su prezzo di vendita e canone di locazione fissati da convenzione comunale. Il vincolo ha durata limitata (es. 20-30 anni). Alla scadenza l'immobile puo' essere venduto a prezzo di mercato."
+  },
+  {
+    "id": "OR-TE-165",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Conformita' stato di fatto alla planimetria catastale",
+    "answer": "Dal D.L. 78/2010 la planimetria catastale deve corrispondere allo stato di fatto dell'immobile. Senza conformita' il notaio non puo' rogitare. Se ci sono difformita', serve aggiornamento tramite DOCFA da parte di un tecnico abilitato prima della vendita."
+  },
+  {
+    "id": "OR-TE-166",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Vendita delle pertinenze separatamente dal bene principale",
+    "answer": "Le pertinenze (box, cantina) possono essere vendute separatamente dal bene principale se hanno un subalterno autonomo al Catasto. Tuttavia, la separazione fa perdere eventuali agevolazioni fiscali (es. prima casa sulle pertinenze) e puo' ridurre il valore complessivo."
+  },
+  {
+    "id": "OR-TE-167",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Legge Tognoli",
+    "answer": "La Legge 122/1989 (Legge Tognoli) ha introdotto agevolazioni per la realizzazione di parcheggi pertinenziali. Consente di costruire parcheggi nel sottosuolo o al piano terreno di edifici esistenti con procedura semplificata, per ridurre il problema della sosta nelle citta'."
+  },
+  {
+    "id": "OR-TE-168",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Quali sono le novita' introdotte dal nuovo catasto fabbricati?",
+    "answer": "Il passaggio da NCEU a Catasto Fabbricati ha introdotto: obbligo di accatastamento dei fabbricati rurali, inserimento della superficie in mq nelle visure (dal 2015), planimetrie rasterizzate, procedure informatiche (DOCFA), e aggiornamento delle categorie speciali."
+  },
+  {
+    "id": "OR-TE-169",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Accatastamento dei fabbricati rurali nel catasto fabbricati con categorie e classi",
+    "answer": "Dal D.L. 201/2011 i fabbricati rurali sono stati trasferiti dal Catasto Terreni al Catasto Fabbricati. Le abitazioni rurali sono in categoria A/6, i fabbricati strumentali agricoli in D/10. Devono avere rendita catastale e planimetria come gli altri fabbricati."
+  },
+  {
+    "id": "OR-TE-170",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Misurazione di una planimetria",
+    "answer": "La planimetria catastale e' in scala (generalmente 1:200). Si misurano le lunghezze dei vani con il righello e si moltiplicano per il fattore di scala. La superficie si calcola moltiplicando lunghezza per larghezza di ogni vano. La superficie indicata e' quella utile calpestabile."
+  },
+  {
+    "id": "OR-TE-171",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Verifiche dell'immobile prima del rogito: CILA - conformita' catastale",
+    "answer": "Prima del rogito bisogna verificare: conformita' catastale (planimetria = stato di fatto), conformita' urbanistica (stato di fatto = titoli abilitativi), APE valido, assenza di abusi edilizi. Se servono lavori, va presentata CILA o SCIA e poi aggiornato il DOCFA."
+  },
+  {
+    "id": "OR-TE-172",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Cos'e' la rendita catastale e a cosa serve?",
+    "answer": "E' il reddito medio ordinario attribuito dall'Agenzia delle Entrate a ogni unita' immobiliare (Rendita = Tariffa x Consistenza). Serve come base imponibile per il calcolo di IMU, imposta di registro, IRPEF, successioni e donazioni. Non corrisponde al valore di mercato."
+  },
+  {
+    "id": "OR-TE-173",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Fai un esempio di norma tecnica di attuazione",
+    "answer": "Le NTA accompagnano il PGT/PRG e stabiliscono regole specifiche per zona. Esempio: 'Nella zona B2 residenziale l'indice di edificabilita' fondiaria e' 1,5 mc/mq, l'altezza massima 12 m, la distanza minima dai confini 5 m, il rapporto di copertura massimo 40%'."
+  },
+  {
+    "id": "OR-TE-174",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Quali sono e cosa sono le caratteristiche intrinseche di un immobile?",
+    "answer": "Sono le caratteristiche proprie dell'immobile: superficie, numero di vani, piano, esposizione, luminosita', stato di conservazione, qualita' delle finiture, impianti, distribuzione interna, presenza di balconi o terrazzi, altezza dei soffitti, anno di costruzione."
+  },
+  {
+    "id": "OR-TE-175",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Come viene misurata la consistenza di una particella rurale?",
+    "answer": "Nel Catasto Terreni la consistenza si misura in ettari, are e centiare (ha, a, ca). 1 ettaro = 10.000 mq, 1 ara = 100 mq, 1 centiara = 1 mq. La superficie e' quella topografica risultante dal rilievo catastale della particella."
+  },
+  {
+    "id": "OR-TE-176",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Cosa rappresentano le tariffe catastali?",
+    "answer": "Le tariffe sono i valori unitari di rendita stabiliti dall'Agenzia delle Entrate per ogni categoria e classe in ogni comune. Si esprimono in euro per unita' di consistenza (per vano nel gruppo A, per mc nel B, per mq nel C). Moltiplicando la tariffa per la consistenza si ottiene la rendita."
+  },
+  {
+    "id": "OR-TE-177",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Analisi visura catastale",
+    "answer": "Si leggono: sezione, foglio, particella, subalterno (identificazione); categoria, classe, consistenza, rendita catastale, superficie mq (classamento); intestatari con diritti reali e quote di proprieta'; indirizzo; annotazioni su variazioni e volture."
+  },
+  {
+    "id": "OR-TE-178",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Analisi e misurazione planimetria catastale con accessori",
+    "answer": "Si identificano i vani principali (camere, soggiorno) e accessori diretti (bagno, corridoio, ingresso) e indiretti (cantina, soffitta). Si misura in scala la superficie di ciascuno. Gli accessori diretti comunicano con i vani principali, gli indiretti no."
+  },
+  {
+    "id": "OR-TE-179",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Idoneita' statica",
+    "answer": "E' la certificazione che attesta la sicurezza strutturale di un edificio. A Milano e' obbligatoria per edifici con piu' di 50 anni (Regolamento Edilizio). Viene rilasciata da un ingegnere strutturista dopo verifica dello stato delle strutture portanti."
+  },
+  {
+    "id": "OR-TE-180",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "I limiti di trasferibilita' dell'unita' immobiliare",
+    "answer": "Per vendere un'unita' immobiliare servono: conformita' catastale (D.L. 78/2010), regolarita' urbanistica, APE valido, dichiarazione di conformita' degli impianti, certificato di agibilita' (o sua assenza dichiarata). Senza conformita' catastale il rogito e' nullo."
+  },
+  {
+    "id": "OR-TE-181",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Cosa rappresenta il PGT?",
+    "answer": "Il PGT (Piano di Governo del Territorio) e' lo strumento urbanistico comunale della Lombardia (L.R. 12/2005). Si compone di tre atti: Documento di Piano (strategie), Piano dei Servizi (standard e servizi), Piano delle Regole (norme per le aree edificate)."
+  },
+  {
+    "id": "OR-TE-182",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Quali sono le differenze tra PGT e PRG, elencare caratteristiche di dettaglio",
+    "answer": "Il PRG e' un piano rigido con zonizzazione vincolante. Il PGT e' piu' flessibile, si compone di 3 atti autonomi, non ha vincoli espropriativi a durata illimitata, prevede perequazione e compensazione urbanistica. Il PGT e' lo strumento della Lombardia, il PRG e' usato in altre regioni."
+  },
+  {
+    "id": "OR-TE-183",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Cos'e' il saggio di capitalizzazione?",
+    "answer": "E' il tasso percentuale usato per convertire un reddito annuo in valore capitale (e viceversa). Formula: Valore = Reddito / Saggio. Se un immobile produce 10.000 euro/anno e il saggio e' 5%, il valore e' 200.000 euro. Dipende da rendimenti di mercato, rischio e localizzazione."
+  },
+  {
+    "id": "OR-TE-184",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Cosa si intende per \"superficie fondiaria\"?",
+    "answer": "E' la superficie del lotto edificabile al netto delle aree destinate a opere di urbanizzazione (strade, parcheggi pubblici, verde pubblico). Si distingue dalla superficie territoriale che comprende anche le aree per standard. L'indice di edificabilita' fondiaria si calcola sulla superficie fondiaria."
+  },
+  {
+    "id": "OR-TE-185",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Cosa significa quando nella visura catastale ho qualita' ente urbano? Che tipo di rendita e che intestazione trovero'?",
+    "answer": "Qualita' 'ente urbano' nel Catasto Terreni indica che la particella ospita un fabbricato censito al Catasto Fabbricati. Non ha rendita ne' reddito domenicale/agrario nel Terreni. L'intestazione puo' essere generica; la rendita e l'intestatario si trovano nel Catasto Fabbricati."
+  },
+  {
+    "id": "OR-TE-186",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Che cos'e' il tipo mappale?",
+    "answer": "E' l'elaborato tecnico che aggiorna la mappa catastale quando si verificano variazioni: nuove costruzioni, ampliamenti, demolizioni. Redatto da un tecnico abilitato e presentato all'Agenzia delle Entrate. E' necessario prima dell'accatastamento DOCFA di un nuovo fabbricato."
+  },
+  {
+    "id": "OR-TE-187",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Come si calcola la rendita catastale degli immobili a destinazione ordinaria?",
+    "answer": "Per i gruppi A, B, C (destinazione ordinaria) si usa l'estimo indiretto: Rendita = Tariffa x Consistenza. La tariffa e' fissata per ogni categoria e classe in ogni comune. La consistenza si misura in vani (A), metri cubi (B) o metri quadri (C)."
+  },
+  {
+    "id": "OR-TE-188",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Cos'e' il certificato di agibilita'?",
+    "answer": "Oggi e' la Segnalazione Certificata di Agibilita' (SCA, art. 24 DPR 380/2001). Attesta che l'immobile possiede i requisiti di sicurezza, igiene, salubrita' e risparmio energetico. Va presentata entro 15 giorni dall'ultimazione lavori. L'assenza non impedisce la vendita ma va dichiarata."
+  },
+  {
+    "id": "OR-TE-189",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "L'assenza del certificato di agibilita' al momento del rogito, comporta l'annullamento del rogito?",
+    "answer": "No, l'assenza di agibilita' non comporta la nullita' del rogito. L'immobile puo' essere venduto anche senza agibilita', purche' la circostanza sia dichiarata nell'atto. Tuttavia l'acquirente potrebbe chiedere la risoluzione se l'agibilita' era stata garantita."
+  },
+  {
+    "id": "OR-TE-190",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Cos'e' il regolamento edilizio?",
+    "answer": "E' lo strumento normativo adottato da ogni Comune (art. 4 DPR 380/2001) che stabilisce le regole tecniche e procedurali per l'attivita' edilizia: norme volumetriche, distanze, decoro architettonico, standard costruttivi. Ogni Comune ha il proprio, con possibili differenze."
+  },
+  {
+    "id": "OR-TE-191",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Cosa si intende per \"frutti pendenti\"?",
+    "answer": "Sono i prodotti naturali del fondo (raccolti agricoli, frutti degli alberi) non ancora raccolti al momento della vendita del terreno. Per legge appartengono al proprietario del fondo; nella compravendita vanno regolati tra le parti con eventuale conguaglio in denaro."
+  },
+  {
+    "id": "OR-TE-192",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Direttiva sisma",
+    "answer": "La normativa antisismica (NTC 2018, D.M. 17/01/2018) classifica il territorio in zone sismiche (da 1 a 4) e impone criteri progettuali per la resistenza degli edifici ai terremoti. Per gli edifici esistenti e' prevista la classificazione del rischio sismico (Sismabonus)."
+  },
+  {
+    "id": "OR-TE-193",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Rischio geologico",
+    "answer": "E' il rischio legato a fenomeni naturali del suolo: frane, alluvioni, subsidenza, liquefazione. E' disciplinato dal vincolo idrogeologico (R.D. 3267/1923) e dalle norme PAI (Piani di Assetto Idrogeologico). Limita o impedisce l'edificazione nelle aree classificate a rischio."
+  },
+  {
+    "id": "OR-TE-194",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Regolamento igiene",
+    "answer": "E' il regolamento comunale che disciplina i requisiti igienico-sanitari degli edifici: altezze minime (2,70 m abitabili, 2,40 m servizi), rapporti aeroilluminanti (1/8), superfici minime dei locali, dotazione di servizi igienici, ventilazione e illuminazione."
+  },
+  {
+    "id": "OR-TE-195",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Rispetto al catasto, cosa si intende per classamento?",
+    "answer": "Il classamento e' l'operazione estimativa con cui si attribuisce a ogni unita' immobiliare la categoria e la classe che le competono, determinando cosi' la rendita catastale. Viene effettuato al momento dell'accatastamento (DOCFA) e puo' essere rivisto dall'Agenzia delle Entrate."
+  },
+  {
+    "id": "OR-TE-196",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Cosa significa che un immobile e' \"vincolato\"?",
+    "answer": "Significa che sull'immobile gravano limitazioni alla libera disponibilita' e trasformazione, imposte per tutela di interessi pubblici. I vincoli principali sono: paesaggistico, monumentale/culturale (D.Lgs. 42/2004), ambientale, idrogeologico. Ogni intervento richiede autorizzazioni specifiche."
+  },
+  {
+    "id": "OR-TE-197",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Vincolo monumentale",
+    "answer": "E' il vincolo imposto dal D.Lgs. 42/2004 su immobili di interesse storico-artistico. Qualsiasi intervento (anche manutenzione straordinaria) richiede l'autorizzazione della Soprintendenza. Il vincolo e' permanente, limita le modifiche e puo' incidere sul valore dell'immobile."
+  },
+  {
+    "id": "OR-TE-198",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Condono",
+    "answer": "Il condono edilizio e' una legge straordinaria che ha consentito di regolarizzare abusi edilizi anche non conformi alla normativa, pagando un'oblazione. In Italia ci sono stati tre condoni (1985, 1994, 2003). I termini sono tutti scaduti; oggi non e' piu' possibile presentare nuove domande."
+  },
+  {
+    "id": "OR-TE-199",
+    "type": "flashcard",
+    "area": "urbanistica-edilizia",
+    "source": "paniere-orale",
+    "text": "Sanatoria",
+    "answer": "La sanatoria edilizia (art. 36 DPR 380/2001) e' la procedura ordinaria per regolarizzare opere abusive, a condizione della doppia conformita': l'opera deve essere conforme alla normativa sia dell'epoca della realizzazione sia al momento della domanda. Si paga una sanzione."
+  },
+  {
+    "id": "OR-TE-200",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Con due planimetrie di due box: calcolo del valore e strategia di vendita considerando la plusvalenza quinquennale e la capitalizzazione dei redditi",
+    "answer": "Si stima il box per comparazione con quello venduto a 40k, adeguando per differenze. Se non sono passati 5 anni dall'acquisto, conviene attendere per evitare la plusvalenza. Nel frattempo si affitta con contratto transitorio. Il valore si puo' ricavare anche con V = Reddito / Saggio di capitalizzazione."
+  },
+  {
+    "id": "OR-TE-201",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Confronto tra 3 planimetrie catastali di epoche diverse (NCEU, catasto fabbricati non rasterizzata, moderna rasterizzata): definizione e differenze",
+    "answer": "Tutte rappresentano la pianta dell'unita' immobiliare in scala. La scheda NCEU e' il formato originario (disegno manuale). La non rasterizzata e' in formato vettoriale digitale. La rasterizzata moderna e' la scansione digitale della planimetria. Le differenze sono nella grafica e nel livello di dettaglio."
+  },
+  {
+    "id": "OR-TE-202",
+    "type": "flashcard",
+    "area": "catasto-estimo",
+    "source": "paniere-orale",
+    "text": "Cambio destinazione d'uso da ufficio ad appartamento: motivazioni, benefici e come rilevarli dalla documentazione catastale",
+    "answer": "Il cambio da A/10 (ufficio) ad A/2 (abitazione) puo' ridurre la rendita catastale e quindi le imposte (IMU, IRPEF). Il valore di mercato puo' aumentare perche' il residenziale e' piu' richiesto. I benefici si rilevano confrontando rendite, moltiplicatori IMU (80 vs 160) e prezzi al mq di zona."
+  }
+]

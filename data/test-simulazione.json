@@ -1,0 +1,882 @@
+[
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 1,
+    "text": "Una società commerciale:",
+    "options": [
+      "ha una autonomia patrimoniale perfetta",
+      "può svolgere solo una attività commerciale",
+      "può svolgere sia una attività commerciale che una attività non commerciale"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 2,
+    "text": "Lo scopo di lucro soggettivo ricorre:",
+    "options": [
+      "In tutte le società",
+      "Nelle società cooperative",
+      "Nelle società che prevedono la distribuzione degli utili ai soci"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 3,
+    "text": "Sono i contratti per il cui perfezionamento è richiesta la consegna della cosa",
+    "options": [
+      "ad effetti reali",
+      "reali",
+      "a titolo oneroso"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 4,
+    "text": "Se il venditore non consegna il bene nella vendita:",
+    "options": [
+      "il contratto è risolvibile per inadempimento",
+      "il contatto è annullabile per inadempimento",
+      "il contratto è rescindibile per inadempimento"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 5,
+    "text": "L'errore per determinare l'annullamento del contratto deve essere:",
+    "options": [
+      "essenziale",
+      "essenziale, riconoscibile, determinante",
+      "riconoscibile"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 6,
+    "text": "I contratti preliminari di compravendita relativi a beni immobili vanno trascritti?",
+    "options": [
+      "sì, a condizione che siano redatti mediante atto pubblico o scrittura provata autenticata",
+      "NO",
+      "sì, in ogni caso"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 7,
+    "text": "Il creditore pignoratizio acquista un diritto di:",
+    "options": [
+      "prelazione",
+      "prescrizione",
+      "opzione"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 8,
+    "text": "Il proprietario che affidi le chiavi di uno stabile ad un amministratore perché lo gestisce:",
+    "options": [
+      "ne perde il possesso",
+      "ne conserva il possesso",
+      "ne rimane solo detentore"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 9,
+    "text": "Quando deve essere adempiuta un'obbligazione, se non è prevista alcuna scadenza?",
+    "options": [
+      "immediatamente",
+      "mai, data la mancanza del termine",
+      "alla data stabilita dal giudice"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 10,
+    "text": "La cessione del diritto di usufrutto vuol dire che:",
+    "options": [
+      "il proprietario è gravato da un peso",
+      "al proprietario è rimasta la nuda proprietà",
+      "il proprietario diventa fondo dominante"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 11,
+    "text": "Lo spossessamento è:",
+    "options": [
+      "elemento costitutivo del pegno",
+      "elemento dichiarativo del pegno",
+      "elemento accidentale del pegno"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 12,
+    "text": "La risoluzione di un contratto si ha:",
+    "options": [
+      "Nei contratti unilaterali",
+      "Nei contratti a prestazioni corrispettive",
+      "Prima della conclusione"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 13,
+    "text": "Il mutuo ha per oggetto:",
+    "options": [
+      "solo denaro",
+      "denaro o altre cose fungibili",
+      "indifferentemente cose fungibili o infungibili"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 14,
+    "text": "Il diritto di chiedere la rescissione:",
+    "options": [
+      "non si prescrive mai",
+      "si prescrive in cinque anni",
+      "si prescrive in un anno dalla conclusione del contratto"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 15,
+    "text": "Un contratto può essere sciolto:",
+    "options": [
+      "per volontà delle parti",
+      "per recesso unilaterale",
+      "per sentenza giudiziale"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 16,
+    "text": "La cessione di ramo d'azienda senza immobili è soggetta a:",
+    "options": [
+      "Iva 22%",
+      "Imposta di registro 3%",
+      "IRES 24,50%"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 17,
+    "text": "L'imposta di registro è:",
+    "options": [
+      "un'imposta sui consumi",
+      "un'imposta personale",
+      "un'imposta sui trasferimenti per atti tra vivi a titolo oneroso"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 18,
+    "text": "Se si acquista una prima casa da un costruttore si applica l'IVA?",
+    "options": [
+      "no, solo l'imposta di registro",
+      "sì, con aliquota al 4% ma viene pagata anche l'imposta di registro in misura fissa",
+      "sì, con aliquota al 10%"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 19,
+    "text": "I mediatori creditizi, per svolgere la loro attività, sono obbligati ad iscriversi nel registro delle imprese?",
+    "options": [
+      "sì",
+      "no, perché non soggetti ad alcun obbligo di iscrizione",
+      "no, perchè obbligati ad iscriversi presso l'OAM"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "normativa",
+    "question_num": 20,
+    "text": "Da chi è verificata la permanenza dei requisiti di legge per consentire lo svolgimento dell'attività di mediazione?",
+    "options": [
+      "dal Registro Imprese nella figura del Conservatore",
+      "dal Giudice delegato al Registro delle Imprese",
+      "dal Presidente della Camera di commercio"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 21,
+    "text": "Le planimetrie delle unità immobiliari depositate in Catasto possono essere consultate da chiunque:",
+    "options": [
+      "falso, possono essere consultati solo dai possessori o dai loro delegati",
+      "falso, possono essere consultati solo dai liberi professionisti",
+      "vero, come tutti i documenti catastali sono di pubblica consultazione"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 22,
+    "text": "Cosa si intende per unità immobiliare urbana?",
+    "options": [
+      "ogni immobile o parte di immobile censito dal catasto",
+      "ogni immobile o parte di immobile situato in zona non rurale",
+      "ogni immobile o parte di immobile che nello stato in cui si trova è utile e atto a produrre reddito proprio"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 23,
+    "text": "Anche gli edifici galleggianti oppure sospesi a punti fissi dal suolo devono essere accatastati?",
+    "options": [
+      "non endemico",
+      "sì ma solo in alcune zone censuarie",
+      "sì"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 24,
+    "text": "Al NCEU la categoria catastale rappresenta:",
+    "options": [
+      "uno degli elementi per la formazione del reddito catastale",
+      "la sola rappresentazione grafica dell'immobile",
+      "l'ubicazione dell'immobile nel foglio di mappa"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 25,
+    "text": "Al Catasto dei fabbricati la categoria F/5 è:",
+    "options": [
+      "unità in costruzione",
+      "lastrico solare",
+      "unità collabenti"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 26,
+    "text": "Le mutazioni oggettive si comunicano al catasto tramite una denuncia di:",
+    "options": [
+      "denuncia d cambiamento dello stato del terreno",
+      "domanda di voltura di intestazione catastale",
+      "visura per immobile"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 27,
+    "text": "Come viene ripartita la spesa per il riscaldamento?",
+    "options": [
+      "Secondo le dimensioni dell'immobile",
+      "In base al livello del piano ed al numero degli elementi radianti",
+      "Attraverso i millesimi d'uso specifici"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 28,
+    "text": "Il regolamento assemblare:",
+    "options": [
+      "quando viene approvato dall'assemblea dei condomini con la maggioranza degli intervenuti che rappresentano almeno la maggioranza del valore dell'edificio",
+      "quando viene approvato dall'assemblea dei condomini con almeno 1/3 degli interventi che rappresentano almeno 1/3 del valore dell'edificio",
+      "quando viene approvato dall'assemblea dei condomini"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 29,
+    "text": "L'esistenza di un contratto di locazione o di affitto, di vincoli di carattere urbanistico o ambientale, dl servitù passiva, rappresenta:",
+    "options": [
+      "le condizioni estrinseche",
+      "la situazione giuridica",
+      "gli scomodi particolari"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 30,
+    "text": "Quali sono generalmente le voci da calcolare nella stima analitica usata per la valutazione dei fabbricati?",
+    "options": [
+      "a) le spese di progetto, direzione e assistenza lavori: b) scavi e trasporto materiale: c) costo di tutti i materiali in opera: d) imposte e tasse da pagare: e) quote relative ai mezzi d'opera impiegati.",
+      "a) tutte le spese per scavi e trasporto materiale: b) costo di tutti i materiali di costruzione e dei mezzi d'opera impiegati: c) il valore dell'area occupata dal fabbricato e dalle dipendenze (es. giardino, cortile, ecc.)",
+      "a) tutte le spese per scavi e trasporto materiale: b) costo di tutti i materiali di costruzione e dei mezzi d'opera impiegati: c) il valore dell'area occupata dal fabbricato ed esclusione delle dipendenze (es. giardino, cortile, ecc.)"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 31,
+    "text": "Il tono sociale della zona e il comune di appartenenza del fabbricato fanno parte delle:",
+    "options": [
+      "caratteristiche intrinseche di un fabbricato",
+      "caratteristiche estrinseche di un fabbricato",
+      "caratteristiche giuridiche di un fabbricato"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 32,
+    "text": "In caso di esproprio parziale di un bene per pubblica utilità è rispondente ricercare:",
+    "options": [
+      "Il valore affettivo della parte espropriata",
+      "Il valore di trasformazione ottenibile con la doppia stima",
+      "Il valore complementare ottenuto per doppia stima"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 33,
+    "text": "Un fabbricato abusivo presenta un proprio valore di mercato?",
+    "options": [
+      "Si, purché l'irregolarità della situazione sia sanabile",
+      "Si, perchè al pari degli altri fabbricati svolge una sua funzione abitativa o produttiva",
+      "No, perchè soggetto a sanzioni amministrative che possono portare alla demolizione"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 34,
+    "text": "Il prezzo di mercato è:",
+    "options": [
+      "quanto è stato effettivamente pagato in un dato luogo e istante per un determinato bene economico",
+      "quanto si deve spendere per produrre ed immettere sul mercato un bene economico",
+      "la previsione possibile circa la quotazione di mercato di un bene economico"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 35,
+    "text": "La scienza dell'estimo insegna:",
+    "options": [
+      "Per calcolare il valore di un bene economico.",
+      "Ad individuare il prezzo di mercato dei beni economici.",
+      "A esprimere motivati giudizi di valore."
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 36,
+    "text": "Attualmente la legge sull'equo canone",
+    "options": [
+      "non è più in vigore",
+      "è ancora in vigore per le località ad uso commerciale",
+      "è ancora in vigore per le locazioni ad uso residenziale"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 37,
+    "text": "I mutui a gestione autonoma si riferiscono in particolare a:",
+    "options": [
+      "lavoratori autonomi",
+      "pensionati",
+      "lavoratori dipendenti"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 38,
+    "text": "L'azione di riduzione tutela:",
+    "options": [
+      "I legatari",
+      "Gli eredi legittimi in caso di lesione legittima",
+      "Gli eredi testamentari diversi dai legittimari"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 39,
+    "text": "Che cos’è il Piano per l'edilizia economica e popolare (PEEP)",
+    "options": [
+      "Uno strumento di attuazione del Programma di Fabbricazione riferito ad aree povere del Comune",
+      "Lo strumento esecutivo previsto dalla legge 167/62 a favore dell'edilizia economica e sovvenzionata",
+      "Uno strumento urbanistico redatto da cittadini interessati all'edificazione di un'area di loro proprietà e soggetta a facilitazioni economiche"
+    ]
+  },
+  {
+    "source_file": "test-1-2026",
+    "section": "tecnica",
+    "question_num": 40,
+    "text": "I piani di lottizzazione consentono il frazionamento di un terreno in varie porzioni (lotti) per la realizzazione di uno o più fabbricati a scopo:",
+    "options": [
+      "esclusivamente residenziale.",
+      "esclusivamente produttivo.",
+      "residenziale, turistico o industriale."
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 1,
+    "text": "Quale forma deve avere la procura institoria ai fini dell'iscrizione presso il Registro delle imprese?",
+    "options": [
+      "nessuna forma particolare",
+      "la scrittura privata, senza necessità dell'autenticazione della sottoscrizione",
+      "l'atto pubblico o la scrittura privata autenticata"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 2,
+    "text": "In un bene immobile gravato di usufrutto a chi spetta normalmente la manutenzione straordinaria?",
+    "options": [
+      "all'usufruttuario",
+      "all'inquilino",
+      "al proprietario"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 3,
+    "text": "La prelazione può essere",
+    "options": [
+      "volontaria o costitutiva",
+      "volontaria o legale",
+      "volontaria o reale"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 4,
+    "text": "Il notaio che ha ricevuto un atto avente ad oggetto il trasferimento di beni immobili entro quale termine deve curare che venga eseguita la trascrizione:",
+    "options": [
+      "nel più breve tempo possibile",
+      "entro 5 anni dalla stipula",
+      "gli è vietato chiedere la trascrizione"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 5,
+    "text": "Non è una caratteristica dei diritti reali di garanzia:",
+    "options": [
+      "il diritto di sequela",
+      "la relatività",
+      "l'immediatezza"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 6,
+    "text": "La proprietà è un diritto assoluto perché:",
+    "options": [
+      "deve essere riconosciuto e rispettato da tutti",
+      "non può essere limitato da nessuno",
+      "conferisce al titolare poteri illimitati sul bene"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 7,
+    "text": "Quante sono le tipologie di \"srl\" nel diritto italiano?",
+    "options": [
+      "due",
+      "tre",
+      "uno"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 8,
+    "text": "L'agente immobiliare deve essere titolare di conto fiscale per il pagamento delle imposte:",
+    "options": [
+      "solo in alcuni casi",
+      "no, perché l'attività di mediazione non è soggetta al conto fiscale.",
+      "sì, perché è previsto per tutti i titolari di partita IVA"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 9,
+    "text": "Il valore della nuda proprietà si ottiene:",
+    "options": [
+      "Detraendo dal valore della piena proprietà dell'immobile il valore del diritto di usufrutto.",
+      "Capitalizzando il beneficio fondiario al lordo degli oneri per la manutenzione ordinaria.",
+      "Capitalizzando il reddito netto dell'immobile."
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 10,
+    "text": "Il modo è:",
+    "options": [
+      "un elemento essenziale del contratto",
+      "un elemento accidentale del contratto",
+      "un elemento naturale del contratto"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 11,
+    "text": "il creditore pignoratizio ha il diritto di:",
+    "options": [
+      "ottenere il possesso dei beni oggetto del pegno",
+      "custodire i beni ricevuti in pegno",
+      "non usufruire degli eventuali frutti"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 12,
+    "text": "Il creditore di una snc per essere soddisfatto deve rivolgersi",
+    "options": [
+      "solo alla società",
+      "indifferentemente sia alla società sia ai soci",
+      "prima alla società e in via sussidiaria ai soci"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 13,
+    "text": "Sono tributi locali:",
+    "options": [
+      "IMU, Addizionale comunale, IRES",
+      "TARI, Imposta sulla pubblicità",
+      "TARI, IRES"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 14,
+    "text": "Nel contratto per persona da nominare, la valida dichiarazione di nomina ha effetti retroattivi?",
+    "options": [
+      "no",
+      "dipende dalla previsione delle parti",
+      "sì"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 15,
+    "text": "Un'ipoteca si estingue:",
+    "options": [
+      "quando si estingue il relativo debito.",
+      "quando c'è l'assenso alla cancellazione da parte del creditore.",
+      "quando l'ipoteca viene cancellata."
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 16,
+    "text": "La condizione",
+    "options": [
+      "è un evento futuro e certo",
+      "è un evento futuro e incerto",
+      "è un elemento necessario del contratto"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 17,
+    "text": "Una società che esercita un'attività non commerciale",
+    "options": [
+      "può adottare qualsiasi forma di società",
+      "può adottare la forma di società commerciale",
+      "può adottare la forma di società non commerciale"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 18,
+    "text": "Se una persona cede ad un'altra il proprio diritto di usufrutto su un bene:",
+    "options": [
+      "commette un abuso, per cui il diritto di usufrutto si estingue e il bene ritorna al proprietario",
+      "la cessione non ha effetto perché l'usufrutto è un diritto strettamente personale",
+      "il diritto si trasferisce all'acquirente ma si estingue al momento della morte dell'alienante"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 19,
+    "text": "La determinazione del reddito dell'agente immobiliare, in regime di contabilità ordinaria, avviene:",
+    "options": [
+      "In base al criterio della competenza economica",
+      "In base al criterio di cassa",
+      "In base al criterio della competenza immobiliare"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "normativa",
+    "question_num": 20,
+    "text": "Nel contratto di locazione con canone convenzionato-agevolato \"uso abitativo\" la durata è:",
+    "options": [
+      "3 + 2",
+      "3 + 3",
+      "4 + 4"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 21,
+    "text": "La richiesta del permesso a costruire un manufatto di tipo industriale è inoltrata:",
+    "options": [
+      "All'Autorità comunale e all'Agenzia del Territorio corredata da un progetto e dalle planimetrie necessarie per la dichiarazione di nuove unità",
+      "All'Autorità comunale e alla regione corredata da un progetto",
+      "All'Autorità comunale corredata da un progetto redatto da professionista abilitato"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 22,
+    "text": "La trascrizione degli atti di trasferimento della proprietà o di altri diritti reali:",
+    "options": [
+      "Si eseguono al catasto",
+      "Si eseguono nei pubblici registri immobiliari",
+      "Si eseguono all'agenzia delle entrate"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 23,
+    "text": "A chi spetta l'indennizzo in caso di sopraelevazione di un condominio?",
+    "options": [
+      "Solo ai proprietari dell'ultimo piano",
+      "A nessuno",
+      "A tutti i condomini"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 24,
+    "text": "Un giardino annesso ad un villino può essere stimato mediante il probabile valore:",
+    "options": [
+      "Complementare.",
+      "di surrogazione.",
+      "Di costo."
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 25,
+    "text": "Quale tra queste caratteristiche di una unità immobiliare è utile per il calcolo dei millesimi?",
+    "options": [
+      "Il grado di rifiniture",
+      "L'altezza del piano",
+      "la vicinanza ai servizi pubblici"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 26,
+    "text": "La rendita catastale di un'unità immobiliare a destinazione speciale si ottiene:",
+    "options": [
+      "applicando al valore di ricostruzione appositamente stimato un saggio di rendimento",
+      "moltiplicando la tariffa corrispondente alla zona censuaria, categoria e classe per la superficie",
+      "sommando i tributi al beneficio fondiario ordinario"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 27,
+    "text": "Un terreno agricolo può essere edificabile?",
+    "options": [
+      "Sì, se ricade in zone di espansione urbana",
+      "No",
+      "Sì, in base agli indici della zona"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 28,
+    "text": "La consistenza catastale di abitazioni ed alloggi tipici dei luoghi (A/11) viene espressa in:",
+    "options": [
+      "mc",
+      "vani utili",
+      "mq"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 29,
+    "text": "Un bene economico si definisce tale quando:",
+    "options": [
+      "È disponibile in quantità illimitata, è utile e può soddisfare un bisogno",
+      "È disponibile in quantità limitata, è utile e soddisfa un bisogno",
+      "È disponibile in quantità limitata, non è necessariamente utile, ma deve soddisfare un bisogno"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 30,
+    "text": "Fra le condizioni influenti sui valori immobiliari si ha:",
+    "options": [
+      "L'amenità della zona.",
+      "La solvibilità del potenziale acquirente.",
+      "La presenza di agenzie immobiliari."
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 31,
+    "text": "Al Catasto dei terreni le variazioni oggettive riguardano:",
+    "options": [
+      "Il trasferimento di una o più particelle per avvenuta compravendita",
+      "Le caratteristiche fisiche e di classamento delle particelle",
+      "Variazioni degli intestati delle particelle"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 32,
+    "text": "Ai fini della stima per capitalizzazione dei redditi gli scomodi:",
+    "options": [
+      "Aumentano il tasso di capitalizzazione",
+      "Riducono il tasso di capitalizzazione",
+      "Non modificano il tasso di capitalizzazione"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 33,
+    "text": "Un ettaro corrisponde a:",
+    "options": [
+      "10.000 mq",
+      "100 mq",
+      "1 mq"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 34,
+    "text": "Un'unità immobiliare urbana viene identificata con tre numeri riferiti a:",
+    "options": [
+      "tariffa, partita e livello di piano",
+      "tariffa, categoria e classe",
+      "foglio, mappale e subalterno"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 35,
+    "text": "Si dice che una caratteristica è ordinaria se:",
+    "options": [
+      "Risulta la più frequente.",
+      "Si ritiene la più idonea nell'attuale situazione.",
+      "Ha scarsa influenza sul mercato."
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 36,
+    "text": "In caso di compravendita, la presenza di una locazione determina una diminuzione del valore di mercato",
+    "options": [
+      "sempre uguale senza riferimenti al tipo di contratto in corso",
+      "diversa a seconda del bene e del tipo di contratto di locazione",
+      "diversa a seconda del tipo di contratto di locazione"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 37,
+    "text": "Le stime cauzionali stabiliscono di solito un valore del bene su cui accendere un mutuo ipotecario",
+    "options": [
+      "uguale al valore di mercato del bene stesso",
+      "inferiore al valore di mercato del bene stesso",
+      "superiore al valore di mercato del bene stesso"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 38,
+    "text": "Quali metodologie di stima sintetica sono corrette?",
+    "options": [
+      "Parametrica, per capitalizzazione dei redditi, per valori tipici",
+      "Per coefficienti di differenziazione, per valori unitari",
+      "Multiparametrica, con computo metrico estimativo"
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 39,
+    "text": "Oggetto dell'accertamento del catasto dei fabbricati è:",
+    "options": [
+      "la particella edilizia per l'inserimento nel foglio di mappa.",
+      "i soggetti a cui il fabbricato urbano è intestato.",
+      "l'unità immobiliare urbana."
+    ]
+  },
+  {
+    "source_file": "test-12",
+    "section": "tecnica",
+    "question_num": 40,
+    "text": "Ci sono diversi metodi per l'estinzione del debito, in Italia si utilizza?",
+    "options": [
+      "metodo francese",
+      "metodo tedesco",
+      "metodo americano"
+    ]
+  }
+]

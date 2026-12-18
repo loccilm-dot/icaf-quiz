@@ -1,0 +1,2316 @@
+[
+  {
+    "id": "SC-FI-001",
+    "text": "Ai fini dell'IRPEF, qual e' il reddito di un terreno agricolo che deve essere imputato all'affittuario?",
+    "options": [
+      "Il reddito agrario",
+      "Il reddito dominicale",
+      "Sia il reddito dominicale che il reddito agrario"
+    ],
+    "correct": 0,
+    "explanation": "Il reddito agrario spetta a chi coltiva il fondo (affittuario), mentre il reddito dominicale spetta al proprietario del terreno.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-002",
+    "text": "Che cos'e' l'Anagrafe Tributaria?",
+    "options": [
+      "Un archivio delle sole imposte immobiliari pagate dai cittadini",
+      "Un elenco dei debitori dello Stato italiano",
+      "Un registro dei contribuenti e dei rapporti fiscali gestito dall'Agenzia delle Entrate"
+    ],
+    "correct": 2,
+    "explanation": "L'Anagrafe Tributaria e' la banca dati dell'Agenzia delle Entrate che raccoglie e ordina dati e notizie sui contribuenti ai fini fiscali.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-003",
+    "text": "Chi e' esonerato dalla fatturazione Elettronica?",
+    "options": [
+      "I contribuenti in regime forfettario sotto la soglia prevista e i soggetti non residenti",
+      "Tutti i professionisti iscritti ad un albo",
+      "Le societa' di capitali con fatturato inferiore a 100.000 euro"
+    ],
+    "correct": 0,
+    "explanation": "I soggetti in regime forfettario (sotto determinate soglie di ricavi) e i soggetti non residenti senza stabile organizzazione in Italia sono esonerati dalla fatturazione elettronica.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-004",
+    "text": "Con quale cadenza si effettuano i versamenti IVA?",
+    "options": [
+      "Mensilmente o trimestralmente a seconda del volume d'affari",
+      "Semestralmente per tutti i soggetti IVA",
+      "Annualmente entro il 30 giugno"
+    ],
+    "correct": 0,
+    "explanation": "I versamenti IVA possono essere mensili (entro il 16 del mese successivo) o trimestrali (per i contribuenti sotto determinate soglie di volume d'affari).",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-005",
+    "text": "Dove devono essere registrate le fatture ricevute, ai fini della normativa IVA?",
+    "options": [
+      "Nel registro degli acquisti (o registro IVA acquisti)",
+      "Nel registro delle fatture emesse",
+      "Nel libro giornale"
+    ],
+    "correct": 0,
+    "explanation": "Le fatture ricevute vanno annotate nel registro degli acquisti (art. 25 D.P.R. 633/1972) ai fini della detrazione dell'IVA.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-006",
+    "text": "In quali casi gli stranieri sono tenuti al pagamento delle imposte allo Stato italiano?",
+    "options": [
+      "Solo se hanno la cittadinanza italiana",
+      "Quando producono redditi in Italia o vi hanno la residenza fiscale",
+      "Mai, gli stranieri pagano le imposte solo nel loro Paese d'origine"
+    ],
+    "correct": 1,
+    "explanation": "I non residenti pagano le imposte in Italia sui redditi prodotti nel territorio italiano; i residenti fiscali pagano su tutti i redditi ovunque prodotti (worldwide taxation).",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-007",
+    "text": "Che cosa sono i contributi?",
+    "options": [
+      "Prestazioni patrimoniali imposte a fronte di un'opera o servizio pubblico di cui il contribuente beneficia in modo specifico",
+      "Donazioni volontarie allo Stato",
+      "Imposte indirette sui consumi"
+    ],
+    "correct": 0,
+    "explanation": "I contributi sono tributi dovuti da chi trae un vantaggio specifico da un'opera o un servizio pubblico (es. contributi di bonifica, contributi per opere di urbanizzazione).",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-008",
+    "text": "Che cosa sono i tributi?",
+    "options": [
+      "Le entrate dello Stato derivanti da attivita' commerciali",
+      "Le prestazioni patrimoniali obbligatorie (imposte, tasse e contributi) previste dalla legge",
+      "Solo le imposte dirette sul reddito"
+    ],
+    "correct": 1,
+    "explanation": "I tributi comprendono imposte, tasse e contributi e sono prestazioni patrimoniali obbligatorie imposte dalla legge per finanziare la spesa pubblica.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-009",
+    "text": "Il meccanismo del reverse charge si applica alle cessioni di immobili effettuate da soggetti che ai fini IVA non sono considerati soggetti passivi?",
+    "options": [
+      "No, il reverse charge si applica solo tra soggetti passivi IVA",
+      "Si', ma solo per gli immobili strumentali",
+      "Si', si applica sempre"
+    ],
+    "correct": 0,
+    "explanation": "Il reverse charge (inversione contabile) si applica esclusivamente nelle operazioni tra soggetti passivi IVA (B2B). Non si applica mai ai privati.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-010",
+    "text": "A chi e' richiesto il requisito della residenza per fruire delle agevolazioni prima casa?",
+    "options": [
+      "Al venditore dell'immobile",
+      "All'acquirente, che deve risiedere o trasferire la residenza entro 18 mesi nel Comune dell'immobile",
+      "A entrambe le parti della compravendita"
+    ],
+    "correct": 1,
+    "explanation": "Per le agevolazioni prima casa, l'acquirente deve risiedere (o impegnarsi a trasferire la residenza entro 18 mesi) nel Comune dove si trova l'immobile, oppure lavorarvi.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-011",
+    "text": "Che cosa si ottiene con il versamento dell'imposta ipotecaria?",
+    "options": [
+      "La cancellazione di un'ipoteca esistente",
+      "La trascrizione o l'iscrizione di atti nei registri immobiliari",
+      "Il rilascio del certificato di destinazione urbanistica"
+    ],
+    "correct": 1,
+    "explanation": "L'imposta ipotecaria e' dovuta per le formalita' di trascrizione, iscrizione, rinnovazione e annotazione eseguite nei registri immobiliari.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-012",
+    "text": "Chi puo' disporre dello strumento dell'acquiescenza e qual e' il suo fine?",
+    "options": [
+      "Il giudice tributario, per chiudere una controversia in via anticipata",
+      "L'Agenzia delle Entrate, per annullare un accertamento errato",
+      "Il contribuente, per accettare l'accertamento e ottenere una riduzione delle sanzioni"
+    ],
+    "correct": 2,
+    "explanation": "L'acquiescenza e' la rinuncia del contribuente a impugnare l'atto di accertamento, ottenendo in cambio una riduzione delle sanzioni ad un terzo.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-013",
+    "text": "L'agente immobiliare e' tenuto ad iscriversi all'INPS?",
+    "options": [
+      "No, e' esonerato da qualsiasi contribuzione previdenziale",
+      "Si', e' tenuto all'iscrizione alla Gestione Commercianti INPS",
+      "Solo se ha dipendenti"
+    ],
+    "correct": 1,
+    "explanation": "L'agente immobiliare, in quanto lavoratore autonomo che svolge attivita' commerciale, e' obbligato all'iscrizione alla Gestione Commercianti dell'INPS.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-014",
+    "text": "Quali atti colpisce l'imposta di registro?",
+    "options": [
+      "Gli atti giuridici (contratti, atti societari, sentenze) soggetti a registrazione presso l'Agenzia delle Entrate",
+      "Esclusivamente i testamenti e le donazioni",
+      "Solo gli atti di compravendita immobiliare"
+    ],
+    "correct": 0,
+    "explanation": "L'imposta di registro si applica agli atti giuridici indicati dalla Tariffa allegata al D.P.R. 131/1986, tra cui contratti, atti societari, sentenze e provvedimenti giudiziari.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-015",
+    "text": "A quali redditi fa riferimento l'imposta sui redditi delle persone fisiche?",
+    "options": [
+      "Solo ai redditi da lavoro dipendente",
+      "A tutti i redditi posseduti dal contribuente (fondiari, di capitale, di lavoro, d'impresa, diversi)",
+      "Esclusivamente ai redditi di natura immobiliare"
+    ],
+    "correct": 1,
+    "explanation": "L'IRPEF colpisce il reddito complessivo del contribuente, formato dalla somma di tutte le categorie di reddito: fondiari, di capitale, di lavoro dipendente e autonomo, d'impresa e diversi.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-016",
+    "text": "Che cos'e' l'imposta?",
+    "options": [
+      "Un prelievo obbligatorio correlato a un servizio specifico richiesto dal contribuente",
+      "Una sanzione pecuniaria per violazione di norme tributarie",
+      "Un prelievo coattivo di ricchezza operato dallo Stato in base alla capacita' contributiva del soggetto, senza controprestazione diretta"
+    ],
+    "correct": 2,
+    "explanation": "L'imposta e' un tributo che il contribuente e' obbligato a pagare in ragione della propria capacita' contributiva, senza una controprestazione specifica da parte dello Stato.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-017",
+    "text": "Che tipo di imposta e' l'IRES?",
+    "options": [
+      "Un'imposta indiretta sui consumi delle societa'",
+      "Un'imposta progressiva a scaglioni per le societa' di persone",
+      "Un'imposta diretta, proporzionale, che colpisce il reddito delle societa' di capitali con aliquota fissa del 24%"
+    ],
+    "correct": 2,
+    "explanation": "L'IRES (Imposta sul Reddito delle Societa') e' un'imposta diretta proporzionale con aliquota fissa al 24%, applicata al reddito delle societa' di capitali (SRL, SPA, SAPA, cooperative).",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-018",
+    "text": "Che tipo di imposta e' l'IVA?",
+    "options": [
+      "Un'imposta patrimoniale sugli immobili",
+      "Un'imposta diretta sul reddito",
+      "Un'imposta indiretta sui consumi che colpisce le cessioni di beni e le prestazioni di servizi"
+    ],
+    "correct": 2,
+    "explanation": "L'IVA (Imposta sul Valore Aggiunto) e' un'imposta indiretta generale sui consumi, disciplinata dal D.P.R. 633/1972, che si applica alle cessioni di beni e prestazioni di servizi effettuate nell'esercizio di imprese, arti e professioni.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-019",
+    "text": "La pressione finanziaria e'",
+    "options": [
+      "Il rapporto tra spesa pubblica e debito pubblico",
+      "Il rapporto tra il totale delle entrate pubbliche (tributarie ed extratributarie) e il reddito nazionale",
+      "Il rapporto tra entrate tributarie e PIL"
+    ],
+    "correct": 1,
+    "explanation": "La pressione finanziaria misura il peso complessivo di tutte le entrate pubbliche (non solo tributarie) rispetto al reddito nazionale, includendo anche le entrate extratributarie.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-020",
+    "text": "La plusvalenza realizzata nella vendita di un negozio, acquistato nei cinque anni precedenti la cessione, e' soggetta ad imposte?",
+    "options": [
+      "Solo se il negozio e' stato acquistato da un'impresa",
+      "Si', e' soggetta a tassazione come reddito diverso",
+      "No, le plusvalenze immobiliari non sono mai tassate"
+    ],
+    "correct": 1,
+    "explanation": "Le plusvalenze derivanti dalla cessione a titolo oneroso di immobili acquistati da meno di 5 anni (esclusa l'abitazione principale) sono tassabili come redditi diversi ai sensi dell'art. 67 TUIR.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-021",
+    "text": "Quale obiettivo vuole realizzare la progressivita' di un'imposta?",
+    "options": [
+      "Far pagare a tutti la stessa percentuale di reddito",
+      "Ridurre il numero di contribuenti",
+      "Realizzare l'equita' verticale: chi ha un reddito piu' alto paga un'aliquota percentuale maggiore"
+    ],
+    "correct": 2,
+    "explanation": "La progressivita' dell'imposta (art. 53 Cost.) persegue l'equita' verticale: l'aliquota cresce al crescere del reddito, in modo che chi guadagna di piu' contribuisca in misura proporzionalmente maggiore.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-022",
+    "text": "Le agevolazioni per l'acquisto della prima casa sono cumulabili?",
+    "options": [
+      "Si', purche' gli immobili siano in Comuni diversi",
+      "No, non si puo' beneficiare delle agevolazioni se si e' gia' titolari di un immobile acquistato con le stesse agevolazioni, salvo vendita entro un anno",
+      "Si', si possono avere agevolazioni su piu' immobili contemporaneamente"
+    ],
+    "correct": 1,
+    "explanation": "Non si puo' fruire delle agevolazioni prima casa se si possiede gia' un immobile acquistato con le stesse agevolazioni, a meno di impegnarsi a venderlo entro un anno dal nuovo acquisto.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-023",
+    "text": "Come devono essere dichiarate le plusvalenze realizzate da privati nella vendita di immobili acquistati o costruiti da meno di 5 anni?",
+    "options": [
+      "Come redditi diversi nella dichiarazione dei redditi, oppure con imposta sostitutiva del 26% dal notaio",
+      "Non devono essere dichiarate",
+      "Come redditi d'impresa"
+    ],
+    "correct": 0,
+    "explanation": "Le plusvalenze immobiliari dei privati (art. 67 TUIR) vanno dichiarate come redditi diversi, oppure si puo' optare per l'imposta sostitutiva del 26% applicata dal notaio all'atto della vendita.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-024",
+    "text": "Nella compravendita di un alloggio e' prevista l'applicazione dell'imposta di registro?",
+    "options": [
+      "No, l'imposta di registro non si applica mai agli immobili abitativi",
+      "Si', sempre in misura proporzionale",
+      "Si', ma in misura proporzionale solo se la cessione non e' soggetta ad IVA; altrimenti in misura fissa"
+    ],
+    "correct": 2,
+    "explanation": "Per il principio di alternativita' IVA/Registro: se la cessione e' soggetta a IVA, il registro si applica in misura fissa (200 EUR); se non e' soggetta a IVA si applica in misura proporzionale (2% o 9%).",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-025",
+    "text": "Per IRPEF si intende?",
+    "options": [
+      "Imposta sul Reddito delle Persone Fisiche",
+      "Imposta Regionale sulle Persone Fisiche",
+      "Imposta sul Risparmio e Patrimonio delle Famiglie"
+    ],
+    "correct": 0,
+    "explanation": "IRPEF sta per Imposta sul Reddito delle Persone Fisiche, disciplinata dal D.P.R. 917/1986 (TUIR). E' un'imposta diretta, personale e progressiva.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-026",
+    "text": "Presupposto della tassa e'",
+    "options": [
+      "La capacita' contributiva del soggetto",
+      "La richiesta o la fruizione di un servizio pubblico divisibile da parte del contribuente",
+      "Il possesso di beni immobili"
+    ],
+    "correct": 1,
+    "explanation": "La tassa e' un tributo il cui presupposto e' la fruizione di un servizio pubblico divisibile richiesto o utilizzato dal contribuente (es. tassa sui rifiuti, tassa di concessione governativa).",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-027",
+    "text": "Quale Agenzia gestisce i tributi diretti?",
+    "options": [
+      "L'Agenzia delle Entrate",
+      "L'Agenzia delle Dogane e dei Monopoli",
+      "L'Agenzia del Demanio"
+    ],
+    "correct": 0,
+    "explanation": "L'Agenzia delle Entrate gestisce i tributi diretti (IRPEF, IRES) e la maggior parte delle imposte indirette (IVA, Registro, Successioni).",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-028",
+    "text": "Quali sono le condizioni per usufruire dell'IVA al 4% nelle transazioni di unita' immobiliari residenziali nell'ipotesi in cui una delle parti sia un'impresa?",
+    "options": [
+      "Basta che l'immobile sia ad uso abitativo",
+      "L'acquirente deve avere i requisiti prima casa e il venditore deve essere impresa costruttrice o di ristrutturazione",
+      "E' sufficiente che l'acquirente sia residente in Italia"
+    ],
+    "correct": 1,
+    "explanation": "L'IVA al 4% si applica quando: il venditore e' un'impresa costruttrice/ristrutturatrice, l'immobile non e' di lusso (no A/1, A/8, A/9), e l'acquirente possiede i requisiti prima casa.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-029",
+    "text": "Se il contribuente viola l'obbligo tributario occultando in parte o in tutto la materia imponibile, si ha",
+    "options": [
+      "Evasione fiscale",
+      "Elisione fiscale",
+      "Elusione fiscale"
+    ],
+    "correct": 0,
+    "explanation": "L'evasione fiscale consiste nella violazione delle norme tributarie attraverso l'occultamento totale o parziale della materia imponibile.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-030",
+    "text": "Che cosa si intende per abitazione principale?",
+    "options": [
+      "Il primo immobile acquistato dal contribuente",
+      "Qualsiasi immobile di proprieta' del contribuente",
+      "L'immobile in cui il contribuente e il suo nucleo familiare risiedono anagraficamente e dimorano abitualmente"
+    ],
+    "correct": 2,
+    "explanation": "L'abitazione principale e' l'immobile in cui il possessore e il suo nucleo familiare risiedono anagraficamente e dimorano abitualmente.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-031",
+    "text": "Un box e' stato acquistato con atto separato successivamente all'acquisto della prima casa. E' possibile applicare l'aliquota ridotta dell'IVA?",
+    "options": [
+      "Si', purche' il box sia pertinenza dell'abitazione principale e non si sia gia' fruito dell'agevolazione per un'altra pertinenza della stessa categoria",
+      "Si', senza alcuna condizione",
+      "No, l'agevolazione vale solo per acquisti contestuali"
+    ],
+    "correct": 0,
+    "explanation": "L'agevolazione IVA (4%) si applica anche alle pertinenze acquistate con atto separato, purche' destinate a servizio della prima casa e nei limiti di una pertinenza per ciascuna categoria catastale (C/2, C/6, C/7).",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-032",
+    "text": "Che cos'e' propriamente una tassa?",
+    "options": [
+      "Un tributo dovuto per il godimento di un servizio pubblico specifico richiesto o fruito dal contribuente",
+      "Una sanzione pecuniaria comminata dall'autorita' fiscale",
+      "Un'imposta proporzionale sul reddito"
+    ],
+    "correct": 0,
+    "explanation": "La tassa e' un tributo correlato a un servizio pubblico divisibile reso dallo Stato o da un ente pubblico al contribuente che lo richiede o ne fruisce.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-033",
+    "text": "Il soggetto passivo di diritto dell'IVA e'",
+    "options": [
+      "Il consumatore finale",
+      "L'Agenzia delle Entrate",
+      "Il cedente o prestatore del servizio (imprenditore o professionista) che effettua l'operazione imponibile"
+    ],
+    "correct": 2,
+    "explanation": "Il soggetto passivo di diritto e' chi effettua la cessione o la prestazione nell'esercizio di impresa, arte o professione ed e' tenuto a versare l'IVA. Il consumatore finale e' il soggetto passivo di fatto.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-034",
+    "text": "In quali forme si manifesta la capacita' contributiva?",
+    "options": [
+      "Esclusivamente attraverso il possesso di beni immobili",
+      "Attraverso il reddito, il patrimonio e il consumo",
+      "Solo attraverso il reddito"
+    ],
+    "correct": 1,
+    "explanation": "La capacita' contributiva (art. 53 Cost.) si manifesta in tre forme: reddito (IRPEF, IRES), patrimonio (IMU, imposta di successione) e consumo (IVA, accise).",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-035",
+    "text": "Ogni quanto tempo l'agente immobiliare versa i contributi INPS fissi?",
+    "options": [
+      "Mensilmente",
+      "Annualmente in un'unica soluzione",
+      "Trimestralmente"
+    ],
+    "correct": 2,
+    "explanation": "I contributi INPS fissi della Gestione Commercianti si versano in quattro rate trimestrali.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-036",
+    "text": "La base imponibile dell'IRAP e'",
+    "options": [
+      "Il reddito netto del contribuente",
+      "Il valore della produzione netta",
+      "Il fatturato lordo dell'impresa"
+    ],
+    "correct": 1,
+    "explanation": "La base imponibile dell'IRAP e' il valore della produzione netta, che si ottiene dalla differenza tra il valore della produzione e i costi della produzione.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-037",
+    "text": "Secondo quale criterio e' applicata la progressivita' dell'IRPEF?",
+    "options": [
+      "Con un'unica aliquota proporzionale",
+      "Per scaglioni di reddito, con aliquote crescenti al crescere del reddito",
+      "Per classi di reddito, con un'aliquota unica per ciascuna classe applicata all'intero reddito"
+    ],
+    "correct": 1,
+    "explanation": "L'IRPEF applica la progressivita' per scaglioni: ciascuna aliquota si applica solo alla porzione di reddito che ricade nello scaglione corrispondente, non sull'intero reddito.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-038",
+    "text": "Le Commissioni Tributarie sono",
+    "options": [
+      "Organi giurisdizionali speciali che decidono le controversie tra contribuenti e amministrazione finanziaria",
+      "Organi dell'Agenzia delle Entrate",
+      "Commissioni consultive del Ministero dell'Economia"
+    ],
+    "correct": 0,
+    "explanation": "Le Commissioni Tributarie (ora Corti di Giustizia Tributaria) sono organi giurisdizionali che giudicano le controversie tra contribuenti e Fisco.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-039",
+    "text": "Nell'ambito della sostituzione d'imposta, chi e' il sostituto?",
+    "options": [
+      "Il soggetto (datore di lavoro, ente erogante) obbligato a trattenere e versare le imposte per conto del percipiente",
+      "Il contribuente che versa direttamente le proprie imposte",
+      "L'Agenzia delle Entrate"
+    ],
+    "correct": 0,
+    "explanation": "Il sostituto d'imposta e' chi, erogando compensi o redditi, e' obbligato per legge a trattenere una ritenuta e a versarla all'Erario per conto del percipiente.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-040",
+    "text": "Quando nella compravendita di abitazione tra persone fisiche si dichiara un prezzo superiore al valore catastale e' possibile chiedere la tassazione piu' favorevole?",
+    "options": [
+      "Solo se il prezzo supera il doppio del valore catastale",
+      "Si', l'acquirente puo' chiedere l'applicazione del meccanismo del prezzo-valore, calcolando le imposte sul valore catastale",
+      "No, la tassazione si calcola sempre sul prezzo dichiarato"
+    ],
+    "correct": 1,
+    "explanation": "Il meccanismo del prezzo-valore (L. 266/2005) consente alle persone fisiche, nelle cessioni non soggette a IVA, di calcolare le imposte sul valore catastale anziche' sul prezzo dichiarato.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-FI-041",
+    "text": "Se si e' titolare di un diritto di usufrutto su un immobile, il soggetto passivo IMU sara'",
+    "options": [
+      "Il nudo proprietario",
+      "Entrambi in parti uguali",
+      "L'usufruttuario"
+    ],
+    "correct": 2,
+    "explanation": "L'IMU e' dovuta dal titolare del diritto reale di godimento sull'immobile. In caso di usufrutto, il soggetto passivo e' l'usufruttuario, non il nudo proprietario.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-001",
+    "text": "A cosa serve la trascrizione del contratto preliminare?",
+    "options": [
+      "A tutelare l'acquirente dando opponibilita' ai terzi del diritto alla stipula del definitivo",
+      "A rendere il preliminare un contratto definitivo",
+      "A sostituire l'atto notarile di compravendita"
+    ],
+    "correct": 0,
+    "explanation": "La trascrizione del preliminare (art. 2645-bis c.c.) produce un effetto prenotativo: tutela l'acquirente rendendo opponibile ai terzi il suo diritto alla conclusione del contratto definitivo.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-002",
+    "text": "Ai fini dell'antiriciclaggio chi e' il titolare effettivo nell'ambito societario?",
+    "options": [
+      "L'amministratore delegato della societa'",
+      "La persona fisica che possiede o controlla, direttamente o indirettamente, la societa' (oltre il 25% del capitale)",
+      "Il socio con la quota maggioritaria indipendentemente dalla percentuale"
+    ],
+    "correct": 1,
+    "explanation": "Il titolare effettivo e' la persona fisica che possiede o controlla l'entita' giuridica, identificata in base alla titolarita' di una partecipazione superiore al 25% del capitale sociale (D.Lgs. 231/2007).",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-003",
+    "text": "Qual e' il carattere distintivo del mediatore?",
+    "options": [
+      "L'imparzialita' e l'indipendenza rispetto alle parti, senza essere legato ad alcuna di esse da rapporti di collaborazione o rappresentanza",
+      "Il rapporto di mandato con l'acquirente",
+      "L'obbligo di agire nell'interesse esclusivo del venditore"
+    ],
+    "correct": 0,
+    "explanation": "Il mediatore (art. 1754 c.c.) si distingue per l'imparzialita': mette in relazione le parti senza essere legato ad alcuna di esse da rapporti di collaborazione, dipendenza o rappresentanza.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-004",
+    "text": "Chi sono gli obbligati principali della cambiale tratta?",
+    "options": [
+      "Solo il beneficiario",
+      "Il trattario accettante e il traente",
+      "Il traente e il giratario"
+    ],
+    "correct": 1,
+    "explanation": "Nella cambiale tratta, l'obbligato principale e' il trattario che ha accettato la cambiale. Il traente e' obbligato di regresso in caso di mancato pagamento.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-005",
+    "text": "Dove devono essere iscritti coloro che svolgono attivita' di mediazione creditizia?",
+    "options": [
+      "Nel Registro delle Imprese della Camera di Commercio",
+      "All'albo dei consulenti finanziari della CONSOB",
+      "Nell'elenco tenuto dall'OAM (Organismo degli Agenti e dei Mediatori)"
+    ],
+    "correct": 2,
+    "explanation": "I mediatori creditizi devono essere iscritti nell'apposito elenco tenuto dall'OAM, ai sensi del D.Lgs. 141/2010.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-006",
+    "text": "Con cosa e' incompatibile l'attivita' di mediazione immobiliare?",
+    "options": [
+      "Con attivita' di dipendente pubblico o privato, con l'esercizio di attivita' imprenditoriali di produzione/vendita di beni affini e con altre attivita' incompatibili per legge",
+      "Solo con l'attivita' bancaria",
+      "Con l'attivita' di consulenza fiscale"
+    ],
+    "correct": 0,
+    "explanation": "L'art. 5 della L. 39/1989 prevede diverse incompatibilita' per il mediatore, tra cui il lavoro subordinato e l'attivita' di imprenditore in settori affini.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-007",
+    "text": "Cosa s'intende per clausola penale?",
+    "options": [
+      "Una clausola che prevede la risoluzione automatica del contratto",
+      "Una clausola con cui le parti stabiliscono preventivamente l'ammontare del risarcimento dovuto in caso di inadempimento",
+      "Una sanzione penale prevista dal codice per i contratti illeciti"
+    ],
+    "correct": 1,
+    "explanation": "La clausola penale (art. 1382 c.c.) e' un accordo con cui le parti predeterminano l'entita' del risarcimento dovuto in caso di inadempimento o ritardo.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-008",
+    "text": "Cosa s'intende, in generale, per moduli e formulari?",
+    "options": [
+      "Documenti fiscali obbligatori per ogni transazione immobiliare",
+      "Schemi contrattuali prestampati predisposti unilateralmente da una delle parti per regolare uniformemente una serie di rapporti",
+      "Documenti redatti esclusivamente dal notaio"
+    ],
+    "correct": 1,
+    "explanation": "I moduli e formulari (art. 1342 c.c.) sono schemi contrattuali predisposti da una parte per disciplinare in modo uniforme una pluralita' di rapporti.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-009",
+    "text": "Da chi e' verificata la permanenza dei requisiti di legge per consentire lo svolgimento dell'attivita' di mediazione?",
+    "options": [
+      "Dal Ministero dello Sviluppo Economico",
+      "Dall'ordine professionale degli agenti immobiliari",
+      "Dalla Camera di Commercio competente"
+    ],
+    "correct": 2,
+    "explanation": "La Camera di Commercio competente per territorio verifica la permanenza dei requisiti previsti dalla L. 39/1989 per l'esercizio dell'attivita' di mediazione.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-010",
+    "text": "E' possibile sottoporre il pagamento della provvigione immobiliare ad una condizione potestativa?",
+    "options": [
+      "Solo con l'accordo scritto di entrambe le parti",
+      "No, la condizione meramente potestativa rende nulla l'obbligazione di pagamento della provvigione",
+      "Si', senza alcun limite"
+    ],
+    "correct": 1,
+    "explanation": "La condizione meramente potestativa (art. 1355 c.c.) rende nulla l'obbligazione: non si puo' subordinare il pagamento della provvigione alla mera volonta' di una delle parti.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-011",
+    "text": "Entro quanti giorni debbono essere comunicate alla Camera di commercio le modifiche inerenti l'impresa e coloro che svolgono l'attivita' di mediazione per conto della stessa?",
+    "options": [
+      "Entro 30 giorni",
+      "Entro 15 giorni",
+      "Entro 60 giorni"
+    ],
+    "correct": 0,
+    "explanation": "Le modifiche riguardanti l'impresa di mediazione e i soggetti che svolgono l'attivita' devono essere comunicate alla Camera di Commercio entro 30 giorni.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-012",
+    "text": "Il mediatore e' tenuto al segreto professionale?",
+    "options": [
+      "No, deve comunicare tutte le informazioni a entrambe le parti",
+      "Si', non deve rivelare a terzi estranei alla trattativa le notizie apprese nell'esercizio della mediazione",
+      "Solo nei confronti del venditore"
+    ],
+    "correct": 1,
+    "explanation": "Il mediatore e' tenuto al segreto professionale: non deve divulgare a terzi estranei le informazioni apprese durante l'attivita' di mediazione.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-013",
+    "text": "Il mediatore immobiliare che intende utilizzare moduli e formulari ha l'obbligo di depositarli presso quale ufficio della Camera di commercio?",
+    "options": [
+      "All'Ufficio Brevetti e Marchi",
+      "Presso la segreteria della Giunta Camerale o l'ufficio competente della Camera di Commercio",
+      "Al Registro delle Imprese"
+    ],
+    "correct": 1,
+    "explanation": "L'art. 5, co. 4, della L. 39/1989 prevede che il mediatore che utilizza moduli e formulari debba depositarli presso la Camera di Commercio competente.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-014",
+    "text": "Il Mediatore puo' delegare ad altri le funzioni relative all'esercizio della mediazione?",
+    "options": [
+      "Si', liberamente a chiunque",
+      "No, salvo che il delegato sia in possesso dei requisiti di legge per l'esercizio della mediazione",
+      "Si', purche' il delegato sia un dipendente dell'agenzia"
+    ],
+    "correct": 1,
+    "explanation": "Il mediatore puo' avvalersi di collaboratori, ma questi devono possedere i requisiti previsti dalla legge (L. 39/1989).",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-015",
+    "text": "Il mediatore puo' prestare fideiussione per una delle parti?",
+    "options": [
+      "Solo con il consenso dell'altra parte",
+      "Si', senza limitazioni",
+      "No, perche' comprometterebbe la sua imparzialita'"
+    ],
+    "correct": 2,
+    "explanation": "Il mediatore non puo' prestare fideiussione per una delle parti perche' cio' comprometterebbe la sua posizione di imparzialita' e indipendenza.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-016",
+    "text": "In quale momento l'agente d'affari in mediazione deve dimostrare la stipula della polizza assicurativa?",
+    "options": [
+      "Solo in caso di contenzioso con un cliente",
+      "Al momento della presentazione della SCIA (Segnalazione Certificata di Inizio Attivita')",
+      "Entro 6 mesi dall'inizio dell'attivita'"
+    ],
+    "correct": 1,
+    "explanation": "L'agente deve dimostrare di aver stipulato la polizza assicurativa per la responsabilita' civile al momento della presentazione della SCIA alla Camera di Commercio.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-017",
+    "text": "In quante sezioni si divide il Ruolo degli agenti di affari in mediazione?",
+    "options": [
+      "Tre sezioni: agenti immobiliari, agenti merceologici, agenti in servizi vari",
+      "Una sezione unica",
+      "Due sezioni: immobiliare e merceologica"
+    ],
+    "correct": 2,
+    "explanation": "Il Ruolo degli agenti di affari in mediazione si divide in due sezioni principali: mediazione immobiliare e mediazione merceologica.",
+    "confidence": "medium",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-018",
+    "text": "A quanto ammonta la sanzione con cui e' punito l'agente che si avvale di moduli e formulari senza ottemperare al deposito?",
+    "options": [
+      "Da 1.000 a 4.000 euro",
+      "Da 2.500 a 10.000 euro",
+      "Da 500 a 1.500 euro"
+    ],
+    "correct": 2,
+    "explanation": "L'agente che utilizza moduli e formulari senza averli depositati presso la Camera di Commercio e' soggetto a una sanzione amministrativa pecuniaria.",
+    "confidence": "medium",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-019",
+    "text": "L'agente immobiliare ha diritto alle spese?",
+    "options": [
+      "Si', ha diritto al rimborso delle spese solo se espressamente pattuito o previsto dagli usi",
+      "Si', ha sempre diritto al rimborso delle spese oltre alla provvigione",
+      "No, mai"
+    ],
+    "correct": 0,
+    "explanation": "Il mediatore ha diritto al rimborso delle spese sostenute solo se cio' e' stato espressamente pattuito o risulta conforme agli usi locali (art. 1756 c.c.).",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-020",
+    "text": "Dal punto di vista fiscale, quale tipo di reddito produce l'agente immobiliare?",
+    "options": [
+      "Reddito da lavoro dipendente",
+      "Reddito d'impresa",
+      "Reddito di capitale"
+    ],
+    "correct": 1,
+    "explanation": "L'agente immobiliare esercita un'attivita' commerciale (intermediazione) e pertanto produce reddito d'impresa ai fini fiscali.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-021",
+    "text": "L'attivita' occasionale o discontinua di mediazione immobiliare puo' essere svolta in piu' periodi dell'anno sia pure per un tempo limitato?",
+    "options": [
+      "No, anche l'attivita' occasionale richiede i requisiti di legge e l'iscrizione",
+      "Si', liberamente senza alcun requisito",
+      "Si', purche' non superi i 30 giorni nell'anno"
+    ],
+    "correct": 0,
+    "explanation": "Anche l'attivita' di mediazione svolta occasionalmente richiede il possesso dei requisiti di legge e la regolare iscrizione, ai sensi della L. 39/1989.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-022",
+    "text": "L'impresa che esercita l'attivita' in piu' sedi o unita' locali deve presentare una SCIA per ciascuna di esse?",
+    "options": [
+      "No, basta un'unica SCIA per tutte le sedi",
+      "Solo per le sedi in province diverse",
+      "Si', deve presentare una SCIA per ciascuna sede o unita' locale"
+    ],
+    "correct": 2,
+    "explanation": "Per ogni sede o unita' locale in cui si esercita l'attivita' di mediazione deve essere presentata una SCIA alla Camera di Commercio competente per territorio.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-023",
+    "text": "Quale tipo di debito costituisce l'obbligo di rimborso delle spese al mediatore?",
+    "options": [
+      "Un debito solidale di entrambe le parti",
+      "Un debito di valore",
+      "Un debito a carico esclusivo del venditore"
+    ],
+    "correct": 0,
+    "explanation": "L'obbligo di rimborso delle spese al mediatore grava solidalmente su entrambe le parti dell'affare concluso, salvo diverso accordo.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-024",
+    "text": "La dichiarazione di nomina di un terzo come parte in un contratto di compravendita deve essere fatta entro quali termini?",
+    "options": [
+      "Entro 30 giorni dalla stipula del contratto",
+      "Entro 3 giorni dalla conclusione del contratto, salvo diverso termine pattuito",
+      "Entro 10 giorni dalla registrazione dell'atto"
+    ],
+    "correct": 1,
+    "explanation": "Nel contratto per persona da nominare (art. 1402 c.c.), la dichiarazione di nomina deve essere fatta entro 3 giorni dalla stipula, salvo diverso termine pattuito.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-025",
+    "text": "La provvigione degli agenti immobiliari e' soggetta ad IVA?",
+    "options": [
+      "Si', la provvigione e' soggetta ad IVA con l'aliquota ordinaria",
+      "No, e' esente IVA",
+      "Solo per importi superiori a 10.000 euro"
+    ],
+    "correct": 0,
+    "explanation": "La provvigione dell'agente immobiliare, essendo il corrispettivo di una prestazione di servizi resa nell'esercizio d'impresa, e' soggetta ad IVA con aliquota ordinaria (22%).",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-026",
+    "text": "Quanto puo' durare al massimo la sospensione dal ruolo di mediatori nei casi di irregolarita' accertate?",
+    "options": [
+      "6 mesi",
+      "3 mesi",
+      "12 mesi"
+    ],
+    "correct": 0,
+    "explanation": "La sospensione dal Ruolo dei mediatori, come provvedimento disciplinare, puo' durare fino a un massimo di 6 mesi.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-027",
+    "text": "Le agenzie immobiliari conservano i documenti per adeguata verifica e operazioni per un periodo di?",
+    "options": [
+      "5 anni dalla conclusione dell'operazione",
+      "10 anni dalla conclusione dell'operazione",
+      "3 anni dalla conclusione dell'operazione"
+    ],
+    "correct": 1,
+    "explanation": "Ai sensi del D.Lgs. 231/2007 (antiriciclaggio), i documenti devono essere conservati per 10 anni dalla cessazione del rapporto o dall'esecuzione dell'operazione.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-028",
+    "text": "Come viene divisa la provvigione negli affari conclusi con l'intervento di due mediatori?",
+    "options": [
+      "Interamente al mediatore che ha trovato l'acquirente",
+      "Ciascun mediatore ha diritto ad una quota di provvigione in relazione alla propria partecipazione nell'affare",
+      "In parti uguali tra i due mediatori a prescindere dal contributo"
+    ],
+    "correct": 1,
+    "explanation": "Quando piu' mediatori hanno contribuito alla conclusione dell'affare, ciascuno ha diritto ad una quota di provvigione in relazione alla propria partecipazione (art. 1758 c.c.).",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-029",
+    "text": "Qual e' la legge in materia di antiriciclaggio?",
+    "options": [
+      "D.Lgs. 81/2008",
+      "Legge 39/1989",
+      "D.Lgs. 231/2007"
+    ],
+    "correct": 2,
+    "explanation": "La normativa antiriciclaggio e' contenuta nel D.Lgs. 231/2007, che recepisce le direttive europee in materia di prevenzione del riciclaggio e del finanziamento del terrorismo.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-030",
+    "text": "Quale organo della Camera di commercio adotta i provvedimenti disciplinari a carico del mediatore?",
+    "options": [
+      "Il Segretario Generale",
+      "Il Presidente della Camera di Commercio",
+      "La Giunta Camerale"
+    ],
+    "correct": 2,
+    "explanation": "La Giunta Camerale e' l'organo della Camera di Commercio competente ad adottare i provvedimenti disciplinari nei confronti dei mediatori iscritti.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-031",
+    "text": "Quali caratteristiche necessarie e indispensabili deve avere l'agente d'affari in mediazione?",
+    "options": [
+      "Solo la maggiore eta' e la residenza in Italia",
+      "Laurea in giurisprudenza e pratica biennale",
+      "Requisiti morali, professionali (superamento esame o titolo equivalente) e assicurativi (polizza RC)"
+    ],
+    "correct": 2,
+    "explanation": "La L. 39/1989 richiede: requisiti morali (assenza condanne per determinati reati), professionali (superamento esame CdC o titolo equivalente) e polizza assicurativa RC.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-032",
+    "text": "Quali sono le garanzie reali che la legge prevede per i contratti?",
+    "options": [
+      "La fideiussione e l'avallo",
+      "Il pegno e l'ipoteca",
+      "La caparra confirmatoria e la clausola penale"
+    ],
+    "correct": 1,
+    "explanation": "Le garanzie reali sono il pegno (su beni mobili) e l'ipoteca (su beni immobili): entrambe attribuiscono al creditore un diritto di prelazione sul bene vincolato.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-033",
+    "text": "Quando un contratto puo' dirsi concluso?",
+    "options": [
+      "Quando il proponente ha conoscenza dell'accettazione dell'altra parte",
+      "Solo al momento della registrazione presso l'Agenzia delle Entrate",
+      "Quando entrambe le parti hanno firmato il documento scritto"
+    ],
+    "correct": 0,
+    "explanation": "Il contratto e' concluso nel momento in cui chi ha fatto la proposta ha conoscenza dell'accettazione dell'altra parte (art. 1326 c.c.).",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-034",
+    "text": "Secondo il D.Lgs. 28/2010 tutte le controversie civili e commerciali possono essere oggetto di mediazione?",
+    "options": [
+      "Si', tutte le controversie civili e commerciali vertenti su diritti disponibili",
+      "No, solo le controversie immobiliari",
+      "Solo le controversie sotto i 50.000 euro di valore"
+    ],
+    "correct": 0,
+    "explanation": "Ai sensi del D.Lgs. 28/2010, tutte le controversie civili e commerciali vertenti su diritti disponibili possono essere oggetto di mediazione.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-035",
+    "text": "Tra quali obblighi rientra per gli agenti immobiliari l'obbligo di registrare le scritture private non autenticate di natura negoziale?",
+    "options": [
+      "Obblighi deontologici",
+      "Obblighi fiscali (registrazione entro 30 giorni dalla sottoscrizione)",
+      "Obblighi urbanistici"
+    ],
+    "correct": 1,
+    "explanation": "La registrazione delle scritture private di natura negoziale rientra negli obblighi fiscali dell'agente immobiliare: deve procedere alla registrazione entro 30 giorni.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-036",
+    "text": "Un agente immobiliare puo' richiedere una scheda catastale?",
+    "options": [
+      "Si', chiunque puo' richiedere visure catastali, essendo i dati catastali pubblici",
+      "No, solo il proprietario dell'immobile puo' farlo",
+      "Solo con una delega notarile del proprietario"
+    ],
+    "correct": 0,
+    "explanation": "I dati catastali sono pubblici e chiunque puo' richiedere visure e schede catastali presso l'Agenzia delle Entrate.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-037",
+    "text": "Chi ha svolto operazioni di mediazione senza essere iscritto al REA ha l'obbligo di restituire la provvigione riscossa?",
+    "options": [
+      "Solo se una delle parti lo richiede entro 6 mesi",
+      "Si', il mediatore non iscritto non ha diritto alla provvigione e deve restituire quanto riscosso",
+      "No, il contratto di mediazione resta comunque valido"
+    ],
+    "correct": 1,
+    "explanation": "Chi esercita la mediazione senza i requisiti di legge (L. 39/1989) non ha diritto alla provvigione. Se l'ha riscossa, e' tenuto alla restituzione.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-038",
+    "text": "Dopo quante sanzioni amministrative per svolgimento abusivo dell'attivita' si applicano le pene dell'art. 348 C.P.?",
+    "options": [
+      "Dopo la terza violazione accertata",
+      "Dopo la seconda violazione",
+      "Dopo la prima sanzione"
+    ],
+    "correct": 0,
+    "explanation": "Dopo la terza violazione per esercizio abusivo della mediazione si configurano le pene previste dall'art. 348 c.p. (esercizio abusivo di una professione).",
+    "confidence": "medium",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-039",
+    "text": "I ricorsi avverso i provvedimenti disciplinari della Camera di commercio nei confronti del mediatore possono essere",
+    "options": [
+      "Presentati solo al TAR competente",
+      "Proposti al Giudice ordinario o al TAR, a seconda della natura del provvedimento",
+      "Proposti esclusivamente con ricorso gerarchico al Ministero"
+    ],
+    "correct": 1,
+    "explanation": "I ricorsi contro i provvedimenti disciplinari possono essere proposti sia in sede giurisdizionale (TAR o Giudice ordinario) sia in sede amministrativa.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-040",
+    "text": "Il reato di emissione di assegno a vuoto e' ostativo all'esercizio dell'attivita' di mediazione immobiliare?",
+    "options": [
+      "Solo se la condanna e' superiore a 2 anni",
+      "No, non e' previsto tra i reati ostativi",
+      "Si', rientra tra i reati ostativi che impediscono l'esercizio dell'attivita'"
+    ],
+    "correct": 2,
+    "explanation": "Tra i reati ostativi all'esercizio della mediazione rientrano i reati contro il patrimonio e la fede pubblica, tra cui l'emissione di assegni a vuoto.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-041",
+    "text": "Che cos'e' il registro imprese?",
+    "options": [
+      "Un elenco privato degli associati di categoria",
+      "Un registro pubblico informatico tenuto dalla Camera di Commercio dove vengono iscritte tutte le imprese",
+      "Un registro tenuto dal Tribunale con i dati delle societa' di capitali"
+    ],
+    "correct": 1,
+    "explanation": "Il Registro delle Imprese e' un registro pubblico informatico, tenuto dalle Camere di Commercio, in cui devono iscriversi tutte le imprese (L. 580/1993).",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-042",
+    "text": "In quanto tempo si prescrive il diritto alla provvigione dell'agente immobiliare?",
+    "options": [
+      "In 10 anni",
+      "In 5 anni",
+      "In 1 anno"
+    ],
+    "correct": 2,
+    "explanation": "Il diritto del mediatore alla provvigione si prescrive in 1 anno dalla conclusione dell'affare (art. 2950 c.c.).",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-043",
+    "text": "Dopo quanti anni di attivita' l'agente immobiliare puo' iscriversi all'albo dei periti esperti della CCIAA?",
+    "options": [
+      "Dopo 3 anni",
+      "Dopo 5 anni",
+      "Dopo 2 anni"
+    ],
+    "correct": 1,
+    "explanation": "L'iscrizione all'albo dei periti e degli esperti della Camera di Commercio richiede almeno 5 anni di attivita' continuativa nel settore.",
+    "confidence": "medium",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-044",
+    "text": "L'esercizio dell'attivita' di commercio e' compatibile con l'esercizio della mediazione?",
+    "options": [
+      "No, le attivita' imprenditoriali di vendita diretta di beni affini sono incompatibili con la mediazione",
+      "Si', sono sempre compatibili",
+      "Solo se si tratta di commercio all'ingrosso"
+    ],
+    "correct": 0,
+    "explanation": "L'attivita' di mediazione e' incompatibile con l'esercizio di attivita' imprenditoriali di produzione o vendita di beni dello stesso genere di quelli oggetto della mediazione (L. 39/1989).",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-045",
+    "text": "L'iscrizione nel Registro delle imprese e' obbligatoria per tutti i fatti e atti che riguardano le imprese?",
+    "options": [
+      "Solo per le societa' di capitali",
+      "No, solo gli atti e i fatti espressamente previsti dalla legge sono soggetti ad iscrizione obbligatoria",
+      "Si', tutti i fatti e atti devono essere iscritti"
+    ],
+    "correct": 1,
+    "explanation": "L'iscrizione nel Registro delle Imprese e' obbligatoria solo per gli atti e i fatti espressamente previsti dalla legge.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-046",
+    "text": "La Giunta Camerale e' un organo collegiale di quale ente?",
+    "options": [
+      "Della Camera di Commercio",
+      "Della Regione",
+      "Del Tribunale"
+    ],
+    "correct": 0,
+    "explanation": "La Giunta Camerale e' l'organo esecutivo collegiale della Camera di Commercio.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-047",
+    "text": "La normativa del codice civile sulla provvigione al mediatore puo' essere derogata da un accordo tra mediatore e le parti?",
+    "options": [
+      "Solo con l'approvazione della Camera di Commercio",
+      "Si', le parti possono liberamente pattuire misura e modalita' della provvigione",
+      "No, le norme sulla provvigione sono inderogabili"
+    ],
+    "correct": 1,
+    "explanation": "Le norme del codice civile sulla provvigione (artt. 1755-1756 c.c.) sono dispositive e possono essere derogate dall'accordo delle parti.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-048",
+    "text": "Che cos'e' la proposta di acquisto?",
+    "options": [
+      "Una dichiarazione unilaterale dell'aspirante acquirente con cui manifesta la volonta' di acquistare a determinate condizioni",
+      "Un contratto definitivo di compravendita",
+      "Un atto notarile di trasferimento della proprieta'"
+    ],
+    "correct": 0,
+    "explanation": "La proposta di acquisto e' una dichiarazione unilaterale irrevocabile con cui il potenziale acquirente manifesta la volonta' di acquistare a condizioni determinate. Diventa contratto quando accettata.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-049",
+    "text": "Le parti in disaccordo che vogliono tentare la conciliazione a chi debbono rivolgersi?",
+    "options": [
+      "Al giudice di pace",
+      "Alla Camera di Commercio esclusivamente",
+      "Ad un organismo di mediazione iscritto nel registro del Ministero della Giustizia"
+    ],
+    "correct": 2,
+    "explanation": "Per tentare la mediazione le parti devono rivolgersi a un organismo di mediazione accreditato e iscritto nel registro tenuto dal Ministero della Giustizia (D.Lgs. 28/2010).",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-050",
+    "text": "Negli annunci di vendita immobiliare, il dato che esprime il fabbisogno di consumo energetico dell'immobile come si chiama?",
+    "options": [
+      "Indice di prestazione energetica (IPE o EPgl)",
+      "Classe sismica dell'edificio",
+      "Certificato di agibilita'"
+    ],
+    "correct": 0,
+    "explanation": "L'Indice di Prestazione Energetica (EPgl) esprime il fabbisogno energetico dell'immobile e deve essere riportato negli annunci di vendita e locazione.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-051",
+    "text": "Nella fase delle trattative mediate dall'agente immobiliare qual e' la piu' facile violazione del dovere di buona fede?",
+    "options": [
+      "Non comunicare il proprio numero di iscrizione REA",
+      "Omettere di comunicare alle parti circostanze rilevanti relative alla valutazione e sicurezza dell'affare",
+      "Richiedere la provvigione prima della conclusione dell'affare"
+    ],
+    "correct": 1,
+    "explanation": "Il mediatore ha l'obbligo di comunicare alle parti le circostanze a lui note relative alla valutazione e sicurezza dell'affare (art. 1759 c.c.). L'omissione e' la violazione piu' comune.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-052",
+    "text": "Quali reati sono ostativi all'esercizio dell'attivita' di agente di affari in mediazione?",
+    "options": [
+      "Solo i reati contro la persona",
+      "Solo i reati fallimentari",
+      "Reati contro la PA, l'amministrazione della giustizia, la fede pubblica, il patrimonio e l'economia pubblica"
+    ],
+    "correct": 2,
+    "explanation": "La L. 39/1989 prevede come ostativi i reati gravi tra cui quelli contro la PA, l'amministrazione della giustizia, la fede pubblica, il patrimonio e l'economia pubblica.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-PR-053",
+    "text": "Un locale commerciale puo' essere dato in locazione dall'usufruttuario?",
+    "options": [
+      "No, solo il nudo proprietario puo' concederlo in locazione",
+      "Solo con l'autorizzazione del nudo proprietario",
+      "Si', l'usufruttuario puo' locare il bene oggetto di usufrutto"
+    ],
+    "correct": 2,
+    "explanation": "L'usufruttuario ha il diritto di godere della cosa e puo' concederla in locazione (art. 999 c.c.), salvo diverso divieto nel titolo costitutivo.",
+    "type": "quiz",
+    "area": "professionale",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-001",
+    "text": "Ai sensi della Legge di riforma del condominio, e' possibile modificare un regolamento condominiale di tipo contrattuale?",
+    "options": [
+      "Si', ma solo con il consenso unanime di tutti i condomini",
+      "No, non e' mai modificabile",
+      "Si', con la maggioranza semplice dell'assemblea"
+    ],
+    "correct": 0,
+    "explanation": "Il regolamento contrattuale puo' essere modificato solo con il consenso unanime di tutti i condomini.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-002",
+    "text": "Che cosa si intende per valore attuale dell'area nel calcolo dell'indennizzo nel caso di sopraelevazione?",
+    "options": [
+      "Il valore venale (di mercato) dell'area al momento della sopraelevazione",
+      "Il costo di costruzione del fabbricato",
+      "Il valore catastale dell'area"
+    ],
+    "correct": 0,
+    "explanation": "Per il calcolo dell'indennita' di sopraelevazione (art. 1127 c.c.), il valore attuale dell'area e' il valore venale (di mercato) al momento della sopraelevazione.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-003",
+    "text": "Come sono ripartite le spese di un terrazzo copertura a tetto del condominio di cui un condomino ha l'uso esclusivo?",
+    "options": [
+      "Meta' a carico del condomino e meta' a carico del condominio",
+      "Interamente a carico del condomino con uso esclusivo",
+      "Un terzo a carico dell'usuario esclusivo e due terzi a carico dei condomini cui il terrazzo serve da copertura"
+    ],
+    "correct": 2,
+    "explanation": "L'art. 1126 c.c. prevede: 1/3 a carico dell'usuario esclusivo e 2/3 a carico dei condomini serviti dalla copertura, in proporzione ai millesimi.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-004",
+    "text": "Come vengono ripartite le spese condominiali?",
+    "options": [
+      "In misura proporzionale al valore della proprieta' di ciascun condomino, espressa in millesimi",
+      "In parti uguali tra tutti i condomini",
+      "In base alla superficie dell'appartamento"
+    ],
+    "correct": 0,
+    "explanation": "Le spese condominiali sono ripartite in proporzione ai millesimi di proprieta' (art. 1123 c.c.), salvo diversa convenzione.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-005",
+    "text": "Come viene redatta la tabella millesimale per la ripartizione delle spese di scale ed ascensore (art. 1124 c.c.)?",
+    "options": [
+      "Per meta' in ragione del valore delle unita' e per l'altra meta' in misura proporzionale all'altezza del piano dal suolo",
+      "In base ai soli millesimi di proprieta' generale",
+      "In parti uguali tra tutti i condomini"
+    ],
+    "correct": 0,
+    "explanation": "L'art. 1124 c.c.: 50% in ragione del valore millesimale dell'unita' e 50% in misura proporzionale all'altezza del piano dal suolo.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-006",
+    "text": "Quali soggetti devono essere convocati in assemblea?",
+    "options": [
+      "Tutti i condomini, indipendentemente dalla loro situazione di morosita'",
+      "Solo i condomini proprietari di unita' abitative",
+      "Solo i condomini in regola con i pagamenti"
+    ],
+    "correct": 0,
+    "explanation": "L'avviso di convocazione deve essere inviato a tutti i condomini. L'omessa convocazione anche di un solo condomino rende annullabile la delibera.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-007",
+    "text": "I millesimi di proprieta' generale (art. 1118 c.c.) rappresentano",
+    "options": [
+      "La quota proporzionale di partecipazione di ciascun condomino al valore dell'edificio e ai diritti sulle parti comuni",
+      "La superficie in metri quadri dell'unita' immobiliare",
+      "Il numero di vani catastali dell'unita' immobiliare"
+    ],
+    "correct": 0,
+    "explanation": "I millesimi esprimono la quota proporzionale di partecipazione di ciascun condomino al condominio, rapportata al valore dell'intero edificio pari a 1.000.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-008",
+    "text": "Il mandato dell'amministratore di un condominio quanto dura?",
+    "options": [
+      "1 anno, rinnovabile automaticamente per un ulteriore anno",
+      "2 anni non rinnovabili",
+      "3 anni"
+    ],
+    "correct": 0,
+    "explanation": "L'amministratore dura in carica 1 anno e si intende rinnovato per eguale durata (art. 1129, co. 10, c.c.).",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-009",
+    "text": "Quando e' obbligatorio il regolamento condominiale?",
+    "options": [
+      "Solo nei condomini con piu' di venti unita' immobiliari",
+      "Quando il numero dei condomini e' superiore a dieci",
+      "Sempre, in qualsiasi condominio"
+    ],
+    "correct": 1,
+    "explanation": "Il regolamento condominiale e' obbligatorio quando i condomini sono piu' di dieci (art. 1138 c.c.).",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-010",
+    "text": "Il valore di sopraelevazione di un fabbricato corrisponde",
+    "options": [
+      "Al valore venale attuale dell'area diviso per il numero dei piani compreso quello da costruire",
+      "Alla rendita catastale moltiplicata per un coefficiente",
+      "Al costo di costruzione del nuovo piano"
+    ],
+    "correct": 0,
+    "explanation": "L'indennita' di sopraelevazione si calcola dividendo il valore attuale dell'area per il numero dei piani (compreso quello da edificare).",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-011",
+    "text": "In base alla riforma del condominio (2013), l'amministratore ha l'obbligo di avere una polizza assicurativa?",
+    "options": [
+      "No, non e' mai obbligatoria",
+      "Si', sempre obbligatoria per legge",
+      "Si', l'assemblea puo' subordinare la nomina alla stipula di una polizza RC per gli atti compiuti"
+    ],
+    "correct": 2,
+    "explanation": "L'art. 1129, co. 3, c.c. prevede che l'assemblea possa subordinare la nomina dell'amministratore alla stipula di una polizza RC.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-012",
+    "text": "In caso di sopraelevazione, l'indennita' da corrispondere agli altri proprietari ha ragione d'essere perche'",
+    "options": [
+      "La sopraelevazione comporta l'utilizzo di colonna d'aria e suolo comune, riducendo la quota di comproprieta' degli altri condomini",
+      "La sopraelevazione aumenta le spese di manutenzione per tutti",
+      "La sopraelevazione riduce il valore estetico dell'edificio"
+    ],
+    "correct": 0,
+    "explanation": "L'indennita' (art. 1127 c.c.) si giustifica perche' chi sopraelevare sfrutta suolo e colonna d'aria comuni, riducendo la quota degli altri condomini sulle parti comuni.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-013",
+    "text": "In un condominio i millesimi di proprieta' generale servono per",
+    "options": [
+      "Calcolare le imposte comunali sull'immobile",
+      "Ripartire le spese comuni e determinare le maggioranze assembleari",
+      "Stabilire il prezzo di vendita dell'unita' immobiliare"
+    ],
+    "correct": 1,
+    "explanation": "I millesimi servono per la ripartizione delle spese condominiali generali (art. 1123 c.c.) e per il calcolo delle maggioranze nelle delibere assembleari.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-014",
+    "text": "In un condominio le parti comuni elencate dall'art. 1117 c.c. sono",
+    "options": [
+      "Parti di proprieta' del costruttore fino alla vendita dell'ultimo appartamento",
+      "Parti di proprieta' comune a tutti i condomini, salvo che il titolo non disponga diversamente",
+      "Parti di proprieta' esclusiva dell'amministratore"
+    ],
+    "correct": 1,
+    "explanation": "Le parti comuni (art. 1117 c.c.) sono di proprieta' comune a tutti i condomini salvo diversa disposizione del titolo.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-015",
+    "text": "In un condominio quali sono le parti di proprieta' comune su cui ricadono i millesimi generali?",
+    "options": [
+      "Solo le aree verdi e i parcheggi",
+      "Solo le scale e l'ascensore",
+      "Tutte le parti comuni ex art. 1117 c.c.: suolo, fondazioni, muri maestri, tetto, scale, cortili, impianti comuni"
+    ],
+    "correct": 2,
+    "explanation": "I millesimi generali si applicano a tutte le parti comuni ex art. 1117 c.c.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-016",
+    "text": "In un edificio condominiale si puo' sopraelevare di due piani?",
+    "options": [
+      "Si', purche' le condizioni statiche lo consentano e non sia vietato dal regolamento o dal titolo",
+      "No, si puo' sopraelevare al massimo di un piano",
+      "Si', senza alcun limite"
+    ],
+    "correct": 0,
+    "explanation": "La sopraelevazione non ha limite numerico di piani, ma e' subordinata alle condizioni statiche, al rispetto architettonico e a eventuali divieti del regolamento.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-017",
+    "text": "L'amministratore, in caso di unita' concessa in locazione, chi deve convocare per l'assemblea condominiale?",
+    "options": [
+      "Il conduttore (inquilino)",
+      "Il proprietario dell'unita' immobiliare",
+      "Sia il proprietario che il conduttore"
+    ],
+    "correct": 1,
+    "explanation": "L'amministratore deve convocare il proprietario (condomino). Il conduttore ha diritto di voto solo su alcune materie specifiche (L. 392/1978, art. 10).",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-018",
+    "text": "Da chi viene convocata l'assemblea ordinaria?",
+    "options": [
+      "Da qualsiasi condomino",
+      "Dal Presidente del condominio",
+      "Dall'amministratore del condominio"
+    ],
+    "correct": 2,
+    "explanation": "L'assemblea ordinaria viene convocata annualmente dall'amministratore (art. 66 disp. att. c.c.).",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-019",
+    "text": "Da chi puo' essere convocata l'assemblea straordinaria?",
+    "options": [
+      "Solo dall'amministratore",
+      "Da qualsiasi singolo condomino",
+      "Dall'amministratore oppure da almeno due condomini che rappresentino almeno un sesto del valore dell'edificio"
+    ],
+    "correct": 2,
+    "explanation": "L'assemblea straordinaria puo' essere convocata dall'amministratore o da almeno due condomini che rappresentino almeno 1/6 del valore millesimale (art. 66 disp. att. c.c.).",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-020",
+    "text": "L'avviso di convocazione dell'assemblea condominiale deve contenere",
+    "options": [
+      "L'ordine del giorno, il luogo, la data e l'ora della prima e della seconda convocazione",
+      "Solo la data e l'ora della riunione",
+      "Solo l'ordine del giorno e la firma dell'amministratore"
+    ],
+    "correct": 0,
+    "explanation": "L'avviso deve indicare: ordine del giorno, luogo, data e ora della prima e della seconda convocazione (art. 66, co. 3, disp. att. c.c.).",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-021",
+    "text": "Qual e' la particolarita' dei millesimi di ascensore?",
+    "options": [
+      "Tengono conto sia del valore millesimale che dell'altezza del piano dal suolo, come le scale (art. 1124 c.c.)",
+      "Sono uguali per tutti i condomini",
+      "Si basano esclusivamente sul numero di persone residenti"
+    ],
+    "correct": 0,
+    "explanation": "I millesimi di ascensore seguono il criterio delle scale (art. 1124 c.c.): 50% in base al valore e 50% in proporzione all'altezza del piano.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-022",
+    "text": "Per cosa si utilizza la superficie virtuale?",
+    "options": [
+      "Per stabilire il canone di locazione",
+      "Per determinare i millesimi di proprieta', ponderando la superficie reale con coefficienti correttivi",
+      "Per calcolare le imposte comunali sull'immobile"
+    ],
+    "correct": 1,
+    "explanation": "La superficie virtuale e' la superficie dell'unita' resa omogenea tramite coefficienti correttivi, usata per calcolare i millesimi.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-023",
+    "text": "Le superfici delle unita' immobiliari rese omogenee ed equivalenti con coefficienti di correzione sono dette",
+    "options": [
+      "Superfici catastali",
+      "Superfici virtuali",
+      "Superfici commerciali"
+    ],
+    "correct": 1,
+    "explanation": "Le superfici virtuali sono le superfici reali corrette con coefficienti di differenziazione per rendere le unita' confrontabili ai fini dei millesimi.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-024",
+    "text": "Le tabelle millesimali d'uso differenziato a cosa servono?",
+    "options": [
+      "A ripartire le spese relative a beni e servizi comuni di cui non tutti i condomini fruiscono in eguale misura",
+      "A determinare le imposte sugli immobili",
+      "A stabilire il valore commerciale degli immobili"
+    ],
+    "correct": 0,
+    "explanation": "Le tabelle d'uso differenziato (scale, ascensore, riscaldamento) servono a ripartire le spese di servizi di cui i condomini fruiscono in misura diversa.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-025",
+    "text": "Nei fabbricati di nuova costruzione normalmente l'amministratore viene designato da",
+    "options": [
+      "Il costruttore o dall'assemblea dei condomini nella prima riunione",
+      "L'Agenzia delle Entrate",
+      "Il Comune"
+    ],
+    "correct": 0,
+    "explanation": "Il primo amministratore e' generalmente designato dal costruttore nel regolamento contrattuale, oppure dall'assemblea dei condomini.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-026",
+    "text": "Nell'assemblea condominiale le delibere sono sempre prese con la stessa maggioranza?",
+    "options": [
+      "Si', ogni delibera richiede sempre la stessa maggioranza",
+      "No, le maggioranze variano a seconda dell'oggetto della delibera",
+      "No, basta sempre la maggioranza dei presenti"
+    ],
+    "correct": 1,
+    "explanation": "Le maggioranze richieste variano: ordinaria gestione, lavori straordinari, innovazioni e modifiche del regolamento richiedono quorum diversi (art. 1136 c.c.).",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-027",
+    "text": "Quale tipo di maggioranza occorre per la nomina di un amministratore?",
+    "options": [
+      "Semplice maggioranza dei presenti senza quorum millesimale",
+      "Maggioranza degli intervenuti che rappresentino almeno 500 millesimi",
+      "Unanimita' di tutti i condomini"
+    ],
+    "correct": 1,
+    "explanation": "La nomina dell'amministratore richiede il voto favorevole della maggioranza degli intervenuti che rappresentino almeno 500 millesimi (art. 1136, co. 4, c.c.).",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-028",
+    "text": "Per quale grandezza vanno moltiplicati i coefficienti di differenziazione nella determinazione dei millesimi?",
+    "options": [
+      "Per il numero di vani dell'unita'",
+      "Per la superficie reale dell'unita' immobiliare",
+      "Per il valore catastale dell'unita'"
+    ],
+    "correct": 1,
+    "explanation": "I coefficienti di differenziazione si applicano alla superficie reale dell'unita' per ottenere la superficie virtuale e quindi i millesimi.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-029",
+    "text": "Qual e' lo scopo del regolamento condominiale?",
+    "options": [
+      "Regolare i rapporti tra il condominio e il Comune",
+      "Stabilire il valore degli immobili nel condominio",
+      "Disciplinare l'uso delle parti comuni, la ripartizione delle spese e le norme per il funzionamento del condominio"
+    ],
+    "correct": 2,
+    "explanation": "Il regolamento condominiale (art. 1138 c.c.) contiene le norme sull'uso delle cose comuni, la ripartizione delle spese, la tutela del decoro e l'amministrazione.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-030",
+    "text": "Quando si costituisce un condominio?",
+    "options": [
+      "Quando l'assemblea nomina il primo amministratore",
+      "Automaticamente quando le unita' immobiliari appartengono a proprietari diversi (almeno due)",
+      "Quando il costruttore deposita il regolamento in Comune"
+    ],
+    "correct": 1,
+    "explanation": "Il condominio si costituisce automaticamente nel momento in cui le unita' di un edificio appartengono ad almeno due proprietari distinti.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-031",
+    "text": "Quando e' obbligatorio l'amministratore condominiale?",
+    "options": [
+      "Quando i condomini sono piu' di otto",
+      "Sempre, in qualsiasi condominio",
+      "Quando i condomini sono piu' di quattro"
+    ],
+    "correct": 0,
+    "explanation": "La nomina dell'amministratore e' obbligatoria quando i condomini sono piu' di otto (art. 1129, co. 1, c.c.).",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-032",
+    "text": "Se l'unita' e' in usufrutto, chi ha diritto di voto all'assemblea?",
+    "options": [
+      "L'usufruttuario per l'ordinaria amministrazione, il nudo proprietario per la straordinaria",
+      "Solo l'usufruttuario per tutte le delibere",
+      "Il nudo proprietario per tutte le delibere"
+    ],
+    "correct": 0,
+    "explanation": "L'art. 67, co. 6, disp. att. c.c.: il diritto di voto spetta all'usufruttuario per l'ordinaria e al nudo proprietario per la straordinaria amministrazione.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-033",
+    "text": "A chi spetta l'indennizzo in caso di sopraelevazione di un condominio?",
+    "options": [
+      "A tutti gli altri condomini, in proporzione al valore delle rispettive proprieta'",
+      "Solo all'amministratore del condominio",
+      "Solo ai condomini dell'ultimo piano"
+    ],
+    "correct": 0,
+    "explanation": "L'indennita' di sopraelevazione (art. 1127 c.c.) spetta a tutti gli altri condomini, in proporzione ai millesimi.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-034",
+    "text": "Che cos'e' il supercondominio?",
+    "options": [
+      "Un condominio con regolamento particolarmente dettagliato",
+      "Un insieme di piu' edifici condominiali che condividono beni e servizi comuni",
+      "Un condominio con piu' di 100 unita'"
+    ],
+    "correct": 1,
+    "explanation": "Il supercondominio (art. 1117-bis c.c.) si ha quando piu' edifici condominiali condividono parti o servizi comuni.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-035",
+    "text": "In un condominio si intende per proprieta' esclusiva",
+    "options": [
+      "Le parti comuni dell'edificio",
+      "Il terreno su cui sorge l'edificio",
+      "Le singole unita' immobiliari appartenenti in proprieta' individuale a ciascun condomino"
+    ],
+    "correct": 2,
+    "explanation": "La proprieta' esclusiva e' l'unita' immobiliare di cui ciascun condomino e' proprietario individuale.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-036",
+    "text": "L'ammontare dell'indennizzo per sopraelevazione scaturisce da",
+    "options": [
+      "Il valore catastale diviso per il numero di condomini",
+      "Il valore attuale dell'area diviso per il numero dei piani compreso quello da edificare, in proporzione alla cubatura",
+      "Una perizia del Comune"
+    ],
+    "correct": 1,
+    "explanation": "L'indennita' si calcola dal valore venale dell'area diviso per il numero dei piani (compreso quello nuovo), rapportato alla cubatura.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-037",
+    "text": "Quanto tempo prima e con quale mezzo deve essere inviato l'avviso di convocazione dell'assemblea?",
+    "options": [
+      "Almeno 5 giorni prima, tramite raccomandata, PEC, fax o consegna a mano",
+      "Almeno 15 giorni prima, esclusivamente tramite raccomandata A/R",
+      "Almeno 10 giorni prima, con qualsiasi mezzo"
+    ],
+    "correct": 0,
+    "explanation": "L'avviso deve essere comunicato almeno 5 giorni prima, a mezzo raccomandata, PEC, fax o consegna a mano (art. 66, co. 3, disp. att. c.c.).",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-038",
+    "text": "La superficie virtuale di ogni unita' del condominio si ottiene",
+    "options": [
+      "Dividendo i millesimi totali per il numero di unita'",
+      "Dalla visura catastale",
+      "Moltiplicando la superficie reale per i coefficienti correttivi di differenziazione"
+    ],
+    "correct": 2,
+    "explanation": "La superficie virtuale si calcola moltiplicando la superficie reale per i coefficienti correttivi (destinazione, piano, orientamento, luminosita', prospetto).",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-039",
+    "text": "Un condominio e' l'insieme di",
+    "options": [
+      "Unita' immobiliari appartenenti allo stesso proprietario",
+      "Fabbricati appartenenti a un unico proprietario",
+      "Unita' di proprieta' esclusiva e parti comuni in un edificio appartenente a piu' proprietari"
+    ],
+    "correct": 2,
+    "explanation": "Il condominio e' la coesistenza di unita' di proprieta' esclusiva e parti comuni appartenenti a piu' proprietari.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-CN-040",
+    "text": "Che cos'e' un consorzio?",
+    "options": [
+      "Un'associazione di consumatori",
+      "Un ente pubblico che gestisce servizi comunali",
+      "Un'organizzazione fra piu' imprenditori per la disciplina o lo svolgimento di determinate fasi delle rispettive imprese"
+    ],
+    "correct": 2,
+    "explanation": "Il consorzio (art. 2602 c.c.) e' un contratto tra piu' imprenditori per la disciplina o lo svolgimento di determinate fasi delle rispettive imprese.",
+    "type": "quiz",
+    "area": "condominio",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-001",
+    "text": "A quanto ammonta l'imposta di registro per una prima casa non di lusso venduta da un'impresa di costruzione?",
+    "options": [
+      "2% sul valore catastale",
+      "9% sul valore catastale",
+      "200 euro in misura fissa (la cessione e' soggetta a IVA al 4%)"
+    ],
+    "correct": 2,
+    "explanation": "Se il venditore e' un'impresa costruttrice, la cessione e' soggetta a IVA (4% prima casa), quindi il registro si applica in misura fissa di 200 euro.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-002",
+    "text": "Che cosa intendiamo con il concetto di Liquidita' di un bene?",
+    "options": [
+      "La facilita' e rapidita' con cui puo' essere convertito in denaro senza significativa perdita di valore",
+      "L'importo del mutuo ottenibile sul bene",
+      "Il suo valore catastale"
+    ],
+    "correct": 0,
+    "explanation": "La liquidita' indica la velocita' con cui un bene puo' essere trasformato in denaro. Gli immobili sono beni a bassa liquidita'.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-003",
+    "text": "Chi puo' richiedere un mutuo?",
+    "options": [
+      "Solo chi possiede gia' un immobile",
+      "Solo le persone fisiche residenti in Italia",
+      "Qualsiasi persona fisica o giuridica che offra adeguate garanzie di restituzione"
+    ],
+    "correct": 2,
+    "explanation": "Il mutuo puo' essere richiesto da qualsiasi soggetto che dimostri capacita' di rimborso e offra garanzie adeguate.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-004",
+    "text": "Ci sono diversi metodi per l'estinzione del debito, in Italia si utilizza?",
+    "options": [
+      "Il metodo francese (ammortamento a rata costante)",
+      "Il metodo americano",
+      "Il metodo tedesco"
+    ],
+    "correct": 0,
+    "explanation": "In Italia il metodo piu' diffuso e' quello francese (progressivo): rate costanti con quota capitale crescente e quota interessi decrescente.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-005",
+    "text": "Dal primo gennaio 2014, per l'acquisto prima casa, l'imposta catastale dovuta e'",
+    "options": [
+      "1% sul valore catastale",
+      "50 euro in misura fissa",
+      "200 euro in misura fissa"
+    ],
+    "correct": 1,
+    "explanation": "Dal 1 gennaio 2014, per l'acquisto prima casa da privato, l'imposta catastale e' di 50 euro in misura fissa.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-006",
+    "text": "I mutui agevolati sono quelli",
+    "options": [
+      "Che beneficiano di un contributo pubblico o di tassi inferiori a quelli di mercato, con sostegno statale o regionale",
+      "Destinati esclusivamente all'acquisto di immobili commerciali",
+      "Concessi senza alcuna garanzia ipotecaria"
+    ],
+    "correct": 0,
+    "explanation": "I mutui agevolati beneficiano di contributi pubblici sotto forma di abbattimento del tasso di interesse o contributi a fondo perduto.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-007",
+    "text": "Che cos'e' il mutuo?",
+    "options": [
+      "Un contratto di locazione a lungo termine",
+      "Un contratto reale con cui il mutuante consegna una somma di denaro al mutuatario con l'obbligo di restituire altrettanto",
+      "Un contratto di assicurazione sul credito"
+    ],
+    "correct": 1,
+    "explanation": "Il mutuo (art. 1813 c.c.) e' un contratto reale con cui il mutuante consegna denaro e il mutuatario si obbliga a restituire altrettanto della stessa specie.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-008",
+    "text": "In caso di acquisto di un'abitazione, l'imposta di registro viene pagata sempre?",
+    "options": [
+      "Si', ma proporzionale o fissa a seconda che la cessione sia o meno soggetta a IVA",
+      "Si', sempre in misura proporzionale",
+      "No, solo per gli immobili di lusso"
+    ],
+    "correct": 0,
+    "explanation": "L'imposta di registro si paga sempre: in misura fissa (200 EUR) se la cessione e' soggetta a IVA; proporzionale (2% o 9%) se non soggetta a IVA.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-009",
+    "text": "La banca puo' erogare un mutuo in terza ipoteca?",
+    "options": [
+      "Si', anche in seconda o terza ipoteca, pur essendo meno frequente",
+      "Solo con l'autorizzazione della Banca d'Italia",
+      "No, le banche concedono mutui solo in prima ipoteca"
+    ],
+    "correct": 0,
+    "explanation": "E' tecnicamente possibile erogare un mutuo in secondo o terzo grado ipotecario, ma le banche lo fanno raramente per la minore garanzia.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-010",
+    "text": "La quota capitale nel piano di ammortamento con metodo francese e' costante?",
+    "options": [
+      "No, la quota capitale e' crescente e la quota interessi decrescente, mentre la rata e' costante",
+      "Si', sia quota capitale che interessi sono costanti",
+      "Si', la quota capitale e' costante"
+    ],
+    "correct": 0,
+    "explanation": "Nel metodo francese la rata e' costante ma la quota capitale cresce nel tempo e la quota interessi decresce.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-011",
+    "text": "Nel piano di ammortamento a rata costante (metodo francese), la quota capitale e' costante?",
+    "options": [
+      "No, la quota capitale e' crescente nel tempo",
+      "Si', e' sempre uguale",
+      "La quota capitale decresce nel tempo"
+    ],
+    "correct": 0,
+    "explanation": "Nel metodo francese la rata e' costante ma la quota capitale e' crescente: all'inizio si pagano piu' interessi, col tempo la proporzione si inverte.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-012",
+    "text": "Per l'acquisto di immobile abitativo da impresa costruttrice (prima casa), le imposte dovute sono",
+    "options": [
+      "IVA 4% + registro 200 + ipotecaria 200 + catastale 200",
+      "Registro 2% + ipotecaria 50 + catastale 50",
+      "IVA 10% + registro 200 + ipotecaria 200 + catastale 200"
+    ],
+    "correct": 0,
+    "explanation": "L'acquisto prima casa da impresa costruttrice: IVA al 4% + registro, ipotecaria e catastale in misura fissa di 200 EUR ciascuna.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-013",
+    "text": "Per fido bancario si intende",
+    "options": [
+      "Una garanzia assicurativa sul deposito bancario",
+      "Un tipo di mutuo a tasso zero",
+      "L'importo massimo di credito che la banca concede a un cliente"
+    ],
+    "correct": 2,
+    "explanation": "Il fido bancario e' l'importo massimo di credito che la banca mette a disposizione di un cliente.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-014",
+    "text": "Un privato che acquista una prima casa di lusso ha diritto alle agevolazioni fiscali?",
+    "options": [
+      "No, le abitazioni di lusso (A/1, A/8, A/9) sono escluse dalle agevolazioni prima casa",
+      "Si', tutte le prime case godono delle agevolazioni",
+      "Si', ma con aliquota ridotta al 10%"
+    ],
+    "correct": 0,
+    "explanation": "Le agevolazioni prima casa non si applicano agli immobili classificati A/1, A/8 e A/9.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-015",
+    "text": "Chi e' il mutuante?",
+    "options": [
+      "Chi concede il prestito (la banca o il soggetto finanziatore)",
+      "Chi riceve il prestito",
+      "Il notaio che stipula l'atto"
+    ],
+    "correct": 0,
+    "explanation": "Il mutuante e' chi concede il mutuo consegnando la somma al mutuatario. Nel mutuo ipotecario e' tipicamente la banca.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-016",
+    "text": "In caso di morte dell'intestatario di un mutuo con polizza vita, il debito residuo deve essere pagato dagli eredi?",
+    "options": [
+      "No, la polizza vita copre il debito residuo",
+      "Si', gli eredi devono sempre pagare",
+      "Solo se hanno accettato l'eredita' con beneficio d'inventario"
+    ],
+    "correct": 0,
+    "explanation": "Se il mutuo e' coperto da polizza vita, al decesso l'assicurazione estingue il debito residuo e gli eredi non pagano le rate residue.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-017",
+    "text": "Se su un immobile grava un mutuo ipotecario, come si determina il suo valore?",
+    "options": [
+      "E' uguale al debito residuo del mutuo",
+      "Il mutuo non influisce sul valore dell'immobile",
+      "Sottraendo dal valore di mercato il debito residuo del mutuo"
+    ],
+    "correct": 2,
+    "explanation": "Il valore netto dell'immobile gravato da mutuo si determina sottraendo dal valore di mercato il debito residuo.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-018",
+    "text": "Per la stipula di un mutuo e' necessario il notaio?",
+    "options": [
+      "Solo per mutui superiori a 100.000 euro",
+      "No, basta un contratto privato",
+      "Si', il mutuo ipotecario richiede l'atto pubblico notarile per l'iscrizione ipotecaria"
+    ],
+    "correct": 2,
+    "explanation": "Il mutuo ipotecario richiede l'atto pubblico notarile perche' l'iscrizione dell'ipoteca e' possibile solo con atto pubblico.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-MU-019",
+    "text": "Un mutuo puo' essere estinto parzialmente?",
+    "options": [
+      "No, solo integralmente",
+      "Si', si puo' effettuare un'estinzione parziale anticipata riducendo il debito residuo",
+      "Solo pagando una penale del 5%"
+    ],
+    "correct": 1,
+    "explanation": "Il mutuatario puo' estinguere parzialmente il mutuo. Dal 2007 (L. Bersani) l'estinzione anticipata dei mutui prima casa non prevede penali.",
+    "type": "quiz",
+    "area": "fiscalita",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-UP-001",
+    "text": "A chi vanno versate le imposte di registro per i contratti di Locazione?",
+    "options": [
+      "Al notaio che ha redatto il contratto",
+      "All'Agenzia delle Entrate",
+      "Al Comune dove si trova l'immobile"
+    ],
+    "correct": 1,
+    "explanation": "Le imposte di registro per i contratti di locazione vanno versate all'Agenzia delle Entrate.",
+    "type": "quiz",
+    "area": "diritto-civile",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-UP-002",
+    "text": "Da parte dell'organo competente, entro quale termine deve essere eseguita la trascrizione?",
+    "options": [
+      "Entro 60 giorni dalla richiesta",
+      "Entro 30 giorni dalla presentazione della nota",
+      "Nel piu' breve tempo possibile e comunque entro il giorno successivo alla presentazione del titolo"
+    ],
+    "correct": 2,
+    "explanation": "Il conservatore deve eseguire la trascrizione nel piu' breve tempo possibile dalla presentazione del titolo e della nota (art. 2678 c.c.).",
+    "type": "quiz",
+    "area": "diritto-civile",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-UP-003",
+    "text": "Dove viene trascritto un atto di compravendita?",
+    "options": [
+      "Al Catasto",
+      "Presso l'Ufficio di Pubblicita' Immobiliare (ex Conservatoria dei Registri Immobiliari)",
+      "Al Registro delle Imprese"
+    ],
+    "correct": 1,
+    "explanation": "Gli atti di compravendita immobiliare vengono trascritti presso l'Ufficio di Pubblicita' Immobiliare (Conservatoria).",
+    "type": "quiz",
+    "area": "diritto-civile",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-UP-004",
+    "text": "I contratti di locazione di durata superiore ai nove anni devono essere trascritti?",
+    "options": [
+      "No, la trascrizione non e' necessaria per le locazioni",
+      "Solo se il canone supera una determinata soglia",
+      "Si', i contratti di locazione ultranovennali devono essere trascritti nei registri immobiliari"
+    ],
+    "correct": 2,
+    "explanation": "I contratti di locazione ultranovennali sono soggetti a trascrizione (art. 2643, n. 8, c.c.) per essere opponibili ai terzi.",
+    "type": "quiz",
+    "area": "diritto-civile",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-UP-005",
+    "text": "Con quale atto puo' essere ottenuta la cancellazione dell'ipoteca volontaria dopo il 03/04/2007?",
+    "options": [
+      "Con comunicazione della banca alla Conservatoria (cancellazione semplificata) oppure con atto notarile",
+      "Solo con sentenza del giudice",
+      "Solo con atto notarile di assenso alla cancellazione"
+    ],
+    "correct": 0,
+    "explanation": "Dal 2007 (L. Bersani), la cancellazione dell'ipoteca su mutui estinti avviene automaticamente su comunicazione della banca, senza atto notarile.",
+    "type": "quiz",
+    "area": "diritto-civile",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-UP-006",
+    "text": "In che luogo si rileva la proprieta' di un immobile?",
+    "options": [
+      "All'Agenzia delle Entrate",
+      "Al Catasto",
+      "Presso l'Ufficio di Pubblicita' Immobiliare (ex Conservatoria dei Registri Immobiliari)"
+    ],
+    "correct": 2,
+    "explanation": "La titolarita' dei diritti reali si rileva presso l'Ufficio di Pubblicita' Immobiliare, dove sono trascritti atti di acquisto, ipoteche e vincoli.",
+    "type": "quiz",
+    "area": "diritto-civile",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-UP-007",
+    "text": "La trascrizione e' una forma di",
+    "options": [
+      "Pubblicita' legale dichiarativa che rende opponibili ai terzi gli atti relativi a beni immobili",
+      "Registrazione fiscale degli atti",
+      "Tassazione degli atti immobiliari"
+    ],
+    "correct": 0,
+    "explanation": "La trascrizione e' una forma di pubblicita' legale dichiarativa: rende l'atto opponibile ai terzi risolvendo conflitti tra piu' aventi causa.",
+    "type": "quiz",
+    "area": "diritto-civile",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-UP-008",
+    "text": "Per effettuare una ispezione all'UPT, e' necessario",
+    "options": [
+      "Un'autorizzazione del giudice",
+      "Presentare una richiesta con i dati identificativi; le ispezioni sono pubbliche",
+      "Una delega notarile del proprietario dell'immobile"
+    ],
+    "correct": 1,
+    "explanation": "I registri immobiliari sono pubblici: chiunque puo' richiedere un'ispezione presentando i dati identificativi del soggetto o dell'immobile.",
+    "type": "quiz",
+    "area": "diritto-civile",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-UP-009",
+    "text": "Se da una visura ipotecaria si rileva un pignoramento, l'immobile puo' essere venduto?",
+    "options": [
+      "No, la vendita e' vietata per legge",
+      "La vendita e' possibile ma inefficace nei confronti del creditore pignorante; l'acquirente rischia di perdere il bene",
+      "Si', il pignoramento non ha alcun effetto sulla vendibilita'"
+    ],
+    "correct": 1,
+    "explanation": "L'immobile pignorato puo' essere alienato ma la vendita e' inefficace verso il creditore pignorante (art. 2913 c.c.).",
+    "type": "quiz",
+    "area": "diritto-civile",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-UP-010",
+    "text": "A seconda delle fonti, l'ipoteca si distingue in",
+    "options": [
+      "Ipoteca legale, ipoteca giudiziale e ipoteca volontaria",
+      "Ipoteca principale e ipoteca accessoria",
+      "Ipoteca ordinaria e ipoteca straordinaria"
+    ],
+    "correct": 0,
+    "explanation": "L'ipoteca si distingue in: legale (prevista dalla legge), giudiziale (da sentenza) e volontaria (concessa con atto notarile).",
+    "type": "quiz",
+    "area": "diritto-civile",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-UP-011",
+    "text": "In quali casi e' obbligatoria la trascrizione dei contratti preliminari?",
+    "options": [
+      "E' sempre obbligatoria",
+      "Solo per preliminari di valore superiore a 250.000 euro",
+      "Non e' obbligatoria ma facoltativa; e' consigliata a tutela dell'acquirente"
+    ],
+    "correct": 2,
+    "explanation": "La trascrizione del preliminare (art. 2645-bis c.c.) e' facoltativa ma consigliata: produce un effetto prenotativo a tutela dell'acquirente.",
+    "type": "quiz",
+    "area": "diritto-civile",
+    "source": "database-scritte"
+  },
+  {
+    "id": "SC-UP-012",
+    "text": "La trascrizione puo' essere soggetta a prescrizione o decadenza?",
+    "options": [
+      "Si', decade dopo 5 anni",
+      "No, la trascrizione non e' soggetta a prescrizione ne' a decadenza; l'iscrizione ipotecaria pero' ha efficacia ventennale",
+      "Si', si prescrive in 10 anni"
+    ],
+    "correct": 1,
+    "explanation": "La trascrizione non e' soggetta a prescrizione ne' decadenza. L'iscrizione ipotecaria ha efficacia ventennale e va rinnovata (art. 2847 c.c.).",
+    "type": "quiz",
+    "area": "diritto-civile",
+    "source": "database-scritte"
+  }
+]

@@ -1,0 +1,2956 @@
+[
+  {
+    "id": "SC-CA-001",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "A quale tipo di immobile corrisponde, nel catasto fabbricati, la categoria A/2?",
+    "options": [
+      "Abitazione di tipo civile",
+      "Abitazione di tipo signorile",
+      "Abitazione di tipo economico"
+    ],
+    "correct": 0,
+    "explanation": "La categoria A/2 identifica le abitazioni di tipo civile. A/1 e' signorile, A/3 e' economico."
+  },
+  {
+    "id": "SC-CA-002",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Ai fini della determinazione della consistenza catastale, come viene considerata la cantina?",
+    "options": [
+      "Come un vano utile principale",
+      "Come un vano accessorio indiretto (complementare)",
+      "Come un vano accessorio diretto"
+    ],
+    "correct": 1,
+    "explanation": "La cantina e' un vano accessorio indiretto (complementare) perche' non comunica direttamente con i vani principali."
+  },
+  {
+    "id": "SC-CA-003",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Cosa identifica, al Catasto dei fabbricati, la categoria F/5?",
+    "options": [
+      "Lastrico solare",
+      "Unita' in corso di costruzione",
+      "Unita' collabente"
+    ],
+    "correct": 0,
+    "explanation": "La categoria F/5 identifica il lastrico solare. F/2 e' l'unita' collabente e F/3 e' l'unita' in corso di costruzione."
+  },
+  {
+    "id": "SC-CA-004",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Al Catasto dei terreni una mutazione soggettiva comporta:",
+    "options": [
+      "Il cambio di intestazione della particella",
+      "La modifica dei confini della particella",
+      "La variazione della qualita' di coltura del terreno"
+    ],
+    "correct": 0,
+    "explanation": "Una mutazione soggettiva riguarda il cambio di titolarita' (intestazione) della particella, ad esempio per compravendita o successione."
+  },
+  {
+    "id": "SC-CA-005",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Al Catasto terreni le classi di produttivita' di una particella sono:",
+    "options": [
+      "Variabili da comune a comune in funzione della produttivita' dei terreni",
+      "Uguali per tutti i comuni italiani",
+      "Stabilite a livello regionale"
+    ],
+    "correct": 0,
+    "explanation": "Le classi di produttivita' variano da comune a comune perche' dipendono dalle condizioni locali dei terreni."
+  },
+  {
+    "id": "SC-CA-006",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Al Catasto, attualmente, l'unita' di misura degli immobili classificati nel gruppo B e' definita dal:",
+    "options": [
+      "Vano catastale",
+      "Metro cubo",
+      "Metro quadrato"
+    ],
+    "correct": 1,
+    "explanation": "La consistenza degli immobili del gruppo B (edifici collettivi) e' espressa in metri cubi."
+  },
+  {
+    "id": "SC-CA-007",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Attualmente, l'operazione di classamento, da chi viene effettuata?",
+    "options": [
+      "Dal tecnico professionista che presenta la dichiarazione DOCFA",
+      "Esclusivamente dall'Agenzia delle Entrate",
+      "Dal proprietario dell'immobile"
+    ],
+    "correct": 0,
+    "explanation": "Il classamento viene proposto dal tecnico professionista tramite la procedura DOCFA. L'Agenzia delle Entrate puo' poi verificarlo."
+  },
+  {
+    "id": "SC-CA-008",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che cosa si intende per classamento catastale?",
+    "options": [
+      "La suddivisione del territorio in fogli di mappa",
+      "Il calcolo del valore di mercato dell'immobile",
+      "L'attribuzione della categoria e della classe ad ogni unita' immobiliare"
+    ],
+    "correct": 2,
+    "explanation": "Il classamento e' l'operazione estimativa con cui si attribuisce a ciascuna unita' immobiliare la categoria e la classe che le competono."
+  },
+  {
+    "id": "SC-CA-009",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che cosa e' l'unita' immobiliare urbana?",
+    "options": [
+      "Una porzione di fabbricato o un fabbricato intero che ha autonomia funzionale e reddituale",
+      "Una particella di terreno su cui sorge un edificio",
+      "Un intero fabbricato censito al catasto"
+    ],
+    "correct": 0,
+    "explanation": "L'unita' immobiliare urbana e' ogni porzione di fabbricato, o un fabbricato intero, che presenta autonomia funzionale e reddituale."
+  },
+  {
+    "id": "SC-CA-010",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Chi e' tenuto a pagare le imposte relative al reddito agrario nel caso di fondo affittato?",
+    "options": [
+      "L'affittuario che coltiva il fondo",
+      "Il proprietario del fondo",
+      "L'Agenzia delle Entrate"
+    ],
+    "correct": 0,
+    "explanation": "Il reddito agrario e' imputato a chi effettivamente coltiva il terreno, quindi in caso di affitto spetta all'affittuario."
+  },
+  {
+    "id": "SC-CA-011",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Come si distinguono i fabbricati dal punto di vista catastale e fiscale?",
+    "options": [
+      "In base alla superficie e al numero di piani",
+      "In gruppi e categorie in base alla destinazione d'uso",
+      "In base al valore di mercato e alla rendita"
+    ],
+    "correct": 1,
+    "explanation": "I fabbricati si distinguono in gruppi (A, B, C, D, E, F) e categorie in base alla loro destinazione d'uso."
+  },
+  {
+    "id": "SC-CA-012",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Cosa contiene una particella edilizia?",
+    "options": [
+      "Solo aree inedificate",
+      "Una o piu' unita' immobiliari urbane",
+      "Un singolo appartamento"
+    ],
+    "correct": 1,
+    "explanation": "Una particella edilizia puo' contenere una o piu' unita' immobiliari urbane, identificate ciascuna da un subalterno."
+  },
+  {
+    "id": "SC-CA-013",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Cosa rappresenta la tariffa catastale?",
+    "options": [
+      "Il valore di mercato unitario dell'immobile",
+      "Il reddito unitario attribuito per ogni unita' di consistenza, per categoria e classe",
+      "L'imposta annuale dovuta per l'immobile"
+    ],
+    "correct": 1,
+    "explanation": "La tariffa catastale e' il reddito ordinario per unita' di consistenza (vano, mq o mc), stabilito per ogni categoria e classe in ciascun comune."
+  },
+  {
+    "id": "SC-CA-014",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Cosa si intende per Quadro di Unione?",
+    "options": [
+      "La rappresentazione grafica dell'insieme dei fogli di mappa di un comune",
+      "Il registro delle volture catastali",
+      "L'elenco di tutti i proprietari di un comune"
+    ],
+    "correct": 0,
+    "explanation": "Il Quadro di Unione e' la mappa d'insieme che mostra come sono disposti e numerati i fogli di mappa nel territorio del comune."
+  },
+  {
+    "id": "SC-CA-015",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Da un punto di vista catastale, chi esegue il frazionamento di una particella?",
+    "options": [
+      "L'Agenzia delle Entrate d'ufficio",
+      "Un tecnico abilitato (geometra, ingegnere, architetto)",
+      "Il notaio rogante"
+    ],
+    "correct": 1,
+    "explanation": "Il frazionamento viene eseguito da un tecnico abilitato iscritto all'albo, che predispone il tipo di frazionamento."
+  },
+  {
+    "id": "SC-CA-016",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Gli atti geometrici quali le planimetrie delle unita' immobiliari urbane, da chi possono essere richieste?",
+    "options": [
+      "Da chiunque ne faccia richiesta",
+      "Solo dal notaio incaricato della compravendita",
+      "Solo dal proprietario o da un suo delegato"
+    ],
+    "correct": 2,
+    "explanation": "Le planimetrie catastali sono accessibili solo dal proprietario, da un suo delegato o da soggetti autorizzati dalla legge, a tutela della privacy."
+  },
+  {
+    "id": "SC-CA-017",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che cos'e' il Catasto dei fabbricati?",
+    "options": [
+      "L'inventario di tutti i fabbricati esistenti sul territorio nazionale con i relativi dati tecnici e reddituali",
+      "Un archivio delle pratiche edilizie rilasciate dai Comuni",
+      "Un registro che contiene solo i dati di proprieta' degli immobili"
+    ],
+    "correct": 0,
+    "explanation": "Il Catasto dei fabbricati e' l'inventario generale dei fabbricati sul territorio nazionale, con dati identificativi, di classamento, rendita e intestatari."
+  },
+  {
+    "id": "SC-CA-018",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Il DOCFA cartaceo da chi deve essere firmato?",
+    "options": [
+      "Solo dal tecnico abilitato",
+      "Solo dal proprietario dell'immobile",
+      "Dal tecnico presentatore e dal dichiarante (proprietario)"
+    ],
+    "correct": 2,
+    "explanation": "Il DOCFA cartaceo deve essere firmato sia dal tecnico professionista che lo ha redatto sia dal dichiarante (proprietario o avente titolo)."
+  },
+  {
+    "id": "SC-CA-019",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che cosa rappresenta il reddito agrario?",
+    "options": [
+      "Il valore di mercato del terreno agricolo",
+      "Il reddito derivante dall'esercizio dell'attivita' agricola sul fondo",
+      "Il reddito derivante dal possesso del terreno (rendita fondiaria)"
+    ],
+    "correct": 1,
+    "explanation": "Il reddito agrario rappresenta il reddito medio ordinario derivante dall'attivita' agricola esercitata sul fondo, spettante a chi lo coltiva."
+  },
+  {
+    "id": "SC-CA-020",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Il termine 'lustrazione', in catasto, che operazione individua?",
+    "options": [
+      "La registrazione di un nuovo proprietario",
+      "La verifica e il sopralluogo per il classamento degli immobili",
+      "La cancellazione di una particella dalla mappa"
+    ],
+    "correct": 1,
+    "explanation": "La lustrazione e' l'operazione di sopralluogo e verifica sul posto effettuata per determinare il corretto classamento degli immobili."
+  },
+  {
+    "id": "SC-CA-021",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Il valore catastale per la categoria A/10 si ricava moltiplicando la rendita catastale vigente per quali valori?",
+    "options": [
+      "Rendita x 1,05 x 120",
+      "Rendita x 1,05 x 110",
+      "Rendita x 1,05 x 60"
+    ],
+    "correct": 2,
+    "explanation": "Per la categoria A/10 (uffici e studi privati) il moltiplicatore e' 60. La rendita si rivaluta del 5% (x 1,05) e si moltiplica per 60."
+  },
+  {
+    "id": "SC-CA-022",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "In che cosa consiste la Conservazione del Catasto?",
+    "options": [
+      "Nella pubblicazione dei dati catastali ai fini della trasparenza",
+      "Nell'aggiornamento continuo dei dati catastali per riflettere la situazione reale",
+      "Nella fase iniziale di censimento di tutti gli immobili"
+    ],
+    "correct": 1,
+    "explanation": "La Conservazione e' la quarta fase del Catasto: l'aggiornamento continuo tramite volture, variazioni e nuovi accatastamenti."
+  },
+  {
+    "id": "SC-CA-023",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "In un elaborato planimetrico cosa vengono indicati?",
+    "options": [
+      "Le parti comuni e le unita' immobiliari con i relativi subalterni del fabbricato",
+      "I confini comunali e le zone urbanistiche",
+      "Le rendite catastali di ogni unita' immobiliare"
+    ],
+    "correct": 0,
+    "explanation": "L'elaborato planimetrico indica la suddivisione del fabbricato nelle singole unita' immobiliari (subalterni) e le parti comuni."
+  },
+  {
+    "id": "SC-CA-024",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Di norma, in che ordine procede l'attribuzione dei numeri di subalterno in un elaborato planimetrico?",
+    "options": [
+      "In ordine alfabetico per cognome del proprietario",
+      "In ordine casuale stabilito dal tecnico",
+      "Dal basso verso l'alto e da sinistra verso destra"
+    ],
+    "correct": 2,
+    "explanation": "I subalterni si attribuiscono procedendo dal piano piu' basso a quello piu' alto e, a parita' di piano, da sinistra verso destra."
+  },
+  {
+    "id": "SC-CA-025",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che cos'e' la certificazione ipotecaria?",
+    "options": [
+      "Un documento che attesta la rendita catastale di un immobile",
+      "Un documento che certifica la situazione giuridica di un immobile relativamente a trascrizioni, iscrizioni e annotazioni",
+      "Un certificato che attesta la categoria catastale dell'immobile"
+    ],
+    "correct": 1,
+    "explanation": "La certificazione ipotecaria certifica la situazione giuridica dell'immobile (proprieta', ipoteche, vincoli) presso la Conservatoria."
+  },
+  {
+    "id": "SC-CA-026",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "La consistenza catastale degli immobili del gruppo B e' espressa in:",
+    "options": [
+      "Vani",
+      "Metri cubi",
+      "Metri quadrati"
+    ],
+    "correct": 1,
+    "explanation": "Gli immobili del gruppo B (edifici collettivi come scuole, ospedali, caserme) hanno la consistenza espressa in metri cubi."
+  },
+  {
+    "id": "SC-CA-027",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Come si ottiene la rendita catastale di un'unita' immobiliare a destinazione speciale?",
+    "options": [
+      "Mediante stima diretta dell'immobile",
+      "Moltiplicando la tariffa per la consistenza",
+      "Applicando un coefficiente al valore di mercato"
+    ],
+    "correct": 0,
+    "explanation": "Per le unita' a destinazione speciale (gruppo D) e particolare (gruppo E) la rendita e' determinata con stima diretta."
+  },
+  {
+    "id": "SC-CA-028",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "La voltura catastale cosa evidenzia?",
+    "options": [
+      "Un passaggio di titolarita' dell'immobile (cambio di proprietario)",
+      "Una variazione dello stato fisico dell'immobile",
+      "Un cambio di destinazione d'uso dell'immobile"
+    ],
+    "correct": 0,
+    "explanation": "La voltura catastale registra il cambio di titolarita' (mutazione soggettiva) conseguente a compravendita, successione, donazione."
+  },
+  {
+    "id": "SC-CA-029",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Le mutazioni oggettive si comunicano al catasto tramite una denuncia di:",
+    "options": [
+      "Variazione (pratica DOCFA)",
+      "Frazionamento",
+      "Voltura"
+    ],
+    "correct": 0,
+    "explanation": "Le mutazioni oggettive (modifiche fisiche o di destinazione dell'immobile) si comunicano tramite denuncia di variazione con procedura DOCFA."
+  },
+  {
+    "id": "SC-CA-030",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Le planimetrie delle unita' immobiliari devono contenere:",
+    "options": [
+      "Il valore di mercato e la rendita catastale",
+      "Solo la pianta dell'immobile con le misure",
+      "La rappresentazione grafica con destinazione d'uso dei vani, altezze, orientamento e confini"
+    ],
+    "correct": 2,
+    "explanation": "Le planimetrie devono riportare la pianta con destinazione dei vani, altezze interne, orientamento, dati metrici e confini."
+  },
+  {
+    "id": "SC-CA-031",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che categoria sono le unita' immobiliari del gruppo F?",
+    "options": [
+      "Categorie fittizie, senza rendita catastale",
+      "Categorie per immobili di interesse pubblico",
+      "Categorie a destinazione speciale con rendita stimata direttamente"
+    ],
+    "correct": 0,
+    "explanation": "Il gruppo F comprende le categorie fittizie (lastrici solari, unita' collabenti, in costruzione, ecc.) che non hanno rendita catastale."
+  },
+  {
+    "id": "SC-CA-032",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Negli atti del catasto dei fabbricati ogni unita' immobiliare viene identificata dal numero del Comune di ubicazione e dal:",
+    "options": [
+      "Solo il foglio e la particella",
+      "Numero civico e piano",
+      "Foglio, particella e subalterno"
+    ],
+    "correct": 2,
+    "explanation": "L'identificativo catastale completo e' composto da: Comune, Foglio, Particella (mappale) e Subalterno."
+  },
+  {
+    "id": "SC-CA-033",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Nel Catasto dei fabbricati la classe rappresenta:",
+    "options": [
+      "La destinazione d'uso dell'immobile",
+      "La superficie dell'unita' immobiliare",
+      "Il livello di reddito all'interno di una stessa categoria"
+    ],
+    "correct": 2,
+    "explanation": "La classe indica il livello di reddito ordinario dell'immobile all'interno della stessa categoria."
+  },
+  {
+    "id": "SC-CA-034",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Nel Catasto fabbricati l'attribuzione catastale dell'immobile in categoria A/11 identifica:",
+    "options": [
+      "Abitazioni di tipo rurale",
+      "Abitazioni o alloggi tipici dei luoghi (trulli, baite, rifugi)",
+      "Uffici e studi privati"
+    ],
+    "correct": 1,
+    "explanation": "La categoria A/11 identifica le abitazioni o alloggi tipici dei luoghi, come trulli, baite, rifugi di montagna, sassi e simili."
+  },
+  {
+    "id": "SC-CA-035",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Nel Catasto fabbricati la categoria B/1 corrisponde a:",
+    "options": [
+      "Scuole e laboratori scientifici",
+      "Case di cura e ospedali senza scopo di lucro",
+      "Collegi, convitti, caserme, conventi, seminari, ricoveri"
+    ],
+    "correct": 2,
+    "explanation": "La categoria B/1 comprende collegi, convitti, educandati, ricoveri, orfanotrofi, ospizi, conventi, seminari e caserme."
+  },
+  {
+    "id": "SC-CA-036",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Nel Catasto terreni la classe relativa alla coltura catastale del terreno rappresenta:",
+    "options": [
+      "Il tipo di coltivazione praticata",
+      "Il grado di produttivita' del terreno all'interno della stessa qualita' di coltura",
+      "La superficie della particella"
+    ],
+    "correct": 1,
+    "explanation": "La classe esprime il grado di produttivita' del terreno nell'ambito della stessa qualita' di coltura."
+  },
+  {
+    "id": "SC-CA-037",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Nella visura per immobili il subalterno catastale rappresenta:",
+    "options": [
+      "L'identificativo della singola unita' immobiliare all'interno della particella",
+      "Il numero del foglio di mappa",
+      "Il codice del comune catastale"
+    ],
+    "correct": 0,
+    "explanation": "Il subalterno identifica la singola unita' immobiliare all'interno di una particella che puo' contenere piu' unita'."
+  },
+  {
+    "id": "SC-CA-038",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Di quale reddito si deve tener conto per determinare il valore catastale di un terreno agricolo?",
+    "options": [
+      "Del reddito dominicale",
+      "Del reddito agrario",
+      "Del reddito complessivo (dominicale + agrario)"
+    ],
+    "correct": 0,
+    "explanation": "Per il valore catastale dei terreni agricoli si usa il reddito dominicale, rivalutato del 25% e moltiplicato per il coefficiente."
+  },
+  {
+    "id": "SC-CA-039",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Per la compravendita di quale immobile occorre il certificato di destinazione urbanistica?",
+    "options": [
+      "Per i terreni",
+      "Per qualsiasi fabbricato residenziale",
+      "Per tutti gli immobili senza eccezione"
+    ],
+    "correct": 0,
+    "explanation": "Il certificato di destinazione urbanistica (CDU) e' obbligatorio per la compravendita di terreni."
+  },
+  {
+    "id": "SC-CA-040",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Quale livello di reddito rappresenta, nel catasto dei fabbricati, la classe?",
+    "options": [
+      "Il reddito effettivo dichiarato dal proprietario",
+      "Il livello di reddito ordinario all'interno della stessa categoria",
+      "Il reddito massimo ottenibile dall'immobile"
+    ],
+    "correct": 1,
+    "explanation": "La classe esprime il livello di reddito ordinario dell'unita' immobiliare nell'ambito della stessa categoria."
+  },
+  {
+    "id": "SC-CA-041",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Quante possono essere al catasto fabbricati le classi di un'unita' immobiliare?",
+    "options": [
+      "Sempre 5 per ogni categoria",
+      "Sempre 10 per ogni categoria",
+      "Un numero variabile, diverso per ogni categoria e per ogni comune"
+    ],
+    "correct": 2,
+    "explanation": "Il numero di classi varia da categoria a categoria e da comune a comune, in base alle condizioni locali del mercato immobiliare."
+  },
+  {
+    "id": "SC-CA-042",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Qual e' lo scopo fondamentale e istituzionale del catasto?",
+    "options": [
+      "Accertare le proprieta' immobiliari e i relativi redditi ai fini fiscali",
+      "Garantire la prova legale della proprieta' immobiliare",
+      "Regolare le compravendite immobiliari sul territorio"
+    ],
+    "correct": 0,
+    "explanation": "Lo scopo fondamentale del Catasto e' fiscale: censire tutti i beni immobili e determinare le rendite come base imponibile per le imposte."
+  },
+  {
+    "id": "SC-CA-043",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Se c'e' una contestazione sui confini possiamo fare riferimento alla mappa catastale?",
+    "options": [
+      "Si', la mappa catastale ha valore probatorio assoluto sui confini",
+      "Si', ma solo come elemento sussidiario di prova, poiche' il catasto non e' probatorio",
+      "No, la mappa catastale non puo' mai essere usata come riferimento"
+    ],
+    "correct": 1,
+    "explanation": "La mappa catastale puo' essere usata come elemento sussidiario di prova, ma non ha valore probatorio assoluto perche' il Catasto italiano non e' probatorio."
+  },
+  {
+    "id": "SC-CA-044",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Se un fondo e' affittato, chi e' tenuto a pagare le imposte relative al reddito dominicale?",
+    "options": [
+      "Il proprietario del fondo",
+      "Il Comune dove e' situato il fondo",
+      "L'affittuario del fondo"
+    ],
+    "correct": 0,
+    "explanation": "Il reddito dominicale e' imputato al proprietario del fondo, anche se il terreno e' concesso in affitto."
+  },
+  {
+    "id": "SC-CA-045",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Sui fogli di mappa del Catasto la linea continua indica:",
+    "options": [
+      "I corsi d'acqua e le strade",
+      "I confini delle particelle catastali",
+      "I confini comunali"
+    ],
+    "correct": 1,
+    "explanation": "Sui fogli di mappa la linea continua rappresenta i confini delle particelle catastali."
+  },
+  {
+    "id": "SC-CA-046",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Come viene considerato un box ai fini dell'accatastamento?",
+    "options": [
+      "Categoria A/6 (abitazione rurale)",
+      "Categoria C/2 (magazzini e depositi)",
+      "Categoria C/6 (rimesse e autorimesse)"
+    ],
+    "correct": 2,
+    "explanation": "Un box o autorimessa viene accatastato nella categoria C/6 (stalle, scuderie, rimesse e autorimesse)."
+  },
+  {
+    "id": "SC-CA-047",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Un frazionamento di un terreno quante particelle puo' generare?",
+    "options": [
+      "Due o piu' particelle, senza limite massimo",
+      "Massimo cinque particelle",
+      "Massimo due particelle"
+    ],
+    "correct": 0,
+    "explanation": "Il frazionamento puo' generare due o piu' particelle senza un limite massimo prefissato."
+  },
+  {
+    "id": "SC-CA-048",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Una palestra e' accatastata alla categoria:",
+    "options": [
+      "C/4 se senza fini di lucro, D/6 se con fini di lucro",
+      "Sempre C/4 indipendentemente dallo scopo",
+      "Sempre D/6 indipendentemente dallo scopo"
+    ],
+    "correct": 0,
+    "explanation": "Le palestre sono in categoria C/4 se senza fini di lucro, in D/6 se con fini di lucro."
+  },
+  {
+    "id": "SC-CA-049",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Quali dati fornisce una visura attuale catastale per immobile?",
+    "options": [
+      "Solo il valore di mercato e la rendita catastale",
+      "Dati identificativi, di classamento (categoria, classe, consistenza, rendita) e intestatari attuali",
+      "Solo i dati identificativi (foglio, particella, subalterno)"
+    ],
+    "correct": 1,
+    "explanation": "La visura attuale fornisce i dati identificativi, i dati di classamento e gli intestatari con quote e diritti."
+  },
+  {
+    "id": "SC-CA-050",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Quante possono essere al Catasto fabbricati le classi di un'unita' immobiliare?",
+    "options": [
+      "Un numero fisso di 3 classi per ogni categoria",
+      "Un numero fisso di 5 classi per ogni categoria",
+      "Un numero variabile che dipende dalla categoria e dal comune"
+    ],
+    "correct": 2,
+    "explanation": "Il numero di classi e' variabile: dipende dalla categoria catastale e dal singolo comune."
+  },
+  {
+    "id": "SC-CA-051",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che cos'e' l'unita' immobiliare urbana?",
+    "options": [
+      "Un terreno edificabile all'interno del centro urbano",
+      "Ogni porzione di fabbricato o fabbricato intero con autonomia funzionale e reddituale",
+      "Un intero edificio composto da piu' appartamenti"
+    ],
+    "correct": 1,
+    "explanation": "L'unita' immobiliare urbana e' ogni parte di fabbricato, o fabbricato intero, dotata di autonomia funzionale e capacita' reddituale propria."
+  },
+  {
+    "id": "SC-CA-052",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che cos'e' la voltura catastale?",
+    "options": [
+      "L'atto con cui si aggiornano i dati di intestazione per un passaggio di proprieta'",
+      "La richiesta di rettifica della rendita catastale",
+      "La variazione delle caratteristiche fisiche di un immobile al catasto"
+    ],
+    "correct": 0,
+    "explanation": "La voltura catastale registra il cambio di intestazione (mutazione soggettiva) dovuto a compravendita, successione, donazione o altro."
+  },
+  {
+    "id": "SC-CA-053",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Come avviene l'aggiornamento dei dati della Conservatoria?",
+    "options": [
+      "Automaticamente ogni anno dall'Agenzia delle Entrate",
+      "Tramite la presentazione di note di trascrizione, iscrizione e annotazione",
+      "Su richiesta del proprietario con semplice domanda scritta"
+    ],
+    "correct": 1,
+    "explanation": "I dati della Conservatoria si aggiornano mediante note di trascrizione (atti traslativi), iscrizione (ipoteche) e annotazione (modifiche/cancellazioni)."
+  },
+  {
+    "id": "SC-CA-054",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Come si quantifica la consistenza del bagno senza aerazione diretta in un appartamento?",
+    "options": [
+      "Come un terzo di vano",
+      "Come un vano utile",
+      "Come mezzo vano"
+    ],
+    "correct": 0,
+    "explanation": "Il bagno senza aerazione diretta (cieco) viene generalmente computato come un terzo di vano ai fini della consistenza catastale."
+  },
+  {
+    "id": "SC-CA-055",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Come viene considerato il bagno ai fini della determinazione della consistenza catastale?",
+    "options": [
+      "Come un vano principale",
+      "Come un vano accessorio diretto",
+      "Come un vano accessorio indiretto"
+    ],
+    "correct": 1,
+    "explanation": "Il bagno e' un vano accessorio diretto perche' e' collegato direttamente ai vani principali e ne integra la funzione."
+  },
+  {
+    "id": "SC-CA-056",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Consultando i dati di classamento, con la rendita catastale si puo' determinare:",
+    "options": [
+      "Il canone di locazione massimo applicabile",
+      "Il valore di mercato effettivo dell'immobile",
+      "Il valore catastale (fiscale), base per il calcolo delle imposte"
+    ],
+    "correct": 2,
+    "explanation": "La rendita catastale, moltiplicata per i coefficienti previsti, permette di determinare il valore catastale, base imponibile per le imposte."
+  },
+  {
+    "id": "SC-CA-057",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Cosa indica la qualita' di una particella nel catasto terreni?",
+    "options": [
+      "La superficie della particella in ettari",
+      "Il tipo di coltura praticata sul terreno (seminativo, vigneto, bosco, ecc.)",
+      "La classe di produttivita' del terreno"
+    ],
+    "correct": 1,
+    "explanation": "La qualita' indica il tipo di coltura prevalente praticata sulla particella: seminativo, vigneto, prato, bosco, pascolo, ecc."
+  },
+  {
+    "id": "SC-CA-058",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Cosa si intende per seminativo in catasto terreni?",
+    "options": [
+      "Un terreno destinato alla semina di cereali o altre colture annuali",
+      "Un terreno incolto e abbandonato",
+      "Un terreno coltivato a vigneto"
+    ],
+    "correct": 0,
+    "explanation": "Il seminativo e' una qualita' di coltura catastale che indica un terreno destinato alla semina di cereali o altre colture erbacee annuali."
+  },
+  {
+    "id": "SC-CA-059",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "I fabbricati rurali o porzioni di essi, ad esclusiva pertinenza dell'azienda agraria, sono attualmente soggetti a rendita catastale?",
+    "options": [
+      "Si', devono essere censiti al Catasto fabbricati con attribuzione di rendita",
+      "Solo se hanno superficie superiore a 200 mq",
+      "No, sono sempre esenti da rendita catastale"
+    ],
+    "correct": 0,
+    "explanation": "Dal 2012 anche i fabbricati rurali devono essere censiti al Catasto fabbricati con attribuzione di rendita catastale."
+  },
+  {
+    "id": "SC-CA-060",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Presso quale Ufficio e' accertato il diritto di proprieta' di un immobile?",
+    "options": [
+      "Presso la Conservatoria dei Registri Immobiliari (Servizio di Pubblicita' Immobiliare)",
+      "Presso il Catasto",
+      "Presso il Comune dove si trova l'immobile"
+    ],
+    "correct": 0,
+    "explanation": "Il diritto di proprieta' si accerta presso la Conservatoria, non al Catasto che non e' probatorio."
+  },
+  {
+    "id": "SC-CA-061",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Il numero di classi in cui e' suddivisa ogni categoria di fabbricati e':",
+    "options": [
+      "Fisso e uguale per tutti i comuni",
+      "Variabile da comune a comune e da categoria a categoria",
+      "Stabilito con decreto ministeriale ogni 10 anni"
+    ],
+    "correct": 1,
+    "explanation": "Il numero di classi varia sia da comune a comune che da categoria a categoria, in base alle differenti condizioni del mercato locale."
+  },
+  {
+    "id": "SC-CA-062",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "In quale categoria catastale deve essere censito un edificio ad uso autorimessa multipiano?",
+    "options": [
+      "D/8 (fabbricati per speciali esigenze commerciali)",
+      "C/6 (rimesse e autorimesse)",
+      "C/2 (magazzini e locali di deposito)"
+    ],
+    "correct": 0,
+    "explanation": "Un'autorimessa multipiano, per le sue caratteristiche di struttura complessa a destinazione commerciale speciale, e' censita in categoria D/8."
+  },
+  {
+    "id": "SC-CA-063",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che cos'e' l'elaborato planimetrico?",
+    "options": [
+      "La planimetria di una singola unita' immobiliare",
+      "La mappa catastale del foglio di appartenenza",
+      "La rappresentazione grafica di un intero fabbricato con l'individuazione delle singole unita' e delle parti comuni"
+    ],
+    "correct": 2,
+    "explanation": "L'elaborato planimetrico rappresenta graficamente l'intero fabbricato, suddiviso nelle singole unita' immobiliari (subalterni) e nelle parti comuni."
+  },
+  {
+    "id": "SC-CA-064",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "L'unita' di misura della consistenza catastale per il gruppo A e':",
+    "options": [
+      "Il metro quadrato",
+      "Il vano catastale",
+      "Il metro cubo"
+    ],
+    "correct": 1,
+    "explanation": "Per gli immobili del gruppo A (abitazioni e uffici) la consistenza e' misurata in vani catastali."
+  },
+  {
+    "id": "SC-CA-065",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Qual e' la categoria di una villa?",
+    "options": [
+      "A/7 (abitazione in villini)",
+      "A/8 (abitazione in ville)",
+      "A/1 (abitazione di tipo signorile)"
+    ],
+    "correct": 1,
+    "explanation": "La villa e' classificata in categoria A/8. Il villino e' A/7, mentre A/1 e' l'abitazione signorile."
+  },
+  {
+    "id": "SC-CA-066",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "A quale Ente va presentata la dichiarazione di nuova unita' immobiliare urbana?",
+    "options": [
+      "All'Agenzia delle Entrate (Ufficio Provinciale - Territorio)",
+      "Al Comune competente per territorio",
+      "Alla Conservatoria dei Registri Immobiliari"
+    ],
+    "correct": 0,
+    "explanation": "La dichiarazione di nuova unita' immobiliare (DOCFA) va presentata all'Agenzia delle Entrate - Ufficio Provinciale Territorio."
+  },
+  {
+    "id": "SC-CA-067",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "La mappa catastale e la planimetria catastale sono il medesimo documento?",
+    "options": [
+      "No: la mappa rappresenta le particelle sul territorio, la planimetria l'interno di una singola unita'",
+      "Si', sono sinonimi dello stesso documento",
+      "Si', entrambe mostrano i confini dell'immobile"
+    ],
+    "correct": 0,
+    "explanation": "Sono documenti diversi: la mappa catastale mostra le particelle sul territorio; la planimetria e' la pianta interna di una singola unita' immobiliare."
+  },
+  {
+    "id": "SC-CA-068",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "La visura negativa per soggetto, in catasto indica che:",
+    "options": [
+      "L'immobile cercato non esiste nella banca dati",
+      "Il soggetto cercato non risulta intestatario di alcun immobile nella zona ricercata",
+      "La visura contiene errori e deve essere ripetuta"
+    ],
+    "correct": 1,
+    "explanation": "La visura negativa indica che il soggetto cercato non risulta intestatario di alcun immobile nella zona ricercata."
+  },
+  {
+    "id": "SC-CA-069",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Le mutazioni soggettive possono consistere in:",
+    "options": [
+      "Modifiche alle caratteristiche fisiche dell'immobile",
+      "Trasferimenti di proprieta' per compravendita, successione, donazione o altro atto",
+      "Cambi di destinazione d'uso dell'unita' immobiliare"
+    ],
+    "correct": 1,
+    "explanation": "Le mutazioni soggettive riguardano i cambi di titolarita': compravendita, successione, donazione, divisione, permuta e simili."
+  },
+  {
+    "id": "SC-CA-070",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Cosa esprimono le tariffe catastali?",
+    "options": [
+      "L'imposta dovuta annualmente per ogni unita' immobiliare",
+      "Il reddito ordinario per unita' di consistenza, per ogni categoria e classe in ciascun comune",
+      "Il valore di mercato per metro quadro"
+    ],
+    "correct": 1,
+    "explanation": "Le tariffe esprimono il reddito ordinario per unita' di consistenza, stabilito per ogni categoria e classe in ciascun comune."
+  },
+  {
+    "id": "SC-CA-071",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "In quale provincia d'Italia il catasto e' probatorio?",
+    "options": [
+      "Nella provincia di Milano",
+      "Nella provincia di Roma",
+      "Nelle province di Trento e Bolzano (sistema tavolare)"
+    ],
+    "correct": 2,
+    "explanation": "Nelle province di Trento e Bolzano vige il sistema tavolare (Libro Fondiario), di derivazione austriaca, che ha valore probatorio."
+  },
+  {
+    "id": "SC-CA-072",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Nei rogiti notarili l'unita' immobiliare urbana come viene individuata univocamente?",
+    "options": [
+      "Con il codice fiscale del proprietario e la rendita catastale",
+      "Con l'indirizzo stradale e il numero civico",
+      "Con i dati catastali: comune, foglio, particella e subalterno"
+    ],
+    "correct": 2,
+    "explanation": "Nei rogiti l'unita' immobiliare e' individuata tramite i dati catastali: comune catastale, foglio, particella e subalterno."
+  },
+  {
+    "id": "SC-CA-073",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Quale fattore si considera nel Catasto dei fabbricati per l'attribuzione della classe?",
+    "options": [
+      "La superficie dell'immobile",
+      "Il livello di reddito ordinario in base a posizione, finiture, stato di conservazione",
+      "L'anno di costruzione dell'immobile"
+    ],
+    "correct": 1,
+    "explanation": "La classe si attribuisce valutando il livello di reddito ordinario, determinato da fattori come posizione, finiture, stato manutentivo."
+  },
+  {
+    "id": "SC-CA-074",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Nel Catasto terreni il foglio di mappa contiene:",
+    "options": [
+      "La rappresentazione grafica delle particelle catastali di una porzione del territorio comunale",
+      "L'elenco dei proprietari dei terreni del comune",
+      "Le tariffe e le rendite di tutte le particelle del comune"
+    ],
+    "correct": 0,
+    "explanation": "Il foglio di mappa e' la rappresentazione grafica di una porzione del territorio comunale, con i confini e i numeri delle particelle."
+  },
+  {
+    "id": "SC-CA-075",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Per determinare i vani catastali di una U.I. gruppo A, che valore viene attribuito al disimpegno o all'antibagno?",
+    "options": [
+      "Un terzo di vano",
+      "Un vano intero",
+      "Mezzo vano"
+    ],
+    "correct": 0,
+    "explanation": "Al disimpegno e all'antibagno viene normalmente attribuito un terzo di vano catastale."
+  },
+  {
+    "id": "SC-CA-076",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Per unita' immobiliare si intende:",
+    "options": [
+      "Qualsiasi costruzione presente sul territorio",
+      "Ogni parte di fabbricato o fabbricato intero con autonomia funzionale e reddituale",
+      "Un insieme di particelle catastali contigue"
+    ],
+    "correct": 1,
+    "explanation": "L'unita' immobiliare e' ogni porzione di immobile o immobile intero che ha autonomia funzionale e capacita' di reddito."
+  },
+  {
+    "id": "SC-CA-077",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Qual e' la dimensione massima di una particella catastale?",
+    "options": [
+      "10 ettari",
+      "Non esiste un limite massimo prefissato",
+      "100 ettari"
+    ],
+    "correct": 1,
+    "explanation": "Non esiste un limite massimo di superficie per una particella catastale."
+  },
+  {
+    "id": "SC-CA-078",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Quali beni immobili, nel catasto dei fabbricati, appartengono al gruppo A?",
+    "options": [
+      "Negozi, magazzini e laboratori",
+      "Immobili a destinazione abitativa e uffici/studi privati",
+      "Edifici collettivi come scuole, ospedali e caserme"
+    ],
+    "correct": 1,
+    "explanation": "Il gruppo A comprende le abitazioni (da A/1 a A/9 e A/11) e gli uffici/studi privati (A/10)."
+  },
+  {
+    "id": "SC-CA-079",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Quali elementi vengono indicati nell'accatastamento?",
+    "options": [
+      "Dati identificativi, planimetria, dati di classamento (categoria, classe, consistenza) e intestatari",
+      "Solo l'indirizzo e la superficie dell'immobile",
+      "Solo il valore di mercato dell'immobile"
+    ],
+    "correct": 0,
+    "explanation": "L'accatastamento indica i dati identificativi, la planimetria, i dati di classamento e gli intestatari."
+  },
+  {
+    "id": "SC-CA-080",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Se un fondo e' affittato, chi e' tenuto a pagare le imposte relative al reddito agrario?",
+    "options": [
+      "Il proprietario del fondo",
+      "L'affittuario che coltiva il fondo",
+      "Entrambi in parti uguali"
+    ],
+    "correct": 1,
+    "explanation": "Il reddito agrario e' imputato a chi effettivamente esercita l'attivita' agricola sul fondo, quindi all'affittuario."
+  },
+  {
+    "id": "SC-CA-081",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "E' possibile effettuare un trasferimento di proprieta' di un fabbricato mai denunciato al catasto?",
+    "options": [
+      "Si', ma solo se costruito prima del 1942",
+      "Si', senza alcuna limitazione",
+      "No, il fabbricato deve essere regolarmente accatastato prima del trasferimento"
+    ],
+    "correct": 2,
+    "explanation": "Dal D.L. 78/2010, per trasferire un immobile e' necessaria la conformita' catastale: il fabbricato deve essere accatastato."
+  },
+  {
+    "id": "SC-CA-082",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Una microzona si puo' definire come:",
+    "options": [
+      "Un'area vincolata dal piano regolatore",
+      "Una porzione del territorio comunale omogenea per caratteristiche ambientali, socioeconomiche e di mercato",
+      "Una zona con un'unica particella catastale"
+    ],
+    "correct": 1,
+    "explanation": "La microzona catastale e' una porzione omogenea del territorio comunale, con caratteristiche ambientali, socioeconomiche e di mercato simili."
+  },
+  {
+    "id": "SC-ES-001",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "A cosa corrisponde il reddito netto dell'usufruttuario?",
+    "options": [
+      "Al canone di locazione annuo dell'immobile",
+      "Alla rendita catastale rivalutata",
+      "Alla differenza tra il reddito lordo e le spese a carico dell'usufruttuario"
+    ],
+    "correct": 2,
+    "explanation": "Il reddito netto dell'usufruttuario e' il reddito lordo meno le spese di gestione e manutenzione ordinaria a suo carico."
+  },
+  {
+    "id": "SC-ES-002",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Attribuire un valore complementare ad un bene immobile significa:",
+    "options": [
+      "Determinare il valore di una parte come differenza tra il valore dell'intero e il valore della parte residua",
+      "Calcolare il costo di ricostruzione del bene",
+      "Determinare il valore di mercato dell'intero immobile"
+    ],
+    "correct": 0,
+    "explanation": "Il valore complementare si ottiene come differenza tra il valore del bene intero e il valore della parte residua. Usato nei casi di esproprio parziale."
+  },
+  {
+    "id": "SC-ES-003",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che cosa si intende per contabilita' ordinaria?",
+    "options": [
+      "Il sistema di registrazione analitica di tutti i fatti economici e patrimoniali dell'azienda",
+      "Il regime fiscale semplificato per piccole imprese",
+      "Il calcolo delle imposte annuali dovute dal contribuente"
+    ],
+    "correct": 0,
+    "explanation": "La contabilita' ordinaria registra analiticamente tutti i fatti amministrativi dell'azienda con il metodo della partita doppia."
+  },
+  {
+    "id": "SC-ES-004",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che cosa e' il computo metrico estimativo di un fabbricato?",
+    "options": [
+      "La rendita catastale calcolata dall'Agenzia delle Entrate",
+      "Il calcolo dettagliato delle quantita' e dei costi di ogni lavorazione necessaria alla costruzione",
+      "Una stima sintetica del valore di mercato"
+    ],
+    "correct": 1,
+    "explanation": "Il computo metrico estimativo determina il costo di costruzione sommando le singole lavorazioni, ciascuna quantificata e valorizzata."
+  },
+  {
+    "id": "SC-ES-005",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che stima si applica nel caso di un immobile da demolire per il suo pessimo stato?",
+    "options": [
+      "La stima a valore dell'area di sedime, al netto dei costi di demolizione",
+      "La stima a valore di costo di ricostruzione",
+      "La stima a valore di mercato dell'immobile esistente"
+    ],
+    "correct": 0,
+    "explanation": "Per un immobile da demolire si stima il valore dell'area edificabile sottostante, deducendo i costi di demolizione e smaltimento."
+  },
+  {
+    "id": "SC-ES-006",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Come si puo' valutare un fabbricato agricolo eccedente l'ordinarita'?",
+    "options": [
+      "Con la stima sintetica comparativa",
+      "Con il valore di costo deprezzato, sommato al valore del terreno",
+      "Con la capitalizzazione dei canoni di locazione"
+    ],
+    "correct": 1,
+    "explanation": "Un fabbricato rurale eccedente l'ordinarita' si valuta col costo di costruzione deprezzato per vetusta', sommato al valore del terreno."
+  },
+  {
+    "id": "SC-ES-007",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Con quale criterio viene calcolata l'imposta I.M.U. per un fabbricato civile?",
+    "options": [
+      "Sulla rendita catastale rivalutata del 5% e moltiplicata per il coefficiente previsto",
+      "Sul valore di mercato dell'immobile",
+      "Sul costo di costruzione dell'immobile"
+    ],
+    "correct": 0,
+    "explanation": "L'IMU si calcola sulla rendita catastale rivalutata del 5% e moltiplicata per il moltiplicatore della categoria."
+  },
+  {
+    "id": "SC-ES-008",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Cos'e' il costo di ricostruzione?",
+    "options": [
+      "Il prezzo pagato per l'acquisto dell'immobile",
+      "Il valore catastale dell'immobile",
+      "La somma necessaria per ricostruire a nuovo un fabbricato identico a quello da stimare"
+    ],
+    "correct": 2,
+    "explanation": "Il costo di ricostruzione e' la somma necessaria per ricostruire a nuovo un fabbricato identico a quello esistente."
+  },
+  {
+    "id": "SC-ES-009",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Cosa determinano nella stima analitica di un appartamento gli scomodi?",
+    "options": [
+      "Una detrazione (riduzione) del valore di stima",
+      "Nessun effetto sul valore",
+      "Un aumento del valore di stima"
+    ],
+    "correct": 0,
+    "explanation": "Gli scomodi (difetti, servitu' passive, rumori, esposizione sfavorevole) determinano una riduzione del valore stimato."
+  },
+  {
+    "id": "SC-ES-010",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Cosa occorre fare nel caso di un fabbricato che ha perso le caratteristiche di ruralita'?",
+    "options": [
+      "Nulla, mantiene la classificazione precedente",
+      "Dichiararlo al Catasto fabbricati con la procedura DOCFA",
+      "Comunicarlo solo al Comune competente"
+    ],
+    "correct": 1,
+    "explanation": "Quando un fabbricato perde i requisiti di ruralita', deve essere dichiarato al Catasto fabbricati tramite DOCFA."
+  },
+  {
+    "id": "SC-ES-011",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Costituisce una caratteristica intrinseca di una unita' immobiliare residenziale:",
+    "options": [
+      "La vicinanza ai mezzi di trasporto pubblico",
+      "La presenza di servizi commerciali nella zona",
+      "L'esposizione, il piano, la superficie, le finiture interne"
+    ],
+    "correct": 2,
+    "explanation": "Le caratteristiche intrinseche sono proprie dell'immobile: esposizione, piano, superficie, distribuzione interna, finiture."
+  },
+  {
+    "id": "SC-ES-012",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Da quale elemento si parte per calcolare l'I.M.U.?",
+    "options": [
+      "Dal valore di mercato dell'immobile",
+      "Dal costo di costruzione dell'immobile",
+      "Dalla rendita catastale dell'immobile"
+    ],
+    "correct": 2,
+    "explanation": "L'IMU si calcola partendo dalla rendita catastale, rivalutata del 5% e moltiplicata per il coefficiente della categoria."
+  },
+  {
+    "id": "SC-ES-013",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Di prassi negli immobili i parametri tecnici sono:",
+    "options": [
+      "Superficie (commerciale, calpestabile), volume, consistenza catastale, numero di vani",
+      "Solo il volume e la rendita catastale",
+      "Solo la superficie e il numero di vani"
+    ],
+    "correct": 0,
+    "explanation": "I parametri tecnici includono la superficie (lorda, netta, commerciale), il volume, la consistenza catastale, il numero di vani e le altezze."
+  },
+  {
+    "id": "SC-ES-014",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Fra i criteri di stima, quale difficilmente potrebbe trovare applicazione nella stima dei fabbricati civili?",
+    "options": [
+      "Il valore di trasformazione",
+      "Il valore di costo",
+      "Il valore di mercato"
+    ],
+    "correct": 0,
+    "explanation": "Il valore di trasformazione si applica difficilmente ai fabbricati civili gia' ultimati. E' piu' appropriato per aree edificabili."
+  },
+  {
+    "id": "SC-ES-015",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Fra le condizioni influenti sui valori immobiliari si ha:",
+    "options": [
+      "Solo il costo di costruzione",
+      "Solo la superficie dell'immobile",
+      "Condizioni estrinseche (posizione, servizi) e intrinseche (stato, finiture, esposizione)"
+    ],
+    "correct": 2,
+    "explanation": "Il valore e' influenzato da condizioni estrinseche (ubicazione, servizi, contesto) e intrinseche (superficie, piano, stato, finiture)."
+  },
+  {
+    "id": "SC-ES-016",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Cosa hanno consentito di regolarizzare i condoni edilizi previsti dalla legge?",
+    "options": [
+      "Gli abusi edilizi realizzati entro determinate date, dietro pagamento di un'oblazione",
+      "Solo le variazioni catastali non dichiarate",
+      "Le difformita' nelle visure catastali"
+    ],
+    "correct": 0,
+    "explanation": "I condoni edilizi (L. 47/1985, L. 724/1994, L. 326/2003) hanno consentito di regolarizzare abusi edilizi entro determinate date, previo pagamento dell'oblazione."
+  },
+  {
+    "id": "SC-ES-017",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "I lastrici solari ad uso esclusivo in caso di voci di spesa come vengono ripartite le voci?",
+    "options": [
+      "1/3 a carico dell'utente esclusivo e 2/3 a carico del condominio (per la funzione di copertura)",
+      "Interamente a carico del proprietario esclusivo",
+      "Meta' a carico dell'utente esclusivo e meta' a carico del condominio"
+    ],
+    "correct": 0,
+    "explanation": "Per i lastrici solari ad uso esclusivo, le spese si ripartiscono: 1/3 a carico dell'utente esclusivo e 2/3 a carico dei condomini coperti."
+  },
+  {
+    "id": "SC-ES-018",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Il Valore di mercato e' stimabile per tutti i beni economici che siano abitualmente oggetto di scambio, purche':",
+    "options": [
+      "Esista un mercato attivo e trasparente per quel tipo di bene",
+      "Siano censiti al Catasto",
+      "Siano di proprieta' di persone fisiche"
+    ],
+    "correct": 0,
+    "explanation": "Il valore di mercato e' stimabile solo se esiste un mercato attivo con un numero sufficiente di scambi per beni simili."
+  },
+  {
+    "id": "SC-ES-019",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che cos'e' il costo di un bene economico?",
+    "options": [
+      "La somma delle spese sostenute per produrre o acquisire il bene",
+      "Il prezzo a cui il bene viene venduto sul mercato",
+      "La rendita annua del bene"
+    ],
+    "correct": 0,
+    "explanation": "Il costo e' la somma di tutte le spese (materiali, manodopera, oneri, utile) sostenute per produrre o acquisire il bene."
+  },
+  {
+    "id": "SC-ES-020",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Cosa comporta, nella generalita' dei casi, il permesso di costruire?",
+    "options": [
+      "Il pagamento degli oneri di urbanizzazione e del costo di costruzione",
+      "La sola presentazione di una comunicazione al Comune",
+      "Solo il pagamento dell'imposta di registro"
+    ],
+    "correct": 0,
+    "explanation": "Il permesso di costruire comporta il pagamento degli oneri di urbanizzazione (primaria e secondaria) e del contributo sul costo di costruzione."
+  },
+  {
+    "id": "SC-ES-021",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Il valore catastale di un fabbricato, per il calcolo dell'IMU, con categoria A10 corrisponde:",
+    "options": [
+      "Alla rendita catastale x 1,05 x 120",
+      "Alla rendita catastale x 1,05 x 80",
+      "Alla rendita catastale x 1,05 x 160"
+    ],
+    "correct": 1,
+    "explanation": "Per la categoria A/10, il moltiplicatore IMU e' 80. Quindi il valore catastale IMU = rendita x 1,05 x 80."
+  },
+  {
+    "id": "SC-ES-022",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Il valore del diritto di usufrutto si ottiene:",
+    "options": [
+      "Capitalizzando il reddito netto dell'usufruttuario per la durata dell'usufrutto",
+      "Sottraendo il valore della nuda proprieta' dal valore catastale",
+      "Moltiplicando il valore della piena proprieta' per un coefficiente fisso"
+    ],
+    "correct": 0,
+    "explanation": "Il valore dell'usufrutto si ottiene capitalizzando il reddito netto dell'usufruttuario per la durata residua dell'usufrutto."
+  },
+  {
+    "id": "SC-ES-023",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Il valore di un immobile che puo' essere destinato ad altri usi, senza interventi edilizi particolarmente onerosi, e' dato:",
+    "options": [
+      "Dal valore catastale rivalutato",
+      "Dal costo di ricostruzione",
+      "Dal piu' alto valore di trasformazione tra le diverse destinazioni possibili"
+    ],
+    "correct": 2,
+    "explanation": "Se un immobile puo' avere diverse destinazioni, il suo valore e' dato dal valore di trasformazione piu' alto tra le alternative possibili."
+  },
+  {
+    "id": "SC-ES-024",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Il valore di un'area da cosa dipende principalmente?",
+    "options": [
+      "Dalla destinazione urbanistica, dall'indice di edificabilita', dalla posizione e dai servizi",
+      "Solo dal reddito dominicale",
+      "Solo dalla superficie del terreno"
+    ],
+    "correct": 0,
+    "explanation": "Il valore di un'area dipende dalla destinazione urbanistica, dall'indice di edificabilita', dalla posizione, dalla dotazione infrastrutturale e dai servizi."
+  },
+  {
+    "id": "SC-ES-025",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "In caso di esproprio parziale di un bene per pubblica utilita' e' rispondente ricercare:",
+    "options": [
+      "Il valore di mercato della sola parte espropriata",
+      "Il valore complementare, cioe' la differenza di valore tra il bene intero e la parte residua",
+      "Il valore catastale della parte espropriata"
+    ],
+    "correct": 1,
+    "explanation": "Nell'esproprio parziale si usa il valore complementare: differenza tra il valore del bene intero prima dell'esproprio e il valore della parte residua."
+  },
+  {
+    "id": "SC-ES-026",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "In un fabbricato danneggiato (per esempio da un incendio) la parte danneggiata si stima sulla base del valore di:",
+    "options": [
+      "Trasformazione",
+      "Costo di ripristino (riparazione/ricostruzione della parte danneggiata)",
+      "Mercato dell'intero immobile"
+    ],
+    "correct": 1,
+    "explanation": "La parte danneggiata si stima in base al costo di ripristino, cioe' le spese necessarie per riparare o ricostruire le parti danneggiate."
+  },
+  {
+    "id": "SC-ES-027",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "L'attivita' edilizia e' subordinata al rilascio di:",
+    "options": [
+      "Un parere dell'Agenzia delle Entrate",
+      "Una licenza commerciale",
+      "Un titolo abilitativo edilizio (permesso di costruire, SCIA, CILA)"
+    ],
+    "correct": 2,
+    "explanation": "L'attivita' edilizia e' subordinata al rilascio di titoli abilitativi: permesso di costruire, SCIA o CILA, a seconda del tipo di intervento."
+  },
+  {
+    "id": "SC-ES-028",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "L'estimo e' una disciplina che:",
+    "options": [
+      "Insegna a formulare giudizi di valore su beni economici espressi in moneta",
+      "Si occupa esclusivamente della valutazione dei terreni agricoli",
+      "Si occupa della registrazione contabile degli immobili"
+    ],
+    "correct": 0,
+    "explanation": "L'estimo e' la disciplina che insegna a formulare giudizi di valore su beni economici, espressi in termini monetari."
+  },
+  {
+    "id": "SC-ES-029",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che cos'e' la comparazione?",
+    "options": [
+      "Il confronto tra il valore catastale e il valore di mercato",
+      "Il metodo di stima che confronta il bene da valutare con beni simili di cui si conoscono prezzi recenti",
+      "Il calcolo del rapporto tra rendita e valore"
+    ],
+    "correct": 1,
+    "explanation": "La comparazione (o Market Comparison Approach) e' il metodo che confronta il bene da stimare con beni simili recentemente compravenduti."
+  },
+  {
+    "id": "SC-ES-030",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "La moda corrisponde al valore che ha:",
+    "options": [
+      "La frequenza minore in una distribuzione statistica",
+      "Il valore centrale in una distribuzione ordinata",
+      "La frequenza maggiore in una distribuzione statistica"
+    ],
+    "correct": 2,
+    "explanation": "In statistica, la moda e' il valore che si presenta con la frequenza maggiore in una distribuzione."
+  },
+  {
+    "id": "SC-ES-031",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "La superficie lorda complessiva di pavimento e':",
+    "options": [
+      "La superficie calpestabile interna",
+      "La superficie del solo piano terra",
+      "La somma delle superfici di tutti i piani misurate al lordo delle murature"
+    ],
+    "correct": 2,
+    "explanation": "La superficie lorda complessiva e' la somma delle superfici di tutti i piani dell'edificio, misurate al lordo dei muri perimetrali e interni."
+  },
+  {
+    "id": "SC-ES-032",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Nel calcolo della superficie commerciale, come vengono conteggiati i muri interni di un'unita' abitativa?",
+    "options": [
+      "Vengono conteggiati al 100% della loro superficie",
+      "Non vengono conteggiati",
+      "Vengono conteggiati interamente fino a un massimo di 50 cm di spessore"
+    ],
+    "correct": 2,
+    "explanation": "I muri interni vengono conteggiati interamente nella superficie commerciale, generalmente fino a un massimo di 50 cm di spessore."
+  },
+  {
+    "id": "SC-ES-033",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Nella stesura della stima di un appartamento, le opere di finitura, l'ampiezza dei vani, gli infissi, si identificano con:",
+    "options": [
+      "Le caratteristiche intrinseche",
+      "Le caratteristiche estrinseche",
+      "Le caratteristiche urbanistiche"
+    ],
+    "correct": 0,
+    "explanation": "Finiture, ampiezza dei vani e infissi sono caratteristiche intrinseche, cioe' proprie dell'immobile stesso."
+  },
+  {
+    "id": "SC-ES-034",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Cosa comporta, nella stima analitica, la presenza di finiture di pregio straordinario?",
+    "options": [
+      "Nessun effetto sul valore",
+      "Un'aggiunta (addizione) al valore di stima",
+      "Una detrazione dal valore"
+    ],
+    "correct": 1,
+    "explanation": "Le finiture di pregio straordinario (superiori all'ordinarita') comportano un'addizione al valore di stima."
+  },
+  {
+    "id": "SC-ES-035",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Nella stima delle aree fabbricabili quale criterio e' generalmente piu' apprezzato?",
+    "options": [
+      "Il valore di costo di costruzione",
+      "Il valore di mercato per comparazione diretta",
+      "Il valore catastale rivalutato"
+    ],
+    "correct": 1,
+    "explanation": "Per le aree fabbricabili il criterio piu' apprezzato e' la comparazione diretta con aree simili recentemente compravendute."
+  },
+  {
+    "id": "SC-ES-036",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Nella stima in base al costo di costruzione l'utile dell'imprenditore e' un fattore che deve essere preso in considerazione?",
+    "options": [
+      "Si', e' una componente del costo di costruzione",
+      "Solo per gli immobili commerciali",
+      "No, non viene mai considerato"
+    ],
+    "correct": 0,
+    "explanation": "L'utile dell'imprenditore (o profitto normale) e' una componente del costo di costruzione e va sempre incluso nella stima."
+  },
+  {
+    "id": "SC-ES-037",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Nelle stime sintetiche parametriche, che cos'e' l'uguaglianza?",
+    "options": [
+      "La proporzione tra il parametro tecnico e il prezzo unitario dei beni confrontati",
+      "La parita' tra domanda e offerta di mercato",
+      "La corrispondenza tra valore catastale e valore di mercato"
+    ],
+    "correct": 0,
+    "explanation": "Nelle stime sintetiche parametriche l'uguaglianza e' la relazione proporzionale tra parametro tecnico (es. mq) e prezzo unitario dei beni comparati."
+  },
+  {
+    "id": "SC-ES-038",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Per calcolare il debito residuo di un mutuo ipotecario rimborsabile con rate costanti, occorre:",
+    "options": [
+      "Moltiplicare il capitale iniziale per il tasso di interesse",
+      "Calcolare il valore attuale delle rate residue al tasso contrattuale",
+      "Sottrarre le rate gia' pagate dal capitale iniziale"
+    ],
+    "correct": 1,
+    "explanation": "Il debito residuo e' il valore attuale delle rate ancora da pagare, calcolato al tasso di interesse contrattuale del mutuo."
+  },
+  {
+    "id": "SC-ES-039",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Per l'estimo e gli standards valutativi internazionali ed europei, il fondamentale metodo di stima consiste nel:",
+    "options": [
+      "Calcolo della rendita catastale",
+      "Market Comparison Approach (comparazione di mercato)",
+      "Calcolo del costo di ricostruzione"
+    ],
+    "correct": 1,
+    "explanation": "Gli standard internazionali (IVS) ed europei (EVS) riconoscono il Market Comparison Approach come il metodo di stima fondamentale."
+  },
+  {
+    "id": "SC-ES-040",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Per la stima analitica di una unita' abitativa quale elemento deve essere preso a base della capitalizzazione?",
+    "options": [
+      "Il costo di costruzione deprezzato",
+      "Il reddito netto ritraibile dalla locazione",
+      "Il valore catastale dell'immobile"
+    ],
+    "correct": 1,
+    "explanation": "Nella stima analitica per capitalizzazione si parte dal reddito netto ritraibile dalla locazione dell'immobile."
+  },
+  {
+    "id": "SC-ES-041",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che cosa si intende per prezzo di mercato?",
+    "options": [
+      "La stima del valore probabile di vendita",
+      "Il valore catastale dell'immobile",
+      "La quantita' di moneta effettivamente scambiata in una compravendita reale"
+    ],
+    "correct": 2,
+    "explanation": "Il prezzo di mercato e' la quantita' di moneta effettivamente pagata in una specifica transazione. E' un dato storico e certo."
+  },
+  {
+    "id": "SC-ES-042",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Qual e' la differenza tra prezzo di mercato e valore di stima di un bene?",
+    "options": [
+      "Il prezzo e' sempre maggiore del valore",
+      "Il prezzo e' il dato reale di una transazione avvenuta, il valore e' una previsione probabile",
+      "Non c'e' alcuna differenza, sono sinonimi"
+    ],
+    "correct": 1,
+    "explanation": "Il prezzo e' il dato certo e storico di una transazione avvenuta. Il valore di stima e' un giudizio probabilistico sul prezzo piu' probabile."
+  },
+  {
+    "id": "SC-ES-043",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Quale tra le seguenti metodologie estimative si puo' definire analitica?",
+    "options": [
+      "La capitalizzazione dei redditi",
+      "La stima a vista",
+      "La stima sintetica per valori tipici"
+    ],
+    "correct": 0,
+    "explanation": "La capitalizzazione dei redditi e' un metodo analitico perche' determina il valore attraverso il calcolo puntuale dei redditi netti e del saggio."
+  },
+  {
+    "id": "SC-ES-044",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Quali sono i principali parametri tecnici?",
+    "options": [
+      "Superficie (lorda, netta, commerciale), volume, numero vani, altezze",
+      "Solo il numero di vani e l'anno di costruzione",
+      "Solo la rendita catastale e il valore di mercato"
+    ],
+    "correct": 0,
+    "explanation": "I principali parametri tecnici sono: superficie (lorda, netta, commerciale), volume, numero di vani, altezze e consistenza catastale."
+  },
+  {
+    "id": "SC-ES-045",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Quali sono le fasi principali nelle quali si articola la stima a valore di mercato?",
+    "options": [
+      "Raccolta dati, analisi del mercato, scelta del procedimento, applicazione e giudizio finale",
+      "Richiesta della visura catastale e calcolo del valore catastale",
+      "Calcolo della rendita e applicazione del moltiplicatore"
+    ],
+    "correct": 0,
+    "explanation": "La stima di mercato si articola in: raccolta dati, analisi del mercato, scelta del procedimento estimativo, applicazione e formulazione del giudizio."
+  },
+  {
+    "id": "SC-ES-046",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Quand'e' che la stima del valore di costo e' detta analitica?",
+    "options": [
+      "Quando si usa il valore catastale come riferimento",
+      "Quando si determina il costo attraverso il computo metrico estimativo dettagliato",
+      "Quando si basa su parametri sintetici per metro quadro"
+    ],
+    "correct": 1,
+    "explanation": "La stima del costo e' analitica quando si redige il computo metrico estimativo, calcolando in dettaglio tutte le lavorazioni e i relativi costi."
+  },
+  {
+    "id": "SC-ES-047",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Quando si applica la stima in base al valore di trasformazione di un fabbricato?",
+    "options": [
+      "Quando il fabbricato e' in ottime condizioni",
+      "Quando il fabbricato e' di nuova costruzione",
+      "Quando il fabbricato e' suscettibile di trasformazione (ristrutturazione, cambio d'uso, demolizione e ricostruzione)"
+    ],
+    "correct": 2,
+    "explanation": "Il valore di trasformazione si applica quando il bene e' suscettibile di una trasformazione economicamente conveniente."
+  },
+  {
+    "id": "SC-ES-048",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Quanti sono gli aspetti economici o criteri di valutazione?",
+    "options": [
+      "Quattro: valore di mercato, valore catastale, valore assicurativo, valore fiscale",
+      "Sei: valore di mercato, valore di costo, valore di trasformazione, valore complementare, valore di surrogazione, valore di capitalizzazione",
+      "Tre: valore di mercato, valore di costo, valore di reddito"
+    ],
+    "correct": 1,
+    "explanation": "I sei aspetti economici dell'estimo sono: valore di mercato, di costo, di trasformazione, complementare, di surrogazione e di capitalizzazione."
+  },
+  {
+    "id": "SC-ES-049",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Se si vende un immobile ipotecato, si deve necessariamente estinguere il relativo mutuo?",
+    "options": [
+      "No, l'immobile puo' essere venduto con l'ipoteca, con l'accollo del mutuo da parte dell'acquirente",
+      "Si', ma solo se l'immobile e' di tipo residenziale",
+      "Si', l'ipoteca deve essere sempre cancellata prima della vendita"
+    ],
+    "correct": 0,
+    "explanation": "L'immobile ipotecato puo' essere venduto: l'acquirente puo' accollarsi il mutuo residuo, oppure il venditore estingue il debito con il ricavato della vendita."
+  },
+  {
+    "id": "SC-ES-050",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Un fabbricato abusivo presenta un proprio valore di mercato?",
+    "options": [
+      "Si', ma generalmente inferiore a quello di un fabbricato regolare, per il rischio connesso all'abusivismo",
+      "Si', uguale a quello di un fabbricato regolare",
+      "No, un fabbricato abusivo non ha alcun valore economico"
+    ],
+    "correct": 0,
+    "explanation": "Un fabbricato abusivo puo' avere un valore di mercato, ma inferiore a quello regolare per i rischi legali (demolizione, sanzioni, impossibilita' di vendita regolare)."
+  },
+  {
+    "id": "SC-ES-051",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Una condizione estrinseca influente sul valore degli immobili e':",
+    "options": [
+      "Lo stato di manutenzione dell'appartamento",
+      "Il numero di vani dell'unita' immobiliare",
+      "La vicinanza a servizi pubblici, trasporti, aree verdi"
+    ],
+    "correct": 2,
+    "explanation": "Le condizioni estrinseche sono esterne all'immobile: vicinanza a servizi, trasporti, scuole, aree verdi, qualita' del contesto urbano."
+  },
+  {
+    "id": "SC-ES-052",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che cosa si intende per fabbricato rurale?",
+    "options": [
+      "Qualsiasi fabbricato situato fuori dal centro urbano",
+      "Un fabbricato di tipo popolare in zona periferica",
+      "Un fabbricato strumentale all'esercizio dell'attivita' agricola"
+    ],
+    "correct": 2,
+    "explanation": "Il fabbricato rurale e' quello strumentale all'attivita' agricola (abitazione del coltivatore, stalla, fienile, deposito attrezzi)."
+  },
+  {
+    "id": "SC-ES-053",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che cosa si intende per valore cauzionale?",
+    "options": [
+      "Il valore di mercato dell'immobile offerto in garanzia",
+      "Il valore catastale dell'immobile",
+      "Il valore attribuito all'immobile dalla banca ai fini della concessione del mutuo ipotecario"
+    ],
+    "correct": 2,
+    "explanation": "Il valore cauzionale e' il valore prudenziale attribuito dalla banca all'immobile offerto in garanzia per il mutuo, generalmente inferiore al valore di mercato."
+  },
+  {
+    "id": "SC-ES-054",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che cosa significa, in Estimo, Valore di Mercato di un immobile?",
+    "options": [
+      "Il piu' probabile prezzo di mercato al quale l'immobile potrebbe essere venduto in condizioni normali",
+      "Il valore catastale rivalutato",
+      "Il prezzo effettivamente pagato nell'ultima compravendita"
+    ],
+    "correct": 0,
+    "explanation": "Il valore di mercato e' il piu' probabile prezzo al quale l'immobile potrebbe essere venduto in condizioni normali di mercato, tra parti indipendenti."
+  },
+  {
+    "id": "SC-ES-055",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Con quale criterio economico vengono valutati di prassi gli opifici?",
+    "options": [
+      "Con il valore catastale rivalutato",
+      "Con il valore di mercato per comparazione",
+      "Con il valore di costo di costruzione deprezzato"
+    ],
+    "correct": 2,
+    "explanation": "Gli opifici (stabilimenti industriali, D/1) vengono normalmente valutati con il criterio del costo di costruzione deprezzato, data la scarsa comparabilita' sul mercato."
+  },
+  {
+    "id": "SC-ES-056",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Cosa si intende per momento di stima?",
+    "options": [
+      "La data alla quale si riferisce il giudizio di valore espresso dal perito",
+      "L'ora in cui viene consegnata la perizia",
+      "Il tempo necessario per completare la perizia"
+    ],
+    "correct": 0,
+    "explanation": "Il momento di stima e' la data precisa alla quale si riferisce il giudizio di valore. Tutti i dati e i prezzi devono essere riferiti a quella data."
+  },
+  {
+    "id": "SC-ES-057",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "I fabbricati urbani comprendono:",
+    "options": [
+      "Solo le abitazioni residenziali",
+      "Tutti gli immobili situati nel territorio comunale con destinazione diversa da quella agricola",
+      "Solo gli immobili del centro storico"
+    ],
+    "correct": 1,
+    "explanation": "I fabbricati urbani comprendono tutti gli immobili con destinazione diversa da quella agricola, indipendentemente dalla loro ubicazione."
+  },
+  {
+    "id": "SC-ES-058",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che cos'e' il mutuo?",
+    "options": [
+      "Un contratto con cui una parte consegna all'altra una somma di denaro con obbligo di restituzione",
+      "Un contratto di compravendita a rate",
+      "Un contratto di locazione a lungo termine"
+    ],
+    "correct": 0,
+    "explanation": "Il mutuo e' il contratto con cui una parte (mutuante) consegna all'altra (mutuatario) una somma di denaro, con obbligo di restituzione maggiorata degli interessi."
+  },
+  {
+    "id": "SC-ES-059",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Il valore complementare come criterio di stima e' normalmente utilizzato in caso di:",
+    "options": [
+      "Vendita dell'intero immobile sul mercato",
+      "Esproprio parziale o danni parziali a un bene",
+      "Calcolo dell'IMU"
+    ],
+    "correct": 1,
+    "explanation": "Il valore complementare si usa quando si deve stimare il danno o l'indennita' per la perdita di una parte di un bene (esproprio parziale, danni parziali)."
+  },
+  {
+    "id": "SC-ES-060",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Per quali beni e' applicabile il valore di surrogazione?",
+    "options": [
+      "Per beni che non hanno un proprio mercato e possono essere sostituiti da altri beni equivalenti",
+      "Solo per i beni immobili residenziali",
+      "Solo per i terreni agricoli"
+    ],
+    "correct": 0,
+    "explanation": "Il valore di surrogazione si applica a beni privi di mercato proprio, sostituibili con altri beni che assolvono la stessa funzione."
+  },
+  {
+    "id": "SC-ES-061",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "In caso di diritto di usufrutto costituito su fabbricato civile altrui, chi e' tenuto al pagamento dell'IMU?",
+    "options": [
+      "L'usufruttuario",
+      "Entrambi in parti uguali",
+      "Il nudo proprietario"
+    ],
+    "correct": 0,
+    "explanation": "L'IMU e' a carico dell'usufruttuario, in quanto titolare del diritto reale di godimento sull'immobile."
+  },
+  {
+    "id": "SC-ES-062",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "L'estimo speciale si divide in:",
+    "options": [
+      "Estimo rurale, estimo civile, estimo legale, estimo catastale, estimo ambientale",
+      "Estimo pubblico e estimo privato",
+      "Estimo catastale e estimo fiscale"
+    ],
+    "correct": 0,
+    "explanation": "L'estimo speciale si suddivide in: rurale, civile, legale, catastale e ambientale, ciascuno con problematiche specifiche."
+  },
+  {
+    "id": "SC-ES-063",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "La determinazione del saggio medio di capitalizzazione si ottiene:",
+    "options": [
+      "Dal rapporto tra il reddito netto annuo e il prezzo di mercato di beni simili",
+      "Dividendo il valore catastale per la rendita",
+      "Moltiplicando il tasso di inflazione per la durata dell'investimento"
+    ],
+    "correct": 0,
+    "explanation": "Il saggio di capitalizzazione si ottiene dal rapporto tra reddito netto annuo e prezzo di mercato di immobili simili recentemente compravenduti."
+  },
+  {
+    "id": "SC-ES-064",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "La stima in base al costo di costruzione si utilizza:",
+    "options": [
+      "Per immobili particolari (opifici, impianti) che non hanno un mercato di riferimento",
+      "Per tutti gli immobili abitativi",
+      "Solo per i terreni edificabili"
+    ],
+    "correct": 0,
+    "explanation": "La stima a costo di costruzione si usa per immobili speciali (opifici, impianti industriali) privi di un mercato di riferimento per la comparazione."
+  },
+  {
+    "id": "SC-ES-065",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Che cosa sono le valutazioni estimative?",
+    "options": [
+      "Le tabelle millesimali di un condominio",
+      "Le visure catastali degli immobili",
+      "Giudizi di valore espressi in moneta su beni economici, formulati con metodo scientifico"
+    ],
+    "correct": 2,
+    "explanation": "Le valutazioni estimative sono giudizi di valore espressi in termini monetari, formulati con procedimenti scientifici e metodologie codificate."
+  },
+  {
+    "id": "SC-ES-066",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Nel caso si voglia verificare la convenienza o meno di effettuare una ristrutturazione di un immobile quale procedimento occorre applicare?",
+    "options": [
+      "Il confronto tra il valore di trasformazione (dopo la ristrutturazione) e il valore attuale piu' i costi di ristrutturazione",
+      "La stima a valore catastale",
+      "La stima a valore di surrogazione"
+    ],
+    "correct": 0,
+    "explanation": "Si confronta il valore dell'immobile dopo la ristrutturazione con il valore attuale piu' i costi dei lavori. Se il primo supera il secondo, la ristrutturazione conviene."
+  },
+  {
+    "id": "SC-ES-067",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Nell'estimo, da un punto di vista statistico, per ordinarita' si intende:",
+    "options": [
+      "Il valore piu' frequente o medio di un campione di dati riferiti a situazioni normali",
+      "Il valore massimo di un campione di dati",
+      "Il valore minimo di un campione di dati"
+    ],
+    "correct": 0,
+    "explanation": "L'ordinarita' e' il riferimento al valore medio o piu' frequente (normale), escludendo situazioni eccezionali sia in positivo che in negativo."
+  },
+  {
+    "id": "SC-ES-068",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Cosa si intende per procedimento di stima?",
+    "options": [
+      "L'insieme delle operazioni tecniche attraverso le quali si perviene al giudizio di valore",
+      "La registrazione dell'immobile al catasto",
+      "La richiesta di mutuo alla banca"
+    ],
+    "correct": 0,
+    "explanation": "Il procedimento di stima e' l'insieme delle operazioni tecniche (raccolta dati, analisi, calcoli) che conducono alla formulazione del giudizio di valore."
+  },
+  {
+    "id": "SC-ES-069",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Per un'area fabbricabile, la superficie fondiaria e' riferita:",
+    "options": [
+      "All'intero comparto urbanistico comprese le aree pubbliche",
+      "Alla superficie catastale dell'area",
+      "Alla sola area edificabile al netto delle superfici destinate a opere di urbanizzazione"
+    ],
+    "correct": 2,
+    "explanation": "La superficie fondiaria e' la superficie dell'area al netto delle superfici per strade, parcheggi, verde pubblico e altre urbanizzazioni."
+  },
+  {
+    "id": "SC-ES-070",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Quale dei seguenti gruppi di documenti e' essenziale per la compravendita di un terreno?",
+    "options": [
+      "Solo il certificato di destinazione urbanistica",
+      "Solo la visura catastale e la planimetria",
+      "Atto di provenienza, visura catastale, estratto di mappa, certificato di destinazione urbanistica"
+    ],
+    "correct": 2,
+    "explanation": "Per la compravendita di un terreno servono: atto di provenienza, visura catastale, estratto di mappa e certificato di destinazione urbanistica (CDU)."
+  },
+  {
+    "id": "SC-ES-071",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Quali caratteristiche sono da considerare intrinseche per un fondo rustico?",
+    "options": [
+      "La vicinanza a centri abitati e a mercati",
+      "La fertilita' del suolo, l'esposizione, la giacitura, l'irrigabilita'",
+      "La presenza di strade provinciali"
+    ],
+    "correct": 1,
+    "explanation": "Le caratteristiche intrinseche di un fondo rustico sono: fertilita', esposizione, giacitura (pendenza), irrigabilita', forma e dimensione."
+  },
+  {
+    "id": "SC-ES-072",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Quali sono i problemi estimativi relativi ad un diritto di superficie?",
+    "options": [
+      "Solo il calcolo dell'IMU",
+      "La stima del valore del diritto di superficie e del valore della proprieta' del suolo separatamente",
+      "Solo la determinazione del canone di locazione"
+    ],
+    "correct": 1,
+    "explanation": "I problemi estimativi del diritto di superficie riguardano la stima separata del valore del diritto di superficie e del valore della proprieta' del suolo."
+  },
+  {
+    "id": "SC-ES-073",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Quali sono le caratteristiche dei beni influenti sul valore?",
+    "options": [
+      "Solo le caratteristiche catastali",
+      "Solo le caratteristiche costruttive",
+      "Caratteristiche intrinseche (proprie del bene) e estrinseche (legate al contesto)"
+    ],
+    "correct": 2,
+    "explanation": "Le caratteristiche influenti sul valore si dividono in intrinseche (proprie del bene: stato, finiture, superficie) e estrinseche (contesto: posizione, servizi)."
+  },
+  {
+    "id": "SC-ES-074",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Quando si utilizza la stima per capitalizzazione dei redditi nella valutazione dei fabbricati?",
+    "options": [
+      "Quando non si conoscono i dati catastali",
+      "Quando si dispone di dati attendibili sui canoni di locazione e sui saggi di rendimento",
+      "Quando l'immobile e' di nuova costruzione"
+    ],
+    "correct": 1,
+    "explanation": "La capitalizzazione si usa quando si hanno dati attendibili sui canoni di locazione e sui saggi di capitalizzazione del mercato locale."
+  },
+  {
+    "id": "SC-ES-075",
+    "type": "quiz",
+    "area": "catasto-estimo",
+    "source": "database-scritte",
+    "text": "Un alloggio gravato da diritto di usufrutto ha un valore di mercato pari al:",
+    "options": [
+      "Valore della piena proprieta'",
+      "Valore catastale dell'immobile",
+      "Valore della nuda proprieta', inferiore al valore della piena proprieta'"
+    ],
+    "correct": 2,
+    "explanation": "Un alloggio con usufrutto si vende come nuda proprieta', il cui valore e' inferiore alla piena proprieta' perche' l'acquirente non puo' goderne fino alla cessazione dell'usufrutto."
+  },
+  {
+    "id": "SC-UR-001",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "A chi bisogna presentare il progetto degli impianti termici?",
+    "options": [
+      "Al Comune competente per territorio",
+      "Alla Regione",
+      "All'Agenzia delle Entrate"
+    ],
+    "correct": 0,
+    "explanation": "Il progetto degli impianti termici va presentato al Comune competente, nell'ambito della pratica edilizia o come documentazione allegata."
+  },
+  {
+    "id": "SC-UR-002",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Che cosa si intende per edilizia convenzionata?",
+    "options": [
+      "L'edilizia di lusso in zone pregiate",
+      "L'edilizia realizzata senza titolo abilitativo",
+      "L'edilizia realizzata su aree pubbliche con convenzione che impone limiti di prezzo di vendita o canone"
+    ],
+    "correct": 2,
+    "explanation": "L'edilizia convenzionata e' realizzata su aree comunali in diritto di superficie o proprieta', con convenzione che fissa prezzi di cessione e canoni calmierati."
+  },
+  {
+    "id": "SC-UR-003",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Che cosa si intende per superficie fondiaria?",
+    "options": [
+      "La superficie del lotto al netto delle aree destinate a opere di urbanizzazione",
+      "La superficie lorda di pavimento dell'edificio",
+      "La superficie totale del comparto urbanistico"
+    ],
+    "correct": 0,
+    "explanation": "La superficie fondiaria e' la superficie del lotto edificabile al netto delle aree per strade, parcheggi e verde pubblico."
+  },
+  {
+    "id": "SC-UR-004",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Chi vigila sull'attivita' urbanistico-edilizia nel territorio comunale?",
+    "options": [
+      "La Regione",
+      "Il dirigente o responsabile dell'ufficio tecnico comunale",
+      "L'Agenzia delle Entrate"
+    ],
+    "correct": 1,
+    "explanation": "Il dirigente o responsabile dell'ufficio tecnico comunale vigila sull'attivita' urbanistico-edilizia nel territorio, ai sensi del DPR 380/2001."
+  },
+  {
+    "id": "SC-UR-005",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Cos'e' un Piano Regolatore Generale?",
+    "options": [
+      "Un piano di manutenzione degli edifici pubblici",
+      "Lo strumento urbanistico che disciplina l'uso del territorio comunale",
+      "Un documento che elenca tutti gli immobili del comune"
+    ],
+    "correct": 1,
+    "explanation": "Il PRG e' lo strumento urbanistico generale che disciplina l'uso dell'intero territorio comunale, stabilendo destinazioni d'uso, indici e vincoli."
+  },
+  {
+    "id": "SC-UR-006",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Cos'e' un Piano Pluriennale di Attuazione?",
+    "options": [
+      "Uno strumento che definisce le aree dove si prevede l'attuazione delle previsioni del PRG in un periodo pluriennale",
+      "Un piano di ammortamento dei mutui comunali",
+      "Un piano che stabilisce le tariffe catastali per piu' anni"
+    ],
+    "correct": 0,
+    "explanation": "Il PPA definisce le zone del territorio comunale dove si intende dare attuazione alle previsioni del PRG in un arco temporale pluriennale."
+  },
+  {
+    "id": "SC-UR-007",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Cosa rappresenta il rapporto tra la superficie utile dell'alloggio e la sua superficie coperta?",
+    "options": [
+      "L'indice di edificabilita'",
+      "Il rapporto aeroilluminante",
+      "Il rapporto di utilizzazione (o rendimento planimetrico)"
+    ],
+    "correct": 2,
+    "explanation": "Il rapporto tra superficie utile e superficie coperta e' il rendimento planimetrico dell'alloggio, che indica l'efficienza distributiva."
+  },
+  {
+    "id": "SC-UR-008",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Cosa significa SCIA?",
+    "options": [
+      "Segnalazione Comunale di Intervento Autorizzato",
+      "Segnalazione Certificata di Inizio Attivita'",
+      "Segnalazione Catastale di Inizio Attivita'"
+    ],
+    "correct": 1,
+    "explanation": "SCIA sta per Segnalazione Certificata di Inizio Attivita', disciplinata dagli artt. 22-23 del DPR 380/2001."
+  },
+  {
+    "id": "SC-UR-009",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Cosa sono gli usi civici?",
+    "options": [
+      "I diritti dei cittadini di accedere agli uffici pubblici",
+      "Diritti collettivi di una comunita' su terreni (pascolo, legnatico, semina) di origine storica",
+      "I regolamenti condominiali"
+    ],
+    "correct": 1,
+    "explanation": "Gli usi civici sono diritti collettivi di una comunita' su determinati terreni (pascolo, legnatico, semina, ecc.), di origine storica e consuetudinaria."
+  },
+  {
+    "id": "SC-UR-010",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Di quale tipologia edilizia fanno parte le palazzine?",
+    "options": [
+      "Edilizia intensiva a blocco di media altezza",
+      "Edilizia a torre",
+      "Edilizia unifamiliare"
+    ],
+    "correct": 0,
+    "explanation": "Le palazzine rientrano nella tipologia edilizia a blocco di media altezza (in genere 3-5 piani), tipica dell'edilizia residenziale urbana."
+  },
+  {
+    "id": "SC-UR-011",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Quali sono gli elaborati del PRG?",
+    "options": [
+      "Solo la mappa catastale del comune",
+      "Relazione illustrativa, norme tecniche di attuazione, tavole di zonizzazione e vincoli",
+      "Solo il regolamento edilizio"
+    ],
+    "correct": 1,
+    "explanation": "Gli elaborati del PRG comprendono: relazione illustrativa, norme tecniche di attuazione (NTA), tavole di zonizzazione e planimetrie dei vincoli."
+  },
+  {
+    "id": "SC-UR-012",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Gli interventi qualificati di Ristrutturazione Edilizia comportano:",
+    "options": [
+      "Il rinnovamento anche strutturale dell'edificio, con possibile cambio di sagoma, volume o destinazione",
+      "Solo la tinteggiatura e il rifacimento di pavimenti",
+      "Solo lo spostamento di tramezzi interni"
+    ],
+    "correct": 0,
+    "explanation": "La ristrutturazione edilizia puo' comportare il rinnovamento anche strutturale dell'edificio, con possibili modifiche di sagoma, volume e destinazione d'uso."
+  },
+  {
+    "id": "SC-UR-013",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "I Piani Territoriali di Coordinamento, sono di competenza:",
+    "options": [
+      "Dell'Agenzia delle Entrate",
+      "Della Provincia (o della Citta' Metropolitana)",
+      "Del Comune"
+    ],
+    "correct": 1,
+    "explanation": "I Piani Territoriali di Coordinamento (PTCP) sono di competenza provinciale (o della Citta' Metropolitana) e coordinano la pianificazione tra comuni."
+  },
+  {
+    "id": "SC-UR-014",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Da chi e' rilasciato il permesso di costruire?",
+    "options": [
+      "Dal dirigente o responsabile dello Sportello Unico dell'Edilizia del Comune",
+      "Dall'Agenzia delle Entrate",
+      "Dalla Regione"
+    ],
+    "correct": 0,
+    "explanation": "Il permesso di costruire e' rilasciato dal dirigente o responsabile dello Sportello Unico dell'Edilizia del Comune competente."
+  },
+  {
+    "id": "SC-UR-015",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "In che cosa consiste il principio della compensazione?",
+    "options": [
+      "Nel riconoscimento di diritti edificatori a chi subisce vincoli urbanistici, da esercitare altrove",
+      "Nel rimborso delle spese legali tra le parti",
+      "Nel pagamento degli oneri di urbanizzazione"
+    ],
+    "correct": 0,
+    "explanation": "La compensazione urbanistica attribuisce diritti edificatori (da esercitare in altre aree) ai proprietari di terreni vincolati a uso pubblico."
+  },
+  {
+    "id": "SC-UR-016",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "In che cosa consiste il principio della perequazione?",
+    "options": [
+      "Nella distribuzione equa delle spese condominiali",
+      "Nel calcolo dell'IMU in modo uniforme",
+      "Nella distribuzione equa dei diritti edificatori e degli oneri tra tutti i proprietari di un comparto"
+    ],
+    "correct": 2,
+    "explanation": "La perequazione urbanistica distribuisce equamente diritti edificatori e obblighi (cessione aree pubbliche) tra tutti i proprietari del comparto."
+  },
+  {
+    "id": "SC-UR-017",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "E' consentito, in caso di un intervento realizzato abusivamente, il rilascio del permesso in sanatoria?",
+    "options": [
+      "Si', se l'intervento e' conforme alla disciplina urbanistica ed edilizia vigente sia al momento della realizzazione sia alla data della domanda (doppia conformita')",
+      "No, mai",
+      "Si', sempre, pagando una sanzione"
+    ],
+    "correct": 0,
+    "explanation": "La sanatoria (art. 36 DPR 380/2001) richiede la doppia conformita': l'opera deve essere conforme alla normativa sia al momento della realizzazione sia alla data della domanda."
+  },
+  {
+    "id": "SC-UR-018",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Qual e' l'attuale normativa italiana in vigore sulla certificazione energetica?",
+    "options": [
+      "La Legge 10/1991",
+      "Il D.Lgs. 192/2005 e successive modifiche",
+      "Il DPR 380/2001"
+    ],
+    "correct": 1,
+    "explanation": "La normativa vigente sulla certificazione energetica e' il D.Lgs. 192/2005 (attuazione della Direttiva UE) e successive modifiche e integrazioni."
+  },
+  {
+    "id": "SC-UR-019",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "L'indice di edificabilita' di un lotto edificabile e':",
+    "options": [
+      "Il rapporto tra il numero di piani e l'altezza dell'edificio",
+      "Il rapporto tra il volume (o la superficie lorda) edificabile e la superficie del lotto",
+      "Il rapporto tra la superficie coperta e la superficie del lotto"
+    ],
+    "correct": 1,
+    "explanation": "L'indice di edificabilita' esprime il rapporto tra la volumetria (o SLP) massima edificabile e la superficie del lotto."
+  },
+  {
+    "id": "SC-UR-020",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "L'obbligo di produzione del Certificato di Abitabilita', risale al:",
+    "options": [
+      "R.D. 1265/1934 (Testo Unico delle Leggi Sanitarie)",
+      "DPR 380/2001",
+      "Legge 10/1991"
+    ],
+    "correct": 0,
+    "explanation": "L'obbligo del certificato di abitabilita' risale al R.D. 1265/1934 (T.U. Leggi Sanitarie), poi confluito nel DPR 380/2001 come certificato di agibilita'."
+  },
+  {
+    "id": "SC-UR-021",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "La cosiddetta legge Bucalossi ha introdotto:",
+    "options": [
+      "L'obbligo della certificazione energetica",
+      "Il catasto dei fabbricati",
+      "La concessione edilizia onerosa (oggi permesso di costruire) con il pagamento degli oneri di urbanizzazione"
+    ],
+    "correct": 2,
+    "explanation": "La Legge 10/1977 (Bucalossi) ha introdotto la concessione edilizia onerosa, con l'obbligo di pagare gli oneri di urbanizzazione e il costo di costruzione."
+  },
+  {
+    "id": "SC-UR-022",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "La destinazione urbanistica di un'area cosa rappresenta?",
+    "options": [
+      "Il proprietario dell'area",
+      "L'uso previsto dal piano urbanistico per quell'area (residenziale, commerciale, industriale, agricola, ecc.)",
+      "Il valore catastale dell'area"
+    ],
+    "correct": 1,
+    "explanation": "La destinazione urbanistica indica l'uso consentito dal piano urbanistico per una determinata area del territorio comunale."
+  },
+  {
+    "id": "SC-UR-023",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "La legge n. 431 del 8 agosto 1985 introduceva il vincolo paesaggistico che comporta:",
+    "options": [
+      "L'obbligo di iscrivere l'immobile al catasto",
+      "L'obbligo di demolire gli edifici abusivi",
+      "L'obbligo di ottenere l'autorizzazione paesaggistica per qualsiasi modifica dell'aspetto esteriore in zone vincolate"
+    ],
+    "correct": 2,
+    "explanation": "La L. 431/1985 (Legge Galasso) ha esteso il vincolo paesaggistico a numerose aree, imponendo l'autorizzazione per qualsiasi intervento che modifichi l'aspetto."
+  },
+  {
+    "id": "SC-UR-024",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Cosa prevede la richiesta di un Permesso di costruire?",
+    "options": [
+      "Solo il pagamento di una tassa comunale",
+      "La presentazione di un progetto completo con relazione tecnica, elaborati grafici e il pagamento degli oneri",
+      "Solo la compilazione di un modulo al Comune"
+    ],
+    "correct": 1,
+    "explanation": "La richiesta di permesso di costruire prevede un progetto completo (relazione tecnica, elaborati grafici, calcoli) e il pagamento degli oneri di urbanizzazione."
+  },
+  {
+    "id": "SC-UR-025",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Cosa consente, in merito all'avvio dell'attivita', la SCIA (pratica edilizia)?",
+    "options": [
+      "Di iniziare i lavori solo dopo il rilascio del permesso",
+      "Di iniziare i lavori dalla data di presentazione della segnalazione",
+      "Di iniziare i lavori solo dopo 90 giorni"
+    ],
+    "correct": 1,
+    "explanation": "Con la SCIA i lavori possono iniziare dalla data di presentazione della segnalazione, senza attendere un provvedimento esplicito del Comune."
+  },
+  {
+    "id": "SC-UR-026",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Come sono suddivise le chiusure verticali portanti?",
+    "options": [
+      "In interne e esterne",
+      "In muri portanti (in laterizio, c.a., pietra) e pareti non portanti (tramezzi)",
+      "In opache e trasparenti"
+    ],
+    "correct": 1,
+    "explanation": "Le chiusure verticali si dividono in portanti (muri in laterizio, c.a., pietra, che sostengono carichi) e non portanti (tramezzi divisori)."
+  },
+  {
+    "id": "SC-UR-027",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Per indice di edificabilita' fondiaria si intende la volumetria massima misurata in:",
+    "options": [
+      "Metri quadrati per metro quadrato di lotto",
+      "Metri cubi per metro quadrato di superficie fondiaria",
+      "Numero di piani per metro lineare di fronte"
+    ],
+    "correct": 1,
+    "explanation": "L'indice di edificabilita' fondiaria esprime la volumetria massima (in mc) edificabile per ogni mq di superficie fondiaria del lotto."
+  },
+  {
+    "id": "SC-UR-028",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Per quali interventi, eseguiti in difformita' delle normative urbanistiche, si incorre in sanzioni amministrative e penali?",
+    "options": [
+      "Per tutti gli interventi eseguiti senza titolo abilitativo o in totale difformita' da esso",
+      "Solo per le nuove costruzioni abusive",
+      "Solo per gli interventi in zone vincolate"
+    ],
+    "correct": 0,
+    "explanation": "Le sanzioni amministrative e penali si applicano a tutti gli interventi eseguiti senza il necessario titolo abilitativo o in totale difformita'."
+  },
+  {
+    "id": "SC-UR-029",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Qual e' il rapporto di disegno genericamente usato per le carte topografiche dell'IGM?",
+    "options": [
+      "1:25.000",
+      "1:100",
+      "1:500"
+    ],
+    "correct": 0,
+    "explanation": "Le carte topografiche dell'Istituto Geografico Militare (IGM) sono generalmente in scala 1:25.000 (tavolette) o 1:50.000."
+  },
+  {
+    "id": "SC-UR-030",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Qual e' l'autorita' che approva definitivamente un piano regolatore generale di un comune?",
+    "options": [
+      "La Regione (o la Provincia delegata)",
+      "Il Sindaco del Comune",
+      "Il Prefetto"
+    ],
+    "correct": 0,
+    "explanation": "Il PRG e' adottato dal Consiglio Comunale ma deve essere approvato definitivamente dalla Regione (o dalla Provincia con delega regionale)."
+  },
+  {
+    "id": "SC-UR-031",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Quale ente o amministrazione definisce l'indice di edificabilita' di un'area?",
+    "options": [
+      "Il Comune, attraverso il piano urbanistico (PRG/PGT)",
+      "L'Agenzia delle Entrate",
+      "La Regione"
+    ],
+    "correct": 0,
+    "explanation": "L'indice di edificabilita' e' stabilito dal Comune nel piano urbanistico (PRG o PGT) per ogni zona del territorio."
+  },
+  {
+    "id": "SC-UR-032",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Quali sono i principi generali di sicurezza di una centrale termica?",
+    "options": [
+      "Solo la distanza dai confini di proprieta'",
+      "Solo l'isolamento acustico",
+      "Aerazione adeguata, accessibilita', protezione antincendio, distanze di sicurezza"
+    ],
+    "correct": 2,
+    "explanation": "I principi di sicurezza comprendono: aerazione adeguata del locale, accessibilita', protezione antincendio, distanze di sicurezza da materiali combustibili."
+  },
+  {
+    "id": "SC-UR-033",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Quando gli immobili si definiscono urbani?",
+    "options": [
+      "Solo quando si trovano all'interno delle mura cittadine",
+      "Solo quando si trovano nel centro storico",
+      "Quando hanno destinazione diversa da quella agricola, indipendentemente dall'ubicazione"
+    ],
+    "correct": 2,
+    "explanation": "Gli immobili si definiscono urbani quando hanno destinazione diversa da quella agricola, a prescindere dalla loro effettiva collocazione geografica."
+  },
+  {
+    "id": "SC-UR-034",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Quanto dura la certificazione energetica?",
+    "options": [
+      "15 anni",
+      "10 anni, a condizione che siano rispettate le prescrizioni di manutenzione",
+      "5 anni"
+    ],
+    "correct": 1,
+    "explanation": "L'Attestato di Prestazione Energetica (APE) ha validita' 10 anni, a condizione che siano rispettate le prescrizioni per la manutenzione degli impianti."
+  },
+  {
+    "id": "SC-UR-035",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Ultimato l'intervento edilizio su immobile civile, il progettista cosa deve rilasciare?",
+    "options": [
+      "La voltura catastale",
+      "La rendita catastale aggiornata",
+      "Il certificato di collaudo statico e/o la dichiarazione di regolare esecuzione"
+    ],
+    "correct": 2,
+    "explanation": "A fine lavori il direttore dei lavori/progettista rilascia la dichiarazione di regolare esecuzione e, se necessario, il certificato di collaudo."
+  },
+  {
+    "id": "SC-UR-036",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Un programma di fabbricazione, riferito ad un comune, che funzione svolge?",
+    "options": [
+      "Registra tutte le compravendite immobiliari del comune",
+      "Stabilisce le tariffe catastali del comune",
+      "Disciplina l'attivita' edilizia nei comuni privi di PRG, indicando i limiti e i vincoli per l'edificazione"
+    ],
+    "correct": 2,
+    "explanation": "Il programma di fabbricazione era lo strumento urbanistico semplificato per i comuni privi di PRG, che definiva le zone e i limiti edificatori."
+  },
+  {
+    "id": "SC-UR-037",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Cosa sono le zone di perimetrazione?",
+    "options": [
+      "Le aree delimitate nel piano urbanistico in base alla destinazione d'uso e ai vincoli (zone A, B, C, D, E, F)",
+      "Le aree destinate a parcheggio",
+      "I confini delle particelle catastali"
+    ],
+    "correct": 0,
+    "explanation": "Le zone di perimetrazione sono le aree omogenee delimitate dal piano urbanistico (zone A-F) con destinazioni, indici e vincoli specifici."
+  },
+  {
+    "id": "SC-UR-038",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Che cosa distingue un edificio a blocco da uno a torre?",
+    "options": [
+      "L'edificio a blocco ha sviluppo orizzontale prevalente, la torre ha sviluppo verticale prevalente",
+      "Solo il colore della facciata",
+      "Solo il numero di appartamenti"
+    ],
+    "correct": 0,
+    "explanation": "L'edificio a blocco ha sviluppo planimetrico orizzontale prevalente; la torre ha sviluppo verticale prevalente con pianta relativamente contenuta."
+  },
+  {
+    "id": "SC-UR-039",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Che cosa si intende per area edificabile?",
+    "options": [
+      "Qualsiasi terreno agricolo",
+      "Un'area su cui esiste gia' un fabbricato",
+      "Un'area il cui piano urbanistico consente l'edificazione secondo determinati parametri"
+    ],
+    "correct": 2,
+    "explanation": "Un'area edificabile e' un terreno al quale il piano urbanistico attribuisce una capacita' edificatoria (indice di edificabilita' > 0)."
+  },
+  {
+    "id": "SC-UR-040",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Chi concede il diritto di superficie per l'edilizia economica popolare?",
+    "options": [
+      "Il Comune",
+      "Lo Stato",
+      "La Regione"
+    ],
+    "correct": 0,
+    "explanation": "Il Comune concede il diritto di superficie sulle aree dei Piani di Zona (PEEP) per la realizzazione di edilizia economica e popolare."
+  },
+  {
+    "id": "SC-UR-041",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Cosa rappresenta l'Indice di edificabilita'?",
+    "options": [
+      "Il rapporto tra la volumetria (o SLP) massima edificabile e la superficie del lotto",
+      "Il costo di costruzione per metro quadro",
+      "Il numero massimo di piani costruibili"
+    ],
+    "correct": 0,
+    "explanation": "L'indice di edificabilita' esprime la quantita' massima di costruzione (in mc o mq di SLP) consentita per unita' di superficie del lotto."
+  },
+  {
+    "id": "SC-UR-042",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Cosa sono gli indici di edificabilita'?",
+    "options": [
+      "Indici di rendimento degli investimenti immobiliari",
+      "Parametri urbanistici che definiscono la quantita' massima di edificazione consentita su un lotto",
+      "Indicatori del valore di mercato degli immobili"
+    ],
+    "correct": 1,
+    "explanation": "Gli indici di edificabilita' sono parametri urbanistici (fondiario e territoriale) che definiscono la volumetria o SLP massima edificabile."
+  },
+  {
+    "id": "SC-UR-043",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Gli strumenti urbanistici obbligatori in ogni comune sono:",
+    "options": [
+      "Il Piano di Governo del Territorio (o PRG) e il Regolamento Edilizio",
+      "Solo il Regolamento Edilizio",
+      "Il catasto e la conservatoria"
+    ],
+    "correct": 0,
+    "explanation": "Ogni comune deve dotarsi almeno del piano urbanistico generale (PRG o PGT) e del Regolamento Edilizio."
+  },
+  {
+    "id": "SC-UR-044",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Cosa attesta il certificato di agibilita'?",
+    "options": [
+      "La proprieta' dell'immobile",
+      "Che l'immobile possiede i requisiti di sicurezza, igiene, salubrita' e risparmio energetico",
+      "Il valore di mercato dell'immobile"
+    ],
+    "correct": 1,
+    "explanation": "Il certificato di agibilita' (oggi SCA) attesta che l'immobile possiede i requisiti di sicurezza, igiene, salubrita' e risparmio energetico."
+  },
+  {
+    "id": "SC-UR-045",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Che cos'e' il Piano Pluriennale di Attuazione?",
+    "options": [
+      "Un piano di manutenzione straordinaria del patrimonio comunale",
+      "Un piano finanziario per i mutui edilizi",
+      "Uno strumento che individua le aree dove dare attuazione alle previsioni del PRG in un periodo definito"
+    ],
+    "correct": 2,
+    "explanation": "Il PPA individua le aree e gli interventi da realizzare in attuazione del PRG entro un periodo pluriennale definito."
+  },
+  {
+    "id": "SC-UR-046",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Il volume vuoto per pieno si calcola moltiplicando la:",
+    "options": [
+      "Superficie fondiaria per l'indice di edificabilita'",
+      "Superficie netta per l'altezza interna dei locali",
+      "Superficie lorda di pavimento per l'altezza dell'edificio misurata all'estradosso della copertura"
+    ],
+    "correct": 2,
+    "explanation": "Il volume vuoto per pieno si calcola moltiplicando la superficie lorda per l'altezza dell'edificio misurata all'estradosso della copertura."
+  },
+  {
+    "id": "SC-UR-047",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "L'indice urbanistico di maggiore importanza per l'uso di un'area fabbricabile e':",
+    "options": [
+      "L'indice di edificabilita' fondiaria",
+      "Il rapporto aeroilluminante",
+      "Il rapporto di copertura"
+    ],
+    "correct": 0,
+    "explanation": "L'indice di edificabilita' fondiaria e' il parametro piu' importante perche' determina la quantita' massima di costruzione sul lotto."
+  },
+  {
+    "id": "SC-UR-048",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Qual e' la prima normativa sull'abbattimento delle barriere architettoniche riguardanti gli edifici pubblici?",
+    "options": [
+      "D.M. 236/1989",
+      "D.P.R. 384/1978",
+      "Legge 13/1989"
+    ],
+    "correct": 1,
+    "explanation": "Il D.P.R. 384/1978 e' stata la prima normativa organica sull'abbattimento delle barriere architettoniche negli edifici pubblici."
+  },
+  {
+    "id": "SC-UR-049",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Che cosa sono le NTA?",
+    "options": [
+      "Le Nuove Tariffe di Accertamento catastale",
+      "Le Note Tecniche di Accatastamento",
+      "Le Norme Tecniche di Attuazione del piano urbanistico"
+    ],
+    "correct": 2,
+    "explanation": "Le NTA sono le Norme Tecniche di Attuazione, che accompagnano il piano urbanistico e ne definiscono le regole specifiche per ogni zona."
+  },
+  {
+    "id": "SC-UR-050",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Moltiplicando la superficie del lotto per l'indice di edificabilita' si ottiene:",
+    "options": [
+      "Il costo di costruzione dell'edificio",
+      "La volumetria (o la SLP) massima edificabile sul lotto",
+      "Il valore catastale del terreno"
+    ],
+    "correct": 1,
+    "explanation": "Superficie fondiaria x indice di edificabilita' = volumetria (o SLP) massima consentita sul lotto."
+  },
+  {
+    "id": "SC-UR-051",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Per quale immobile occorre il certificato di destinazione urbanistica in caso di compravendita?",
+    "options": [
+      "Per qualsiasi fabbricato",
+      "Per gli immobili di lusso",
+      "Per i terreni"
+    ],
+    "correct": 2,
+    "explanation": "Il certificato di destinazione urbanistica (CDU) e' obbligatorio per la compravendita di terreni."
+  },
+  {
+    "id": "SC-UR-052",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Quale e' la differenza fondamentale tra PGT e PRG?",
+    "options": [
+      "Il PGT e' articolato in tre atti (Documento di Piano, Piano dei Servizi, Piano delle Regole) ed e' piu' flessibile del PRG",
+      "Il PGT e' uno strumento regionale, il PRG e' comunale",
+      "Sono identici, cambia solo il nome"
+    ],
+    "correct": 0,
+    "explanation": "Il PGT (usato in Lombardia) e' articolato in tre atti distinti ed e' piu' flessibile e strategico rispetto al PRG tradizionale."
+  },
+  {
+    "id": "SC-UR-053",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Un edificio unifamiliare, a destinazione abitativa di tipo privato, con caratteristiche costruttive, finiture e dotazione di livello superiore all'ordinario, dotato di ampia area ad uso esclusivo adibita a parco o giardino:",
+    "options": [
+      "Si classifica come A/8 (villa)",
+      "Si classifica come A/1 (signorile)",
+      "Si classifica come A/7 (villino)"
+    ],
+    "correct": 0,
+    "explanation": "Un edificio unifamiliare con finiture di pregio superiore e ampio parco/giardino si classifica come A/8 (villa)."
+  },
+  {
+    "id": "SC-UR-054",
+    "type": "quiz",
+    "area": "urbanistica-edilizia",
+    "source": "database-scritte",
+    "text": "Che cosa sono le barriere architettoniche?",
+    "options": [
+      "I muri portanti di un edificio",
+      "Le recinzioni dei cantieri edili",
+      "Ostacoli fisici che limitano o impediscono la mobilita' delle persone con disabilita' negli edifici e negli spazi pubblici"
+    ],
+    "correct": 2,
+    "explanation": "Le barriere architettoniche sono ostacoli fisici (gradini, porte strette, assenza di rampe/ascensori) che impediscono o limitano la mobilita' delle persone con disabilita'."
+  }
+]
